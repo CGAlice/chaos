@@ -212,7 +212,8 @@
     ],
     "total": 50,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-2018_akita.png"
   },
@@ -365,7 +366,8 @@
     "total": 54,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-2018_akita.png"
   },
@@ -695,7 +697,8 @@
     ],
     "total": 52,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-2018_hamamatsu.png"
   },
@@ -1168,7 +1171,8 @@
     ],
     "total": 48,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-2018_hamamatsu.png"
   },
@@ -1284,7 +1288,8 @@
     ],
     "total": 48,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-2018_hamamatsu.png"
   },
@@ -1474,7 +1479,8 @@
     "total": 56,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-2018_kagoshima.png"
   },
@@ -1702,7 +1708,8 @@
     ],
     "total": 52,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-2018_kagoshima.png"
   },
@@ -1827,7 +1834,8 @@
     "total": 56,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-2018_kagoshima.png"
   },
@@ -1884,7 +1892,8 @@
     "total": 18,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-2018_kagoshima.png"
   },
@@ -2596,7 +2605,8 @@
     ],
     "total": 51,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-2018_kyoto.png"
   },
@@ -2790,7 +2800,8 @@
     "total": 48,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-2018_kyoto.png"
   },
@@ -3606,7 +3617,8 @@
     ],
     "total": 58,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-2018_nagoya_b.png"
   },
@@ -3932,7 +3944,8 @@
     ],
     "total": 51,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-2018_nagoya_b.png"
   },
@@ -4040,7 +4053,8 @@
     ],
     "total": 48,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-2018_nagoya_b.png"
   },
@@ -4537,7 +4551,8 @@
     ],
     "total": 48,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-2018_osaka.png"
   },
@@ -4983,7 +4998,8 @@
     ],
     "total": 49,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-2018_osaka.png"
   },
@@ -5192,7 +5208,8 @@
     ],
     "total": 52,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-2018_osaka.png"
   },
@@ -5312,7 +5329,8 @@
     ],
     "total": 53,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-2018_osaka.png"
   },
@@ -5522,7 +5540,8 @@
     "total": 49,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-2018_osaka.png"
   },
@@ -5635,7 +5654,8 @@
     "total": 54,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-2018_osaka.png"
   },
@@ -5948,7 +5968,8 @@
     ],
     "total": 50,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-2018_osaka_b.png"
   },
@@ -6585,7 +6606,8 @@
     ],
     "total": 50,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-2018_osaka_b.png"
   },
@@ -6786,7 +6808,8 @@
     ],
     "total": 53,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-2018_osaka_b.png"
   },
@@ -8225,7 +8248,8 @@
     ],
     "total": 52,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-2018_tokyo_b.png"
   },
@@ -8341,7 +8365,8 @@
     ],
     "total": 56,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-2018_tokyo_b.png"
   },
@@ -9092,7 +9117,8 @@
     ],
     "total": 52,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-2018_tokyo_b.png"
   },
@@ -9499,7 +9525,8 @@
     "total": 16,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-2018_tokyo_b.png"
   },
@@ -9615,7 +9642,8 @@
     ],
     "total": 53,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-2018_tokyo_c.png"
   },
@@ -10238,7 +10266,10 @@
       }
     ],
     "total": 60,
-    "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-2018_tokyo_c.png"
+    "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-2018_tokyo_c.png",
+    "flags": [
+      "neo_violation"
+    ]
   },
   {
     "id": "2018_tokyo_c_7",
@@ -10372,7 +10403,8 @@
     ],
     "total": 56,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-2018_tokyo_c.png"
   },
@@ -10782,7 +10814,8 @@
     ],
     "total": 49,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-2019_akita.png"
   },
@@ -11214,7 +11247,8 @@
     ],
     "total": 51,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-2019_hamamatsu.png"
   },
@@ -11730,7 +11764,8 @@
     "total": 33,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-2019_kagoshima.png"
   },
@@ -12686,7 +12721,8 @@
     ],
     "total": 48,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-2019_makuhari.png"
   },
@@ -12997,7 +13033,8 @@
     "total": 20,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-2019_makuhari.png"
   },
@@ -14567,7 +14604,8 @@
     ],
     "total": 51,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-2019_nagoya_b.png"
   },
@@ -15343,7 +15381,8 @@
     ],
     "total": 52,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-2019_osaka.png"
   },
@@ -16239,7 +16278,8 @@
     "total": 49,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-2019_osaka.png"
   },
@@ -16316,7 +16356,8 @@
     "total": 41,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-2019_osaka.png"
   },
@@ -16408,7 +16449,8 @@
     ],
     "total": 49,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-2019_osaka_b.png"
   },
@@ -17193,7 +17235,8 @@
     "total": 48,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-2019_osaka_b.png"
   },
@@ -17833,7 +17876,8 @@
     "total": 49,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-2019_tokyo_b.png"
   },
@@ -17978,7 +18022,8 @@
     "total": 60,
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-2019_tokyo_b.png",
     "flags": [
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ]
   },
   {
@@ -18300,7 +18345,8 @@
     ],
     "total": 49,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-2019_tokyo_b.png"
   },
@@ -18867,7 +18913,8 @@
     ],
     "total": 52,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-bcf2018_hakata.png"
   },
@@ -18979,7 +19026,8 @@
     ],
     "total": 50,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-bcf2018_hakata.png"
   },
@@ -20228,7 +20276,8 @@
     ],
     "total": 51,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-bcf2018_nagoya.png"
   },
@@ -20336,7 +20385,8 @@
     ],
     "total": 49,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-bcf2018_nagoya.png"
   },
@@ -20747,7 +20797,8 @@
     ],
     "total": 49,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-bcf2018_nagoya.png"
   },
@@ -22168,7 +22219,8 @@
     ],
     "total": 51,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-bcf2018_osaka.png"
   },
@@ -23039,7 +23091,8 @@
     ],
     "total": 50,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-bcf2018_sapporo.png"
   },
@@ -23856,7 +23909,8 @@
     ],
     "total": 51,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-bcf2018_sapporo.png"
   },
@@ -25162,7 +25216,8 @@
     ],
     "total": 50,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-bcf2018_sendai.png"
   },
@@ -27096,7 +27151,8 @@
     ],
     "total": 50,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-bcf2019_hakata.png"
   },
@@ -27197,7 +27253,8 @@
     "total": 50,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-bcf2019_hakata.png"
   },
@@ -28008,7 +28065,8 @@
     ],
     "total": 51,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-bcf2019_nagoya.png"
   },
@@ -28374,7 +28432,8 @@
     ],
     "total": 59,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-bcf2019_nagoya.png"
   },
@@ -28494,7 +28553,8 @@
     ],
     "total": 55,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-bcf2019_nagoya.png"
   },
@@ -29024,7 +29084,8 @@
     ],
     "total": 50,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-bcf2019_osaka.png"
   },
@@ -29363,7 +29424,8 @@
     ],
     "total": 50,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-bcf2019_osaka.png"
   },
@@ -29472,7 +29534,8 @@
     "total": 52,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-bcf2019_osaka.png"
   },
@@ -29873,7 +29936,8 @@
     "total": 54,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-bcf2019_osaka.png"
   },
@@ -30784,7 +30848,8 @@
     ],
     "total": 49,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-bcf2019_sapporo.png"
   },
@@ -31123,7 +31188,8 @@
     ],
     "total": 53,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-bcf2019_senda.png"
   },
@@ -31546,7 +31612,8 @@
     ],
     "total": 52,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-bcf2019_senda.png"
   },
@@ -33927,7 +33994,8 @@
     ],
     "total": 51,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-chaosfes2016.png"
   },
@@ -34419,7 +34487,8 @@
     ],
     "total": 54,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-chaosfes2016.png"
   },
@@ -34515,7 +34584,8 @@
     ],
     "total": 51,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-chaosfes2016.png"
   },
@@ -34608,7 +34678,8 @@
     "total": 49,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-chaosfes2016.png"
   },
@@ -34729,7 +34800,8 @@
     "total": 48,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-chaosfes2016.png"
   },
@@ -35076,7 +35148,8 @@
     "total": 50,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-chaosfes2016.png"
   },
@@ -35402,7 +35475,8 @@
     ],
     "total": 51,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-chara1-oct-2017.png"
   },
@@ -35857,7 +35931,8 @@
     ],
     "total": 52,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-chara1-oct-2018.png"
   },
@@ -35985,7 +36060,8 @@
     ],
     "total": 62,
     "flags": [
-      "over"
+      "over",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-chara1-oct-2018.png"
   },
@@ -36073,7 +36149,8 @@
     ],
     "total": 49,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-chara1-oct-2018.png"
   },
@@ -36645,7 +36722,8 @@
     ],
     "total": 51,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-chara_expo_2015.png"
   },
@@ -38090,7 +38168,8 @@
     ],
     "total": 58,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_2016.png"
   },
@@ -38529,7 +38608,8 @@
     ],
     "total": 57,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_2017.png"
   },
@@ -39449,7 +39529,8 @@
     "total": 50,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_2019.png"
   },
@@ -39705,7 +39786,8 @@
     "total": 50,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_2019.png"
   },
@@ -40042,7 +40124,8 @@
     ],
     "total": 50,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_5th_osaka.png"
   },
@@ -40530,7 +40613,8 @@
     ],
     "total": 51,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_5th_osaka.png"
   },
@@ -40631,7 +40715,8 @@
     "total": 50,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_5th_osaka.png"
   },
@@ -41156,7 +41241,8 @@
     ],
     "total": 50,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_5th_osaka.png"
   },
@@ -41260,7 +41346,8 @@
     ],
     "total": 50,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_5th_osaka.png"
   },
@@ -41356,7 +41443,8 @@
     ],
     "total": 49,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_5th_osaka.png"
   },
@@ -41581,7 +41669,8 @@
     ],
     "total": 56,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_5th_osaka.png"
   },
@@ -41980,7 +42069,8 @@
     ],
     "total": 49,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_5th_osaka.png"
   },
@@ -48090,7 +48180,8 @@
     ],
     "total": 49,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2010_oo.png"
   },
@@ -52921,7 +53012,8 @@
     ],
     "total": 48,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2011_nag.png"
   },
@@ -53694,7 +53786,8 @@
     ],
     "total": 48,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2011_oka.png"
   },
@@ -54544,7 +54637,8 @@
     ],
     "total": 49,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2011_oosa.png"
   },
@@ -55524,7 +55618,8 @@
     ],
     "total": 48,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2011_sapp.png"
   },
@@ -56104,7 +56199,8 @@
     ],
     "total": 50,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2011_sen.png"
   },
@@ -58713,7 +58809,8 @@
     ],
     "total": 49,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2011_zenkokun.png"
   },
@@ -59385,7 +59482,8 @@
     ],
     "total": 55,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2011_zenkokun.png"
   },
@@ -59679,7 +59777,8 @@
     ],
     "total": 50,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2011_zenkokun.png"
   },
@@ -61329,7 +61428,8 @@
     ],
     "total": 48,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2012_hak.png"
   },
@@ -61417,7 +61517,8 @@
     ],
     "total": 51,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2012_hak.png"
   },
@@ -62502,7 +62603,8 @@
     ],
     "total": 49,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2012_hiro.png"
   },
@@ -62603,7 +62705,8 @@
     "total": 52,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2012_hiro.png"
   },
@@ -63986,7 +64089,8 @@
     ],
     "total": 49,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2012_nag.png"
   },
@@ -64106,7 +64210,8 @@
     ],
     "total": 58,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2012_nag.png"
   },
@@ -64231,7 +64336,8 @@
     "total": 60,
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2012_nag.png",
     "flags": [
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ]
   },
   {
@@ -64318,7 +64424,8 @@
     ],
     "total": 50,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2012_nag.png"
   },
@@ -65580,7 +65687,8 @@
     ],
     "total": 56,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2012_osa.png"
   },
@@ -65720,7 +65828,8 @@
     ],
     "total": 52,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2012_osa.png"
   },
@@ -66656,7 +66765,8 @@
     ],
     "total": 50,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2012_sapp.png"
   },
@@ -66773,7 +66883,8 @@
     "total": 53,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2012_sapp.png"
   },
@@ -66893,7 +67004,8 @@
     ],
     "total": 59,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2012_sapp.png"
   },
@@ -67321,7 +67433,10 @@
       }
     ],
     "total": 60,
-    "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2012_sen.png"
+    "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2012_sen.png",
+    "flags": [
+      "neo_violation"
+    ]
   },
   {
     "id": "recipe_bcf2012_sen_2",
@@ -68579,7 +68694,8 @@
     ],
     "total": 50,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2012_tokyo.png"
   },
@@ -69002,7 +69118,8 @@
     ],
     "total": 52,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2012_tokyo.png"
   },
@@ -70823,7 +70940,8 @@
     ],
     "total": 50,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2012_yoko.png"
   },
@@ -71163,7 +71281,8 @@
     "total": 53,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2012_yoko.png"
   },
@@ -71609,7 +71728,8 @@
     "total": 60,
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2012_zenkoku.png",
     "flags": [
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ]
   },
   {
@@ -73789,7 +73909,8 @@
     ],
     "total": 50,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2013_hi.png"
   },
@@ -75228,7 +75349,8 @@
     ],
     "total": 48,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2013_ka.png"
   },
@@ -75335,7 +75457,10 @@
       }
     ],
     "total": 60,
-    "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2013_ka.png"
+    "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2013_ka.png",
+    "flags": [
+      "neo_violation"
+    ]
   },
   {
     "id": "recipe_bcf2013_ka_9",
@@ -75417,7 +75542,8 @@
     ],
     "total": 50,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2013_ka.png"
   },
@@ -76413,7 +76539,8 @@
     ],
     "total": 48,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2013_na.png"
   },
@@ -77255,7 +77382,8 @@
     ],
     "total": 50,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2013_oo.png"
   },
@@ -77504,7 +77632,8 @@
     ],
     "total": 50,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2013_oo.png"
   },
@@ -77777,7 +77906,8 @@
     ],
     "total": 48,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2013_oo.png"
   },
@@ -78269,7 +78399,8 @@
     ],
     "total": 51,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2013_sapp.png"
   },
@@ -79172,7 +79303,8 @@
     ],
     "total": 48,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2013_sapp.png"
   },
@@ -80218,7 +80350,8 @@
     ],
     "total": 52,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2013_se.png"
   },
@@ -80338,7 +80471,8 @@
     ],
     "total": 48,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2013_se.png"
   },
@@ -80663,7 +80797,10 @@
       }
     ],
     "total": 60,
-    "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2013_to.png"
+    "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2013_to.png",
+    "flags": [
+      "neo_violation"
+    ]
   },
   {
     "id": "recipe_bcf2013_to_2",
@@ -81617,7 +81754,8 @@
     ],
     "total": 49,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2013_to.png"
   },
@@ -82811,7 +82949,8 @@
     ],
     "total": 56,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2014_ha.png"
   },
@@ -83389,7 +83528,8 @@
     ],
     "total": 52,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2014_ha.png"
   },
@@ -83768,7 +83908,8 @@
     ],
     "total": 49,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2014_ha.png"
   },
@@ -84020,7 +84161,10 @@
       }
     ],
     "total": 60,
-    "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2014_ha.png"
+    "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2014_ha.png",
+    "flags": [
+      "neo_violation"
+    ]
   },
   {
     "id": "recipe_bcf2014_ha_14",
@@ -84805,7 +84949,8 @@
     ],
     "total": 52,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2014_kana.png"
   },
@@ -84913,7 +85058,8 @@
     ],
     "total": 55,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2014_kana.png"
   },
@@ -85490,7 +85636,8 @@
     ],
     "total": 50,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2014_kana.png"
   },
@@ -86266,7 +86413,8 @@
     ],
     "total": 50,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2014_na.png"
   },
@@ -86925,7 +87073,8 @@
     ],
     "total": 51,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2014_na.png"
   },
@@ -87142,7 +87291,8 @@
     ],
     "total": 55,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2014_na.png"
   },
@@ -88185,7 +88335,8 @@
     ],
     "total": 50,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2014_oka.png"
   },
@@ -88746,7 +88897,8 @@
     ],
     "total": 49,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2014_oka.png"
   },
@@ -89182,7 +89334,8 @@
     ],
     "total": 50,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2014_oo.png"
   },
@@ -89706,7 +89859,8 @@
     "total": 51,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2014_oo.png"
   },
@@ -91000,7 +91154,8 @@
     ],
     "total": 50,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2014_sapp.png"
   },
@@ -91585,7 +91740,8 @@
     ],
     "total": 52,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2014_sapp.png"
   },
@@ -92409,7 +92565,8 @@
     ],
     "total": 51,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2014_sen.png"
   },
@@ -92582,7 +92739,8 @@
     ],
     "total": 49,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2014_sen.png"
   },
@@ -93058,7 +93216,8 @@
     ],
     "total": 49,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2014_sen.png"
   },
@@ -93197,7 +93356,10 @@
       }
     ],
     "total": 60,
-    "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2014_sen.png"
+    "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2014_sen.png",
+    "flags": [
+      "neo_violation"
+    ]
   },
   {
     "id": "recipe_bcf2014_sen_13",
@@ -94134,7 +94296,8 @@
     ],
     "total": 56,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2014_tokyo.png"
   },
@@ -94513,7 +94676,8 @@
     ],
     "total": 55,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2014_tokyo.png"
   },
@@ -94710,7 +94874,8 @@
     ],
     "total": 52,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2014_tokyo.png"
   },
@@ -95578,7 +95743,8 @@
     "total": 51,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2014_tokyo3bp.png"
   },
@@ -96199,7 +96365,8 @@
     ],
     "total": 50,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2015_hakata.png"
   },
@@ -96291,7 +96458,8 @@
     ],
     "total": 48,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2015_hakata.png"
   },
@@ -96764,7 +96932,8 @@
     ],
     "total": 49,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2015_hakata.png"
   },
@@ -96977,7 +97146,8 @@
     ],
     "total": 50,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2015_hakata.png"
   },
@@ -97190,7 +97360,8 @@
     ],
     "total": 58,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2015_hakata.png"
   },
@@ -97275,7 +97446,8 @@
     "total": 50,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2015_hakata.png"
   },
@@ -97875,7 +98047,8 @@
     ],
     "total": 51,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2015_nagoya.png"
   },
@@ -98036,7 +98209,8 @@
     ],
     "total": 48,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2015_nagoya.png"
   },
@@ -98392,7 +98566,8 @@
     ],
     "total": 50,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2015_nagoya.png"
   },
@@ -98572,7 +98747,8 @@
     ],
     "total": 49,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2015_nagoya.png"
   },
@@ -100239,7 +100415,8 @@
     "total": 49,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2015_osaka.png"
   },
@@ -100846,7 +101023,8 @@
     ],
     "total": 50,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2015_sapp.png"
   },
@@ -101580,7 +101758,8 @@
     ],
     "total": 51,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2015_sapp.png"
   },
@@ -102790,7 +102969,8 @@
     ],
     "total": 49,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2015_sen.png"
   },
@@ -103512,7 +103692,8 @@
     ],
     "total": 50,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2015_yokohama.png"
   },
@@ -103830,7 +104011,8 @@
     ],
     "total": 48,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2015_yokohama.png"
   },
@@ -103934,7 +104116,8 @@
     ],
     "total": 54,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2015_yokohama.png"
   },
@@ -104163,7 +104346,8 @@
     ],
     "total": 49,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2015_yokohama.png"
   },
@@ -104906,7 +105090,8 @@
     ],
     "total": 49,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2015_yokohama.png"
   },
@@ -105174,7 +105359,10 @@
       }
     ],
     "total": 60,
-    "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2015_yokohama.png"
+    "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2015_yokohama.png",
+    "flags": [
+      "neo_violation"
+    ]
   },
   {
     "id": "recipe_bcf2015_yokohama_21",
@@ -105834,7 +106022,8 @@
     "total": 50,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2016_hakata.png"
   },
@@ -105930,7 +106119,8 @@
     ],
     "total": 48,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2016_hakata.png"
   },
@@ -106051,7 +106241,8 @@
     "total": 53,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2016_hakata.png"
   },
@@ -106583,7 +106774,8 @@
     ],
     "total": 48,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2016_hakata.png"
   },
@@ -106805,7 +106997,8 @@
     "total": 50,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2016_hakata.png"
   },
@@ -106878,7 +107071,8 @@
     "total": 42,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2016_hakata.png"
   },
@@ -107636,7 +107830,8 @@
     ],
     "total": 50,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2016_nagoya.png"
   },
@@ -108188,7 +108383,8 @@
     ],
     "total": 48,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2016_nagoya.png"
   },
@@ -108281,7 +108477,8 @@
     "total": 50,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2016_nagoya.png"
   },
@@ -108414,7 +108611,8 @@
     "total": 51,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2016_nagoya.png"
   },
@@ -108535,7 +108733,8 @@
     "total": 56,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2016_osaka.png"
   },
@@ -108627,7 +108826,8 @@
     ],
     "total": 50,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2016_osaka.png"
   },
@@ -109232,7 +109432,8 @@
     ],
     "total": 50,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2016_osaka.png"
   },
@@ -109748,7 +109949,8 @@
     ],
     "total": 50,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2016_osaka.png"
   },
@@ -109995,7 +110197,8 @@
     "total": 49,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2016_sapporo.png"
   },
@@ -111105,7 +111308,8 @@
     ],
     "total": 48,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2016_sapporo.png"
   },
@@ -111214,7 +111418,8 @@
     "total": 51,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2016_sapporo.png"
   },
@@ -111612,7 +111817,8 @@
     ],
     "total": 48,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2016_sendai.png"
   },
@@ -111822,7 +112028,8 @@
     ],
     "total": 55,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2016_sendai.png"
   },
@@ -112391,7 +112598,8 @@
     "total": 53,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2016_sendai.png"
   },
@@ -112596,7 +112804,8 @@
     ],
     "total": 48,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2016_sendai.png"
   },
@@ -112681,7 +112890,8 @@
     "total": 49,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2016_sendai.png"
   },
@@ -112926,7 +113136,8 @@
     ],
     "total": 52,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2016_tokyo.png"
   },
@@ -113010,7 +113221,8 @@
     ],
     "total": 49,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2016_tokyo.png"
   },
@@ -114319,7 +114531,8 @@
     "total": 48,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2016_tokyo.png"
   },
@@ -114423,7 +114636,8 @@
     ],
     "total": 51,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2016_tokyo.png"
   },
@@ -114519,7 +114733,8 @@
     ],
     "total": 49,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2016_tokyo.png"
   },
@@ -114656,7 +114871,8 @@
     "total": 58,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2016_tokyo.png"
   },
@@ -114836,7 +115052,10 @@
       }
     ],
     "total": 60,
-    "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2017_akita.png"
+    "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2017_akita.png",
+    "flags": [
+      "neo_violation"
+    ]
   },
   {
     "id": "recipe_bcf2017_akita_2",
@@ -115339,7 +115558,8 @@
     ],
     "total": 56,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2017_hachinohe.png"
   },
@@ -115762,7 +115982,8 @@
     ],
     "total": 57,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2017_hakata.png"
   },
@@ -117399,7 +117620,10 @@
       }
     ],
     "total": 60,
-    "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2017_hamamatsu.png"
+    "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2017_hamamatsu.png",
+    "flags": [
+      "neo_violation"
+    ]
   },
   {
     "id": "recipe_bcf2017_hamamatsu_3",
@@ -119185,7 +119409,8 @@
     ],
     "total": 51,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2017_osaka.png"
   },
@@ -120562,7 +120787,8 @@
     ],
     "total": 52,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2017_sapporo.png"
   },
@@ -121996,7 +122222,8 @@
     ],
     "total": 50,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2017_sendai.png"
   },
@@ -122594,7 +122821,10 @@
       }
     ],
     "total": 60,
-    "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2017_takaoka.png"
+    "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2017_takaoka.png",
+    "flags": [
+      "neo_violation"
+    ]
   },
   {
     "id": "recipe_bcf2017_takaoka_3",
@@ -123874,7 +124104,8 @@
     ],
     "total": 49,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2017_tokyo.png"
   },
@@ -125035,7 +125266,8 @@
     ],
     "total": 50,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2017_tokyo.png"
   },
@@ -125845,7 +126077,10 @@
       }
     ],
     "total": 60,
-    "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_carnival_ha.png"
+    "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_carnival_ha.png",
+    "flags": [
+      "neo_violation"
+    ]
   },
   {
     "id": "recipe_carnival_ha_2",
@@ -128954,7 +129189,8 @@
     ],
     "total": 55,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_carnival_to.png"
   },
@@ -129694,7 +129930,8 @@
     ],
     "total": 51,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_cha1_oreyome.png"
   },
@@ -131801,7 +132038,8 @@
     ],
     "total": 53,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_cmv2013_nag.png"
   },
@@ -132281,7 +132519,8 @@
     ],
     "total": 48,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_cmv2013_nag.png"
   },
@@ -132657,7 +132896,8 @@
     ],
     "total": 50,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_cmv2013_nag.png"
   },
@@ -132921,7 +133161,10 @@
       }
     ],
     "total": 60,
-    "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_cmv2013_oo.png"
+    "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_cmv2013_oo.png",
+    "flags": [
+      "neo_violation"
+    ]
   },
   {
     "id": "recipe_cmv2013_oo_3",
@@ -133555,7 +133798,8 @@
     "total": 51,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_cmv2013_oo.png"
   },
@@ -134200,7 +134444,8 @@
     ],
     "total": 53,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_cmv2013_oo.png"
   },
@@ -134449,7 +134694,8 @@
     ],
     "total": 51,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_cmv2013_oo.png"
   },
@@ -134533,7 +134779,8 @@
     ],
     "total": 48,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_cmv2013_oo.png"
   },
@@ -134831,7 +135078,8 @@
     ],
     "total": 42,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_cmv2013_oo.png"
   },
@@ -136198,7 +136446,8 @@
     ],
     "total": 51,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_doripa2012.png"
   },
@@ -136298,7 +136547,8 @@
     ],
     "total": 50,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_doripa2012.png"
   },
@@ -136761,7 +137011,8 @@
     ],
     "total": 50,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_doripa2012.png"
   },
@@ -137705,7 +137956,8 @@
     ],
     "total": 50,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_drepa2013sp.png"
   },
@@ -138075,7 +138327,8 @@
     ],
     "total": 50,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_exchange_iwate.png"
   },
@@ -138367,7 +138620,8 @@
     ],
     "total": 49,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_exchange_iwate.png"
   },
@@ -138924,7 +139178,8 @@
     ],
     "total": 48,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_exchange_nagano.png"
   },
@@ -139195,7 +139450,8 @@
     "total": 23,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_exchange_nagano.png"
   },
@@ -143341,7 +143597,8 @@
     ],
     "total": 54,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_oreyome2015.png"
   },
@@ -144033,7 +144290,10 @@
       }
     ],
     "total": 60,
-    "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_oreyome2015.png"
+    "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_oreyome2015.png",
+    "flags": [
+      "neo_violation"
+    ]
   },
   {
     "id": "recipe_oreyome2015_9",
@@ -144205,7 +144465,8 @@
     "total": 48,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_oreyome2015.png"
   },
@@ -144397,7 +144658,8 @@
     ],
     "total": 49,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_oreyome_chaosfes15.png"
   },
@@ -144849,7 +145111,8 @@
     ],
     "total": 52,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_oreyome_chaosfes15.png"
   },
@@ -145463,7 +145726,8 @@
     ],
     "total": 54,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_oreyome_character1.png"
   },
@@ -145539,7 +145803,8 @@
     ],
     "total": 46,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_oreyome_character1.png"
   },
@@ -145988,7 +146253,8 @@
     "total": 31,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_radio02.png"
   },
@@ -147052,7 +147318,8 @@
     ],
     "total": 46,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_scf2010_na.png"
   },
@@ -147406,7 +147673,8 @@
     ],
     "total": 29,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_scf2010_oo.png"
   },
@@ -149697,7 +149965,8 @@
     ],
     "total": 50,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_shirokuro2013.png"
   },
@@ -150595,7 +150864,8 @@
     "total": 34,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_shirokuro2014.png"
   },
@@ -150893,7 +151163,8 @@
     ],
     "total": 48,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_ss_trio.png"
   },
@@ -150985,7 +151256,8 @@
     ],
     "total": 52,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_ss_trio.png"
   },
@@ -151375,7 +151647,8 @@
     ],
     "total": 58,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_tag.png"
   },
@@ -152105,7 +152378,8 @@
     ],
     "total": 25,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wcf2011_na.png"
   },
@@ -152484,7 +152758,8 @@
     ],
     "total": 49,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wcf2011_oo.png"
   },
@@ -152814,7 +153089,8 @@
     ],
     "total": 51,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wcf2011_to.png"
   },
@@ -152874,7 +153150,8 @@
     ],
     "total": 31,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wcf2011_to.png"
   },
@@ -153647,7 +153924,8 @@
     ],
     "total": 51,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2009_na.png"
   },
@@ -154093,7 +154371,8 @@
     ],
     "total": 50,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2009_ok.png"
   },
@@ -154405,7 +154684,8 @@
     ],
     "total": 50,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2009_oo.png"
   },
@@ -155471,7 +155751,8 @@
     ],
     "total": 50,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2009_se.png"
   },
@@ -156767,7 +157048,8 @@
     ],
     "total": 51,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2009_yo.png"
   },
@@ -157514,7 +157796,10 @@
       }
     ],
     "total": 60,
-    "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2011_ha.png"
+    "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2011_ha.png",
+    "flags": [
+      "neo_violation"
+    ]
   },
   {
     "id": "recipe_wgp2011_ha_2",
@@ -157588,7 +157873,8 @@
     ],
     "total": 50,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2011_ha.png"
   },
@@ -158898,7 +159184,8 @@
     ],
     "total": 49,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2011_na.png"
   },
@@ -159417,7 +159704,10 @@
       }
     ],
     "total": 60,
-    "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2011_oka.png"
+    "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2011_oka.png",
+    "flags": [
+      "neo_violation"
+    ]
   },
   {
     "id": "recipe_wgp2011_oka_2",
@@ -160513,7 +160803,8 @@
     ],
     "total": 54,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2011_oo.png"
   },
@@ -160601,7 +160892,8 @@
     ],
     "total": 49,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2011_oo.png"
   },
@@ -160763,7 +161055,8 @@
     "total": 27,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2011_oo.png"
   },
@@ -161626,7 +161919,8 @@
     ],
     "total": 50,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2011_se.png"
   },
@@ -162924,7 +163218,10 @@
       }
     ],
     "total": 60,
-    "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2011_to.png"
+    "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2011_to.png",
+    "flags": [
+      "neo_violation"
+    ]
   },
   {
     "id": "recipe_wgp2011_to_8",
@@ -163045,7 +163342,10 @@
       }
     ],
     "total": 60,
-    "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2011_to.png"
+    "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2011_to.png",
+    "flags": [
+      "neo_violation"
+    ]
   },
   {
     "id": "recipe_wgp2011_to_9",
@@ -163431,7 +163731,8 @@
     "total": 45,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2011_to.png"
   },
@@ -164155,7 +164456,8 @@
     ],
     "total": 52,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2011_yo.png"
   },
@@ -164325,7 +164627,8 @@
     "total": 22,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2011_yo.png"
   },
@@ -164437,7 +164740,8 @@
     ],
     "total": 53,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2011_zenkoku.png"
   },
@@ -165848,7 +166152,8 @@
     ],
     "total": 61,
     "flags": [
-      "over"
+      "over",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2012_haka.png"
   },
@@ -167036,7 +167341,8 @@
     "total": 60,
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2012_kana.png",
     "flags": [
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ]
   },
   {
@@ -167150,7 +167456,10 @@
       }
     ],
     "total": 60,
-    "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2012_kana.png"
+    "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2012_kana.png",
+    "flags": [
+      "neo_violation"
+    ]
   },
   {
     "id": "recipe_wgp2012_kana_3",
@@ -167847,7 +168156,8 @@
     ],
     "total": 49,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2012_kana.png"
   },
@@ -168684,7 +168994,8 @@
     ],
     "total": 57,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2012_na.png"
   },
@@ -168784,7 +169095,8 @@
     ],
     "total": 53,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2012_na.png"
   },
@@ -170371,7 +170683,8 @@
     ],
     "total": 48,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2012_osa.png"
   },
@@ -170697,7 +171010,8 @@
     ],
     "total": 49,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2012_sapp.png"
   },
@@ -171055,7 +171369,8 @@
     ],
     "total": 59,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2012_sapp.png"
   },
@@ -171626,7 +171941,8 @@
     ],
     "total": 50,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2012_sapp.png"
   },
@@ -172333,7 +172649,8 @@
     ],
     "total": 52,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2012_sen.png"
   },
@@ -172445,7 +172762,8 @@
     ],
     "total": 56,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2012_sen.png"
   },
@@ -173369,7 +173687,8 @@
     ],
     "total": 51,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2012_shiz.png"
   },
@@ -174437,7 +174756,8 @@
     ],
     "total": 48,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2012_tokyo.png"
   },
@@ -175858,7 +176178,8 @@
     ],
     "total": 34,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2012_tokyo.png"
   },
@@ -175990,7 +176311,8 @@
     ],
     "total": 56,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2012_yoko.png"
   },
@@ -176340,7 +176662,8 @@
     ],
     "total": 48,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2012_yoko.png"
   },
@@ -177690,7 +178013,8 @@
     ],
     "total": 61,
     "flags": [
-      "over"
+      "over",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2013_ha.png"
   },
@@ -177805,7 +178129,10 @@
       }
     ],
     "total": 60,
-    "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2013_ha.png"
+    "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2013_ha.png",
+    "flags": [
+      "neo_violation"
+    ]
   },
   {
     "id": "recipe_wgp2013_ha_3",
@@ -178661,7 +178988,8 @@
     ],
     "total": 48,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2013_ha.png"
   },
@@ -178935,7 +179263,8 @@
     ],
     "total": 23,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2013_ha.png"
   },
@@ -180143,7 +180472,8 @@
     ],
     "total": 53,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2013_kana.png"
   },
@@ -182035,7 +182365,8 @@
     ],
     "total": 56,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2013_na.png"
   },
@@ -182820,7 +183151,8 @@
     ],
     "total": 49,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2013_oka.png"
   },
@@ -183586,7 +183918,8 @@
     ],
     "total": 50,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2013_oka.png"
   },
@@ -183674,7 +184007,8 @@
     ],
     "total": 48,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2013_oka.png"
   },
@@ -183830,7 +184164,8 @@
     ],
     "total": 61,
     "flags": [
-      "over"
+      "over",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2013_oreyome.png"
   },
@@ -184043,7 +184378,8 @@
     ],
     "total": 49,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2013_oreyome.png"
   },
@@ -184453,7 +184789,8 @@
     ],
     "total": 52,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2013_oreyome.png"
   },
@@ -185577,7 +185914,8 @@
     ],
     "total": 51,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2013_oreyome.png"
   },
@@ -185859,7 +186197,8 @@
     "total": 50,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2013_oreyome.png"
   },
@@ -186267,7 +186606,8 @@
     ],
     "total": 48,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2013_oreyome.png"
   },
@@ -187081,7 +187421,10 @@
       }
     ],
     "total": 60,
-    "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2013_oreyome2.png"
+    "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2013_oreyome2.png",
+    "flags": [
+      "neo_violation"
+    ]
   },
   {
     "id": "recipe_wgp2013_oreyome2_4",
@@ -187516,7 +187859,8 @@
     ],
     "total": 55,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2013_oreyome2.png"
   },
@@ -187737,7 +188081,8 @@
     ],
     "total": 49,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2013_oreyome2.png"
   },
@@ -189066,7 +189411,8 @@
     ],
     "total": 61,
     "flags": [
-      "over"
+      "over",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2013_osa.png"
   },
@@ -190287,7 +190633,8 @@
     ],
     "total": 49,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2013_osa.png"
   },
@@ -190410,7 +190757,10 @@
       }
     ],
     "total": 60,
-    "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2013_osa.png"
+    "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2013_osa.png",
+    "flags": [
+      "neo_violation"
+    ]
   },
   {
     "id": "recipe_wgp2013_osa_15",
@@ -190978,7 +191328,8 @@
     ],
     "total": 55,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2013_osa.png"
   },
@@ -191118,7 +191469,8 @@
     ],
     "total": 61,
     "flags": [
-      "over"
+      "over",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2013_osa.png"
   },
@@ -191735,7 +192087,8 @@
     ],
     "total": 48,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2013_sapp.png"
   },
@@ -191839,7 +192192,8 @@
     ],
     "total": 53,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2013_sapp.png"
   },
@@ -192363,7 +192717,8 @@
     ],
     "total": 48,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2013_sapp.png"
   },
@@ -192963,7 +193318,8 @@
     ],
     "total": 50,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2013_sen.png"
   },
@@ -193717,7 +194073,8 @@
     ],
     "total": 50,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2013_sen.png"
   },
@@ -193821,7 +194178,8 @@
     ],
     "total": 52,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2013_sen.png"
   },
@@ -194478,7 +194836,8 @@
     ],
     "total": 48,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2013_tokyo.png"
   },
@@ -194679,7 +195038,8 @@
     ],
     "total": 50,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2013_tokyo.png"
   },
@@ -195276,7 +195636,8 @@
     ],
     "total": 50,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2013_tokyo.png"
   },
@@ -195562,7 +195923,8 @@
     ],
     "total": 49,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2013_tokyo.png"
   },
@@ -195779,7 +196141,8 @@
     "total": 50,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2013_tokyo.png"
   },
@@ -196969,7 +197332,8 @@
     ],
     "total": 55,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2014_hakata.png"
   },
@@ -197182,7 +197546,8 @@
     ],
     "total": 52,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2014_hakata.png"
   },
@@ -197569,7 +197934,8 @@
     ],
     "total": 56,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2014_hakata.png"
   },
@@ -197661,7 +198027,8 @@
     ],
     "total": 50,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2014_hakata.png"
   },
@@ -197722,7 +198089,8 @@
     "total": 32,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2014_hakata.png"
   },
@@ -198311,7 +198679,8 @@
     ],
     "total": 51,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2014_kanazawa.png"
   },
@@ -198403,7 +198772,8 @@
     ],
     "total": 52,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2014_kanazawa.png"
   },
@@ -199020,7 +199390,8 @@
     ],
     "total": 50,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2014_kanazawa.png"
   },
@@ -199101,7 +199472,8 @@
     "total": 48,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2014_kanazawa.png"
   },
@@ -200341,7 +200713,10 @@
       }
     ],
     "total": 60,
-    "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2014_nagoya.png"
+    "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2014_nagoya.png",
+    "flags": [
+      "neo_violation"
+    ]
   },
   {
     "id": "recipe_wgp2014_nagoya_13",
@@ -200427,7 +200802,8 @@
     ],
     "total": 51,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2014_nagoya.png"
   },
@@ -201212,7 +201588,8 @@
     ],
     "total": 49,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2014_oka.png"
   },
@@ -201417,7 +201794,8 @@
     ],
     "total": 49,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2014_oka.png"
   },
@@ -201859,7 +202237,10 @@
       }
     ],
     "total": 60,
-    "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2014_oka.png"
+    "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2014_oka.png",
+    "flags": [
+      "neo_violation"
+    ]
   },
   {
     "id": "recipe_wgp2014_oka_14",
@@ -201954,7 +202335,8 @@
     "total": 54,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2014_oka.png"
   },
@@ -203201,7 +203583,8 @@
     ],
     "total": 51,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2014_osaka.png"
   },
@@ -203306,7 +203689,8 @@
     "total": 49,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2014_osaka.png"
   },
@@ -204380,7 +204764,8 @@
     ],
     "total": 49,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2014_sapporo.png"
   },
@@ -204710,7 +205095,8 @@
     ],
     "total": 49,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2014_sapporo.png"
   },
@@ -204807,7 +205193,8 @@
     "total": 49,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2014_sapporo.png"
   },
@@ -204868,7 +205255,8 @@
     "total": 23,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2014_sapporo.png"
   },
@@ -205843,7 +206231,8 @@
     ],
     "total": 48,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2014_sen.png"
   },
@@ -206611,7 +207000,8 @@
     ],
     "total": 50,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2014_tokyo.png"
   },
@@ -207081,7 +207471,8 @@
     ],
     "total": 48,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2014_tokyo.png"
   },
@@ -207181,7 +207572,8 @@
     ],
     "total": 51,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2014_tokyo.png"
   },
@@ -207851,7 +208243,8 @@
     ],
     "total": 48,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2014_tokyo.png"
   },
@@ -207980,7 +208373,8 @@
     "total": 62,
     "flags": [
       "over",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2014_tokyo.png"
   },
@@ -208712,7 +209106,8 @@
     ],
     "total": 51,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2015_hakata.png"
   },
@@ -209001,7 +209396,8 @@
     ],
     "total": 50,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2015_hakata.png"
   },
@@ -209551,7 +209947,8 @@
     "total": 52,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2015_hakata.png"
   },
@@ -209836,7 +210233,8 @@
     ],
     "total": 49,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2015_kanazawa.png"
   },
@@ -210730,7 +211128,10 @@
       }
     ],
     "total": 60,
-    "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2015_kanazawa.png"
+    "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2015_kanazawa.png",
+    "flags": [
+      "neo_violation"
+    ]
   },
   {
     "id": "recipe_wgp2015_kanazawa_12",
@@ -210929,7 +211330,8 @@
     ],
     "total": 45,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2015_kanazawa.png"
   },
@@ -211009,7 +211411,8 @@
     ],
     "total": 49,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2015_nagoya.png"
   },
@@ -211201,7 +211604,8 @@
     ],
     "total": 48,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2015_nagoya.png"
   },
@@ -212279,7 +212683,8 @@
     ],
     "total": 29,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2015_nagoya.png"
   },
@@ -212665,7 +213070,8 @@
     ],
     "total": 48,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2015_okayama.png"
   },
@@ -212753,7 +213159,8 @@
     ],
     "total": 53,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2015_okayama.png"
   },
@@ -214265,7 +214672,8 @@
     ],
     "total": 51,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2015_osaka.png"
   },
@@ -214446,7 +214854,8 @@
     ],
     "total": 48,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2015_osaka.png"
   },
@@ -214542,7 +214951,8 @@
     ],
     "total": 49,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2015_osaka.png"
   },
@@ -215232,7 +215642,8 @@
     ],
     "total": 50,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2015_sapporo.png"
   },
@@ -216178,7 +216589,8 @@
     ],
     "total": 57,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2015_sapporo.png"
   },
@@ -216714,7 +217126,8 @@
     ],
     "total": 49,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2015_sendai.png"
   },
@@ -217432,7 +217845,8 @@
     ],
     "total": 58,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2015_sendai.png"
   },
@@ -217645,7 +218059,8 @@
     ],
     "total": 53,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2015_sendai.png"
   },
@@ -218211,7 +218626,8 @@
     ],
     "total": 50,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2015_tokyo.png"
   },
@@ -218388,7 +218804,8 @@
     ],
     "total": 52,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2015_tokyo.png"
   },
@@ -218941,7 +219358,8 @@
     ],
     "total": 51,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2015_tokyo.png"
   },
@@ -220626,7 +221044,8 @@
     ],
     "total": 53,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2016_hakata.png"
   },
@@ -220811,7 +221230,8 @@
     ],
     "total": 49,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2016_hakata.png"
   },
@@ -221729,7 +222149,8 @@
     ],
     "total": 50,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2016_kanazawa.png"
   },
@@ -221938,7 +222359,8 @@
     ],
     "total": 49,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2016_kanazawa.png"
   },
@@ -222155,7 +222577,8 @@
     ],
     "total": 48,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2016_kanazawa.png"
   },
@@ -222726,7 +223149,8 @@
     ],
     "total": 66,
     "flags": [
-      "over"
+      "over",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2016_nagoya.png"
   },
@@ -223092,7 +223516,8 @@
     "total": 61,
     "flags": [
       "over",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2016_nagoya.png"
   },
@@ -223536,7 +223961,8 @@
     ],
     "total": 61,
     "flags": [
-      "over"
+      "over",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2016_okayama.png"
   },
@@ -224129,7 +224555,8 @@
     "total": 57,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2016_okayama.png"
   },
@@ -224443,7 +224870,8 @@
     ],
     "total": 49,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2016_okayama.png"
   },
@@ -225020,7 +225448,8 @@
     "total": 50,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2016_osaka.png"
   },
@@ -225112,7 +225541,8 @@
     ],
     "total": 53,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2016_osaka.png"
   },
@@ -226599,7 +227029,8 @@
     ],
     "total": 33,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2016_sapporo.png"
   },
@@ -227356,7 +227787,8 @@
     ],
     "total": 61,
     "flags": [
-      "over"
+      "over",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2016_sendai.png"
   },
@@ -227922,7 +228354,8 @@
     ],
     "total": 49,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2016_tokyo.png"
   },
@@ -228322,7 +228755,8 @@
     ],
     "total": 51,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2016_tokyo.png"
   },
@@ -228446,7 +228880,8 @@
     ],
     "total": 48,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2016_tokyo.png"
   },
@@ -228558,7 +228993,8 @@
     ],
     "total": 54,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2016_tokyo.png"
   },
@@ -228655,7 +229091,8 @@
     "total": 48,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2016_tokyo.png"
   },
@@ -229537,7 +229974,10 @@
       }
     ],
     "total": 60,
-    "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2016_tokyo.png"
+    "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2016_tokyo.png",
+    "flags": [
+      "neo_violation"
+    ]
   },
   {
     "id": "recipe_wgp2016_tokyo_18",
@@ -230051,7 +230491,8 @@
     ],
     "total": 34,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wpg2010_ha.png"
   },
@@ -230603,7 +231044,8 @@
     ],
     "total": 48,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wpg2010_na.png"
   },
@@ -230823,7 +231265,8 @@
     ],
     "total": 52,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wpg2010_ok.png"
   },
@@ -231155,7 +231598,8 @@
     ],
     "total": 27,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wpg2010_ok.png"
   },
@@ -231507,7 +231951,8 @@
     ],
     "total": 51,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wpg2010_oo.png"
   },
@@ -231871,7 +232316,8 @@
     ],
     "total": 42,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wpg2010_sa.png"
   },
@@ -232303,7 +232749,8 @@
     ],
     "total": 48,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wpg2010_se.png"
   },
@@ -232709,7 +233156,8 @@
     ],
     "total": 34,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wpg2010_tokyo.png"
   },
@@ -232886,7 +233334,8 @@
     ],
     "total": 50,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wpg2010_yo.png"
   },
@@ -233012,7 +233461,8 @@
     ],
     "total": 11,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wpg2010_yo.png"
   },
@@ -234213,7 +234663,8 @@
     ],
     "total": 57,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2017_hakata.png"
   },
@@ -234990,7 +235441,10 @@
       }
     ],
     "total": 60,
-    "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2017_hakata.png"
+    "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2017_hakata.png",
+    "flags": [
+      "neo_violation"
+    ]
   },
   {
     "id": "wgp2017_hakata_9",
@@ -235169,7 +235623,8 @@
     ],
     "total": 48,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2017_hakata.png"
   },
@@ -236544,7 +236999,8 @@
     ],
     "total": 50,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2017_nagoya.png"
   },
@@ -236883,7 +237339,8 @@
     "total": 52,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2017_nagoya.png"
   },
@@ -236995,7 +237452,8 @@
     ],
     "total": 51,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2017_nagoya.png"
   },
@@ -237924,7 +238382,8 @@
     ],
     "total": 48,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2017_okayama.png"
   },
@@ -238012,7 +238471,8 @@
     ],
     "total": 53,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2017_okayama.png"
   },
@@ -239097,7 +239557,8 @@
     ],
     "total": 48,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2017_osaka.png"
   },
@@ -240142,7 +240603,8 @@
     ],
     "total": 52,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2017_osaka.png"
   },
@@ -240557,7 +241019,8 @@
     ],
     "total": 48,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2017_osaka.png"
   },
@@ -241251,7 +241714,8 @@
     ],
     "total": 50,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2017_osaka.png"
   },
@@ -241420,7 +241884,8 @@
     ],
     "total": 57,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2017_sapporo.png"
   },
@@ -241632,7 +242097,8 @@
     ],
     "total": 48,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2017_sapporo.png"
   },
@@ -242673,7 +243139,8 @@
     ],
     "total": 56,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2017_tokyo.png"
   },
@@ -244854,7 +245321,8 @@
     ],
     "total": 56,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2017_tokyo.png"
   },
@@ -244958,7 +245426,8 @@
     ],
     "total": 51,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2017_tokyo.png"
   },
@@ -245350,7 +245819,8 @@
     ],
     "total": 57,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2017_yamagata.png"
   },
@@ -245474,7 +245944,8 @@
     ],
     "total": 56,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2017_yamagata.png"
   },
@@ -245840,7 +246311,8 @@
     ],
     "total": 58,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2018_hakata.png"
   },
@@ -245932,7 +246404,8 @@
     ],
     "total": 50,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2018_hakata.png"
   },
@@ -246487,7 +246960,8 @@
     ],
     "total": 54,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2018_hakata.png"
   },
@@ -246795,7 +247269,8 @@
     ],
     "total": 49,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2018_hakata.png"
   },
@@ -246887,7 +247362,8 @@
     ],
     "total": 49,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2018_hakata.png"
   },
@@ -247581,7 +248057,8 @@
     ],
     "total": 50,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2018_kanazawa.png"
   },
@@ -247693,7 +248170,8 @@
     ],
     "total": 52,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2018_kanazawa.png"
   },
@@ -248292,7 +248770,8 @@
     ],
     "total": 54,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2018_kanazawa.png"
   },
@@ -248388,7 +248867,8 @@
     ],
     "total": 49,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2018_kanazawa.png"
   },
@@ -248775,7 +249255,8 @@
     ],
     "total": 50,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2018_kanazawa.png"
   },
@@ -249046,7 +249527,8 @@
     "total": 50,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2018_nagoya.png"
   },
@@ -249613,7 +250095,8 @@
     "total": 58,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2018_nagoya.png"
   },
@@ -249717,7 +250200,8 @@
     ],
     "total": 52,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2018_nagoya.png"
   },
@@ -249941,7 +250425,10 @@
       }
     ],
     "total": 60,
-    "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2018_nagoya.png"
+    "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2018_nagoya.png",
+    "flags": [
+      "neo_violation"
+    ]
   },
   {
     "id": "wgp2018_nagoya_10",
@@ -250278,7 +250765,8 @@
     ],
     "total": 48,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2018_nagoya.png"
   },
@@ -250491,7 +250979,8 @@
     ],
     "total": 48,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2018_nagoya.png"
   },
@@ -250741,7 +251230,8 @@
     ],
     "total": 13,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2018_nagoya.png"
   },
@@ -251518,7 +252008,8 @@
     ],
     "total": 48,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2018_okayama.png"
   },
@@ -251634,7 +252125,8 @@
     ],
     "total": 51,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2018_okayama.png"
   },
@@ -252223,7 +252715,8 @@
     ],
     "total": 49,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2018_okayama.png"
   },
@@ -252475,7 +252968,8 @@
     ],
     "total": 56,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2018_osaka.png"
   },
@@ -252712,7 +253206,8 @@
     ],
     "total": 48,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2018_osaka.png"
   },
@@ -252989,7 +253484,8 @@
     ],
     "total": 50,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2018_osaka.png"
   },
@@ -253093,7 +253589,8 @@
     ],
     "total": 53,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2018_osaka.png"
   },
@@ -254244,7 +254741,8 @@
     ],
     "total": 48,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2018_sapporo.png"
   },
@@ -254775,7 +255273,8 @@
     ],
     "total": 55,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2018_sapporo.png"
   },
@@ -255000,7 +255499,8 @@
     ],
     "total": 51,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2018_sapporo.png"
   },
@@ -255096,7 +255596,8 @@
     ],
     "total": 49,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2018_sapporo.png"
   },
@@ -255654,7 +256155,8 @@
     ],
     "total": 49,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2018_sendai.png"
   },
@@ -255882,7 +256384,8 @@
     ],
     "total": 50,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2018_sendai.png"
   },
@@ -255986,7 +256489,8 @@
     ],
     "total": 51,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2018_sendai.png"
   },
@@ -256603,7 +257107,8 @@
     ],
     "total": 64,
     "flags": [
-      "over"
+      "over",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2018_tokyo.png"
   },
@@ -256703,7 +257208,8 @@
     ],
     "total": 48,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2018_tokyo.png"
   },
@@ -256944,7 +257450,8 @@
     ],
     "total": 50,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2018_tokyo.png"
   },
@@ -257068,7 +257575,8 @@
     ],
     "total": 50,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2018_tokyo.png"
   },
@@ -257759,7 +258267,8 @@
     ],
     "total": 48,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2018_tokyo.png"
   },
@@ -258349,7 +258858,8 @@
     ],
     "total": 28,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2018_tokyo.png"
   },
@@ -258454,7 +258964,8 @@
     "total": 50,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2019_nagoya.png"
   },
@@ -259027,7 +259538,8 @@
     ],
     "total": 52,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2019_nagoya.png"
   },
@@ -259128,7 +259640,8 @@
     "total": 33,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2019_nagoya.png"
   },
@@ -259229,7 +259742,8 @@
     "total": 50,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2019_osaka.png"
   },
@@ -259338,7 +259852,8 @@
     "total": 50,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2019_osaka.png"
   },
@@ -259580,7 +260095,8 @@
     ],
     "total": 49,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2019_osaka.png"
   },
@@ -259681,7 +260197,8 @@
     "total": 48,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2019_osaka.png"
   },
@@ -260006,7 +260523,8 @@
     ],
     "total": 51,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2019_sapporo.png"
   },
@@ -260839,7 +261357,8 @@
     "total": 51,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2019_sendai.png"
   },
@@ -261060,7 +261579,8 @@
     ],
     "total": 48,
     "flags": [
-      "incomplete"
+      "incomplete",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2019_sendai.png"
   },
@@ -261157,7 +261677,8 @@
     "total": 51,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2019_sendai.png"
   },
@@ -261351,7 +261872,8 @@
     "total": 55,
     "flags": [
       "incomplete",
-      "needs_review"
+      "needs_review",
+      "neo_violation"
     ],
     "source_img": "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2019_sendai.png"
   },
