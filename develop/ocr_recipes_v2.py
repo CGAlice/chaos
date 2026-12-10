@@ -121,7 +121,7 @@ for _k in CARD_MAP:
     _BY_SHAPE.setdefault(re.sub(r"[^0-9]", "", _k.split("-", 1)[-1]), []).append(_k)
 
 
-def _variants(s: str, depth: int = 2):
+def _variants(s: str, depth: int = 3):
     out = {s}
     frontier = {s}
     for _ in range(depth):
@@ -136,12 +136,30 @@ def _variants(s: str, depth: int = 2):
     return out
 
 
+_KANJI_PREFIX = [("々", "妖々"), ("妖", "妖々"), ("永", "永夜"), ("夜", "永夜"),
+                 ("紅", "紅魔"), ("魔", "紅魔"), ("花", "花風"), ("風", "花風")]
+
+
+def _edit1(a: str, b: str) -> bool:
+    if abs(len(a) - len(b)) > 1 or a == b:
+        return False
+    if len(a) == len(b):
+        return sum(x != y for x, y in zip(a, b)) == 1
+    s, l = (a, b) if len(a) < len(b) else (b, a)
+    return any(l[:i] + l[i + 1:] == s for i in range(len(l)))
+
+
 def _fix_prefix(pre: str) -> list[str]:
+    for ch, k in _KANJI_PREFIX:
+        if ch in pre:
+            return [k]
     cands = [pre] if pre in _PREFIXES else []
     cands += [v for v in _variants(pre) if v in _PREFIXES and v != pre]
     # S/F の / が F・I・A などに化けるケース (SFF, SIF, SI, SF, SA)
     if pre[0] == "S" and len(pre) <= 3 and "S/F" not in cands:
         cands.append("S/F")
+    # 1文字の抜け・余分・置換 (TPS → TPSP など)
+    cands += sorted(p for p in _PREFIXES if _edit1(pre, p) and p not in cands and len(p) >= 2)
     return cands or [pre]
 
 
@@ -151,16 +169,25 @@ def normalize_cardno(raw: str) -> str | None:
     s = re.sub(r"\(.*$", "", s)
     if s in CARD_SET:
         return s
-    if "-" not in s or not re.search(r"\d", s):
+    if "-" not in s:
         return None
     pre, rest = s.split("-", 1)
-    if not (1 <= len(pre) <= 6) or not (1 <= len(rest) <= 8) or not re.match(r"^[A-Z0-9/]+$", pre + rest):
+    if not (1 <= len(pre) <= 6) or not (1 <= len(rest) <= 8):
         return None
+    if not re.match(r"^[A-Z0-9/]+$", rest) or not re.match(r"^[A-Z0-9/々\u4e00-\u9fff]+$", pre):
+        return None
+    # 見出し行の化け (O7A-FO など) を除外: 番号部分に数字らしい文字が2つ以上必要
+    if sum(ch in "0123456789OIDQ" for ch in rest) < 2:
+        return None
+    rests = [rest] + [rest[:i] + rest[i + 1:] for i in range(len(rest)) if len(rest) > 3]
     for p in _fix_prefix(pre):
-        for r in sorted(_variants(rest), key=lambda v: sum(a != b for a, b in zip(v, rest))):
-            if f"{p}-{r}" in CARD_SET:
-                return f"{p}-{r}"
+        for rr in rests:
+            for r in sorted(_variants(rr), key=lambda v: sum(a != b for a, b in zip(v, rr))):
+                if f"{p}-{r}" in CARD_SET:
+                    return f"{p}-{r}"
     # 末尾のゴミ1文字 (BPR001L など)
+    if pre not in _PREFIXES and len(pre) < 2:
+        return None  # 「5-08」のようなゴミ
     if len(rest) > 2 and rest[-1].isalpha():
         return normalize_cardno(f"{pre}-{rest[:-1]}") or f"{pre}-{rest}"
     return f"{pre}-{rest}"
@@ -233,7 +260,8 @@ def fix_counts(deck: list[dict]) -> None:
             r["count"] = None
 
 
-def _strip_words(ink: np.ndarray, y0: int, y1: int, x0: int, x1: int, whitelist: str) -> list[dict]:
+def _strip_words(ink: np.ndarray, y0: int, y1: int, x0: int, x1: int, whitelist: str,
+                 lang: str = "eng", psm: str = "6") -> list[dict]:
     """ink の矩形を切り出して Tesseract で読み、ページ座標の単語リストを返す。"""
     crop = ink[y0:y1, max(0, x0):x1]
     img = Image.fromarray(np.where(crop, 0, 255).astype("uint8"))
@@ -241,8 +269,8 @@ def _strip_words(ink: np.ndarray, y0: int, y1: int, x0: int, x1: int, whitelist:
     with tempfile.NamedTemporaryFile(suffix=".png") as tmp:
         img.save(tmp.name)
         tsv = subprocess.run(
-            ["tesseract", tmp.name, "-", "--psm", "6", "-l", "eng",
-             "-c", f"tessedit_char_whitelist={whitelist}", "tsv"],
+            ["tesseract", tmp.name, "-", "--psm", psm, "-l", lang]
+            + (["-c", f"tessedit_char_whitelist={whitelist}"] if whitelist else []) + ["tsv"],
             capture_output=True, text=True, check=False, timeout=180,
         ).stdout
     out = []
@@ -269,7 +297,8 @@ def reread_deck(ink: np.ndarray, deck: list[dict], count_col: float | None) -> l
     for w in _strip_words(ink, y0, y1, nx0, nx1, CARDNO_CHARS):
         n = normalize_cardno(w["text"])
         if n:
-            nums.append({"number": n, "yc": w["y"] + w["h"] / 2, "paren": "(" in w["text"]})
+            nums.append({"number": n, "yc": w["y"] + w["h"] / 2, "paren": "(" in w["text"],
+                         "raw_pre": w["text"].upper().split("-")[0]})
     # 同じ行が複数単語に分かれた場合は先頭だけ
     dedup = []
     for n in nums:
@@ -283,7 +312,21 @@ def reread_deck(ink: np.ndarray, deck: list[dict], count_col: float | None) -> l
     rows = []
     for n in dedup:
         near = [c for yc, c in counts if abs(yc - n["yc"]) < 9]
-        rows.append({"number": n["number"], "count": near[0] if near else 0, "paren": n["paren"], "yc": n["yc"]})
+        rows.append({"number": n["number"], "count": near[0] if near else 0, "paren": n["paren"], "yc": n["yc"],
+                     "exact": n["raw_pre"] == n["number"].split("-")[0]})
+    # card_map に無い番号は、その行だけ日本語OCRで読み直す (妖々-042 などの漢字接頭辞, TPsp の小文字)
+    for r in rows:
+        if r["number"] in CARD_SET and r.get("exact"):
+            continue
+        yc = int(r["yc"])
+        for lang in ("jpn", "jpn+eng"):
+            ws = _strip_words(ink, max(0, yc - 13), yc + 13, nx0, nx1, "", lang=lang, psm="7")
+            text = "".join(w["text"] for w in ws).replace("ー", "-").replace("—", "-").replace("–", "-")
+            m = re.search(r"([^\s(（]{1,6}-[A-Za-z0-9]{2,8})", text)
+            n = normalize_cardno(m.group(1)) if m else None
+            if n and n in CARD_SET:
+                r["number"] = n
+                break
     # 2段目で読めなかった行は1段目の結果で補う
     for r in deck:
         if not any(abs(x["yc"] - (r["y"] + 8)) < 14 for x in rows):
