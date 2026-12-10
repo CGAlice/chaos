@@ -4115,5 +4115,13194 @@
    }
   ],
   "partner": "IS-104"
+ },
+ "is_eb_05_1": {
+  "cards": [
+   {
+    "number": "IS-123",
+    "count": 4
+   },
+   {
+    "number": "IS-008",
+    "count": 4
+   },
+   {
+    "number": "IS-015",
+    "count": 4
+   },
+   {
+    "number": "IS-039",
+    "count": 1
+   },
+   {
+    "number": "IS-040",
+    "count": 3
+   },
+   {
+    "number": "IS-041",
+    "count": 3
+   },
+   {
+    "number": "IS-042",
+    "count": 3
+   },
+   {
+    "number": "IS-101",
+    "count": 4
+   },
+   {
+    "number": "IS-105",
+    "count": 2
+   },
+   {
+    "number": "IS-107",
+    "count": 4
+   },
+   {
+    "number": "IS-119",
+    "count": 2
+   },
+   {
+    "number": "IS-079",
+    "count": 2
+   },
+   {
+    "number": "IS-141",
+    "count": 3
+   },
+   {
+    "number": "IS-142",
+    "count": 3
+   },
+   {
+    "number": "IS-143",
+    "count": 4
+   },
+   {
+    "number": "IS-149",
+    "count": 4
+   },
+   {
+    "number": "IS-049",
+    "count": 2
+   },
+   {
+    "number": "IS-056",
+    "count": 3
+   },
+   {
+    "number": "IS-058",
+    "count": 2
+   },
+   {
+    "number": "IS-071",
+    "count": 3
+   }
+  ],
+  "partner": "IS-123"
+ },
+ "los04_1": {
+  "cards": [
+   {
+    "number": "LOS-BPR004",
+    "count": 4
+   },
+   {
+    "number": "LOS-197",
+    "count": 4
+   },
+   {
+    "number": "LOS-206",
+    "count": 4
+   },
+   {
+    "number": "LOS-241",
+    "count": 4
+   },
+   {
+    "number": "LOS-242",
+    "count": 4
+   },
+   {
+    "number": "LOS-254",
+    "count": 4
+   },
+   {
+    "number": "LOS-258",
+    "count": 4
+   },
+   {
+    "number": "LOS-279",
+    "count": 3
+   },
+   {
+    "number": "LOS-281",
+    "count": 2
+   },
+   {
+    "number": "LOS-282",
+    "count": 2
+   },
+   {
+    "number": "LOS-283",
+    "count": 2
+   },
+   {
+    "number": "LOS-289",
+    "count": 3
+   },
+   {
+    "number": "LOS-290",
+    "count": 3
+   },
+   {
+    "number": "LOS-234",
+    "count": 4
+   },
+   {
+    "number": "LOS-292",
+    "count": 3
+   },
+   {
+    "number": "LOS-223",
+    "count": 1
+   },
+   {
+    "number": "LOS-231",
+    "count": 1
+   },
+   {
+    "number": "LOS-264",
+    "count": 2
+   },
+   {
+    "number": "LOS-267",
+    "count": 2
+   },
+   {
+    "number": "LOS-273",
+    "count": 4
+   }
+  ],
+  "partner": "LOS-BPR004"
+ },
+ "nico_recipe49_1": {
+  "cards": [
+   {
+    "number": "IMO-002",
+    "count": 4
+   },
+   {
+    "number": "IMO-009",
+    "count": 4
+   },
+   {
+    "number": "IMO-017",
+    "count": 4
+   },
+   {
+    "number": "IMO-025",
+    "count": 2
+   },
+   {
+    "number": "IMO-026",
+    "count": 2
+   },
+   {
+    "number": "IMO-027",
+    "count": 2
+   },
+   {
+    "number": "IMO-038",
+    "count": 3
+   },
+   {
+    "number": "IMO-041",
+    "count": 3
+   },
+   {
+    "number": "IMO-075",
+    "count": 2
+   },
+   {
+    "number": "IMO-079",
+    "count": 1
+   },
+   {
+    "number": "IMO-081",
+    "count": 1
+   },
+   {
+    "number": "IMO-082",
+    "count": 1
+   },
+   {
+    "number": "IMO-088",
+    "count": 2
+   },
+   {
+    "number": "IMO-T11",
+    "count": 3
+   },
+   {
+    "number": "IMO-T12",
+    "count": 1
+   },
+   {
+    "number": "IMO-T13",
+    "count": 1
+   },
+   {
+    "number": "IMO-099",
+    "count": 5
+   },
+   {
+    "number": "IMO-100",
+    "count": 9
+   },
+   {
+    "number": "IMO-042",
+    "count": 4
+   },
+   {
+    "number": "IMO-056",
+    "count": 1
+   },
+   {
+    "number": "IMO-074",
+    "count": 3
+   },
+   {
+    "number": "IMO-T20",
+    "count": 2
+   }
+  ],
+  "partner": "IMO-002",
+  "note": "source lists IMO-099x5 IMO-100x9"
+ },
+ "ns_02_1": {
+  "cards": [
+   {
+    "number": "NS-006",
+    "count": 4
+   },
+   {
+    "number": "NS-003",
+    "count": 4
+   },
+   {
+    "number": "NS-004",
+    "count": 4
+   },
+   {
+    "number": "NS-010",
+    "count": 4
+   },
+   {
+    "number": "NS-013",
+    "count": 4
+   },
+   {
+    "number": "NS-017",
+    "count": 4
+   },
+   {
+    "number": "NS-018",
+    "count": 4
+   },
+   {
+    "number": "NS-023",
+    "count": 4
+   },
+   {
+    "number": "NS-041",
+    "count": 2
+   },
+   {
+    "number": "NS-042",
+    "count": 2
+   },
+   {
+    "number": "NS-043",
+    "count": 2
+   },
+   {
+    "number": "NS-044",
+    "count": 2
+   },
+   {
+    "number": "NS-045",
+    "count": 2
+   },
+   {
+    "number": "NS-046",
+    "count": 2
+   },
+   {
+    "number": "NS-047",
+    "count": 2
+   },
+   {
+    "number": "NS-049",
+    "count": 4
+   },
+   {
+    "number": "NS-029",
+    "count": 2
+   },
+   {
+    "number": "NS-031",
+    "count": 2
+   },
+   {
+    "number": "NS-033",
+    "count": 2
+   },
+   {
+    "number": "NS-038",
+    "count": 2
+   },
+   {
+    "number": "NS-039",
+    "count": 2
+   }
+  ],
+  "partner": "NS-006"
+ },
+ "re01_1": {
+  "cards": [
+   {
+    "number": "RE-BPR001",
+    "count": 4
+   },
+   {
+    "number": "RE-011",
+    "count": 4
+   },
+   {
+    "number": "RE-014",
+    "count": 4
+   },
+   {
+    "number": "RE-028",
+    "count": 4
+   },
+   {
+    "number": "RE-031",
+    "count": 2
+   },
+   {
+    "number": "RE-039",
+    "count": 4
+   },
+   {
+    "number": "RE-040",
+    "count": 2
+   },
+   {
+    "number": "RE-068",
+    "count": 3
+   },
+   {
+    "number": "RE-069",
+    "count": 3
+   },
+   {
+    "number": "RE-070",
+    "count": 4
+   },
+   {
+    "number": "RE-072",
+    "count": 3
+   },
+   {
+    "number": "RE-076",
+    "count": 2
+   },
+   {
+    "number": "RE-084",
+    "count": 1
+   },
+   {
+    "number": "RE-092",
+    "count": 4
+   },
+   {
+    "number": "RE-094",
+    "count": 4
+   },
+   {
+    "number": "RE-096",
+    "count": 2
+   },
+   {
+    "number": "RE-049",
+    "count": 3
+   },
+   {
+    "number": "RE-050",
+    "count": 2
+   },
+   {
+    "number": "RE-056",
+    "count": 1
+   },
+   {
+    "number": "RE-060",
+    "count": 2
+   },
+   {
+    "number": "RE-065",
+    "count": 2
+   }
+  ],
+  "partner": "RE-BPR001"
+ },
+ "re04_1": {
+  "cards": [
+   {
+    "number": "RE-BPR004",
+    "count": 4
+   },
+   {
+    "number": "RE-002",
+    "count": 2
+   },
+   {
+    "number": "RE-004",
+    "count": 4
+   },
+   {
+    "number": "RE-029",
+    "count": 2
+   },
+   {
+    "number": "RE-030",
+    "count": 4
+   },
+   {
+    "number": "RE-033",
+    "count": 4
+   },
+   {
+    "number": "RE-036",
+    "count": 4
+   },
+   {
+    "number": "RE-043",
+    "count": 4
+   },
+   {
+    "number": "RE-068",
+    "count": 3
+   },
+   {
+    "number": "RE-069",
+    "count": 3
+   },
+   {
+    "number": "RE-070",
+    "count": 3
+   },
+   {
+    "number": "RE-072",
+    "count": 2
+   },
+   {
+    "number": "RE-075",
+    "count": 2
+   },
+   {
+    "number": "RE-076",
+    "count": 2
+   },
+   {
+    "number": "RE-082",
+    "count": 3
+   },
+   {
+    "number": "RE-097",
+    "count": 4
+   },
+   {
+    "number": "RE-062",
+    "count": 4
+   },
+   {
+    "number": "RE-063",
+    "count": 3
+   },
+   {
+    "number": "RE-064",
+    "count": 1
+   },
+   {
+    "number": "RE-065",
+    "count": 2
+   }
+  ],
+  "partner": "RE-BPR004"
+ },
+ "ol04_1": {
+  "cards": [
+   {
+    "number": "OL-BPR004",
+    "count": 4
+   },
+   {
+    "number": "OL-003",
+    "count": 2
+   },
+   {
+    "number": "OL-005",
+    "count": 4
+   },
+   {
+    "number": "OL-012",
+    "count": 4
+   },
+   {
+    "number": "OL-019",
+    "count": 4
+   },
+   {
+    "number": "OL-021",
+    "count": 4
+   },
+   {
+    "number": "OL-023",
+    "count": 4
+   },
+   {
+    "number": "OL-072",
+    "count": 3
+   },
+   {
+    "number": "OL-073",
+    "count": 4
+   },
+   {
+    "number": "OL-076",
+    "count": 3
+   },
+   {
+    "number": "OL-080",
+    "count": 4
+   },
+   {
+    "number": "OL-081",
+    "count": 2
+   },
+   {
+    "number": "OL-091",
+    "count": 4
+   },
+   {
+    "number": "OL-094",
+    "count": 4
+   },
+   {
+    "number": "OL-046",
+    "count": 2
+   },
+   {
+    "number": "OL-051",
+    "count": 2
+   },
+   {
+    "number": "OL-055",
+    "count": 3
+   },
+   {
+    "number": "OL-056",
+    "count": 2
+   },
+   {
+    "number": "OL-066",
+    "count": 1
+   }
+  ],
+  "partner": "OL-BPR004"
+ },
+ "recipe_2016_ocr4": {
+  "cards": [
+   {
+    "number": "TPSP-UD005",
+    "count": 4
+   },
+   {
+    "number": "TPSP-UD001",
+    "count": 4
+   },
+   {
+    "number": "TPSP-UD002",
+    "count": 4
+   },
+   {
+    "number": "TPSP-UD004",
+    "count": 2
+   },
+   {
+    "number": "花風-PR006",
+    "count": 4
+   },
+   {
+    "number": "妖々-T08",
+    "count": 4
+   },
+   {
+    "number": "TP-182",
+    "count": 1
+   },
+   {
+    "number": "TP-233",
+    "count": 4
+   },
+   {
+    "number": "TP-PR004",
+    "count": 2
+   },
+   {
+    "number": "TPSP-023",
+    "count": 2
+   },
+   {
+    "number": "TPSP-024",
+    "count": 2
+   },
+   {
+    "number": "TPSP-UDPR001",
+    "count": 3
+   },
+   {
+    "number": "花風-030",
+    "count": 1
+   },
+   {
+    "number": "TP-240",
+    "count": 1
+   },
+   {
+    "number": "TPSP-UD006",
+    "count": 3
+   },
+   {
+    "number": "永夜-059",
+    "count": 3
+   },
+   {
+    "number": "花風-024",
+    "count": 3
+   },
+   {
+    "number": "妖々-049",
+    "count": 3
+   },
+   {
+    "number": "TPSP-028",
+    "count": 1
+   },
+   {
+    "number": "TPSP-034",
+    "count": 3
+   },
+   {
+    "number": "TPSP-036",
+    "count": 1
+   },
+   {
+    "number": "花風-042",
+    "count": 1
+   },
+   {
+    "number": "花風-043",
+    "count": 2
+   },
+   {
+    "number": "妖々-081",
+    "count": 2
+   }
+  ],
+  "partner": "TPSP-UD005"
+ },
+ "recipe_2017_2": {
+  "cards": [
+   {
+    "number": "NGL-013",
+    "count": 4
+   },
+   {
+    "number": "NGL-001",
+    "count": 4
+   },
+   {
+    "number": "NGL-008",
+    "count": 3
+   },
+   {
+    "number": "NGL-026",
+    "count": 1
+   },
+   {
+    "number": "NGL-033",
+    "count": 1
+   },
+   {
+    "number": "NGL-038",
+    "count": 1
+   },
+   {
+    "number": "NGL-039",
+    "count": 2
+   },
+   {
+    "number": "NGL-067",
+    "count": 1
+   },
+   {
+    "number": "NGL-068",
+    "count": 25
+   },
+   {
+    "number": "NGL-071",
+    "count": 1
+   },
+   {
+    "number": "NGL-075",
+    "count": 1
+   },
+   {
+    "number": "NGL-077",
+    "count": 2
+   },
+   {
+    "number": "NGL-081",
+    "count": 1
+   },
+   {
+    "number": "NGL-083",
+    "count": 1
+   },
+   {
+    "number": "NGL-093",
+    "count": 2
+   },
+   {
+    "number": "NGL-040",
+    "count": 1
+   },
+   {
+    "number": "NGL-042",
+    "count": 1
+   },
+   {
+    "number": "NGL-046",
+    "count": 1
+   },
+   {
+    "number": "NGL-057",
+    "count": 1
+   },
+   {
+    "number": "NGL-058",
+    "count": 1
+   },
+   {
+    "number": "NGL-059",
+    "count": 1
+   },
+   {
+    "number": "NGL-060",
+    "count": 1
+   },
+   {
+    "number": "NGL-063",
+    "count": 2
+   },
+   {
+    "number": "NGL-064",
+    "count": 1
+   }
+  ],
+  "partner": "NGL-013",
+  "note": "source lists NGL-068x25"
+ },
+ "recipe_2018_ocr4": {
+  "cards": [
+   {
+    "number": "TPSP-UD015",
+    "count": 4
+   },
+   {
+    "number": "TP-PR006",
+    "count": 3
+   },
+   {
+    "number": "TPSP-015",
+    "count": 3
+   },
+   {
+    "number": "TPSP-UD007",
+    "count": 4
+   },
+   {
+    "number": "TPSP-UD016",
+    "count": 4
+   },
+   {
+    "number": "花風-014",
+    "count": 2
+   },
+   {
+    "number": "妖々-042",
+    "count": 2
+   },
+   {
+    "number": "妖々-043",
+    "count": 4
+   },
+   {
+    "number": "TPSP-022",
+    "count": 3
+   },
+   {
+    "number": "TPSP-UD008",
+    "count": 2
+   },
+   {
+    "number": "TPSP-UD017",
+    "count": 2
+   },
+   {
+    "number": "TPSP-UD020",
+    "count": 4
+   },
+   {
+    "number": "TPSP-UD021",
+    "count": 3
+   },
+   {
+    "number": "TPSP-UDPR001",
+    "count": 3
+   },
+   {
+    "number": "花風-031",
+    "count": 1
+   },
+   {
+    "number": "花風-034",
+    "count": 1
+   },
+   {
+    "number": "TPSP-019",
+    "count": 2
+   },
+   {
+    "number": "TPSP-UD006",
+    "count": 3
+   },
+   {
+    "number": "TPSP-029",
+    "count": 1
+   },
+   {
+    "number": "TPSP-036",
+    "count": 1
+   },
+   {
+    "number": "TPSP-UD010",
+    "count": 1
+   },
+   {
+    "number": "TPSP-UD014",
+    "count": 1
+   },
+   {
+    "number": "TPSP-UD018",
+    "count": 1
+   },
+   {
+    "number": "TPSP-UD022",
+    "count": 2
+   },
+   {
+    "number": "花風-043",
+    "count": 1
+   },
+   {
+    "number": "妖々-081",
+    "count": 2
+   }
+  ],
+  "partner": "TPSP-UD015"
+ },
+ "recipe_2019_1": {
+  "cards": [
+   {
+    "number": "NV-PR017",
+    "count": 4
+   },
+   {
+    "number": "NV-004",
+    "count": 4
+   },
+   {
+    "number": "NV-235",
+    "count": 1
+   },
+   {
+    "number": "NV-242",
+    "count": 4
+   },
+   {
+    "number": "NV-PR011",
+    "count": 2
+   },
+   {
+    "number": "NV-UD002",
+    "count": 4
+   },
+   {
+    "number": "CGS-PR004",
+    "count": 3
+   },
+   {
+    "number": "CS-PR005",
+    "count": 2
+   },
+   {
+    "number": "CS-PR006",
+    "count": 4
+   },
+   {
+    "number": "NV-303",
+    "count": 4
+   },
+   {
+    "number": "NV-T03",
+    "count": 4
+   },
+   {
+    "number": "NV-T05",
+    "count": 4
+   },
+   {
+    "number": "NV-118",
+    "count": 2
+   },
+   {
+    "number": "NV-318",
+    "count": 1
+   },
+   {
+    "number": "NV-365",
+    "count": 4
+   },
+   {
+    "number": "NV-UDPR001",
+    "count": 3
+   },
+   {
+    "number": "NV-175",
+    "count": 1
+   },
+   {
+    "number": "NV-273",
+    "count": 1
+   },
+   {
+    "number": "NV-278",
+    "count": 1
+   },
+   {
+    "number": "NV-287",
+    "count": 1
+   },
+   {
+    "number": "NV-351",
+    "count": 2
+   },
+   {
+    "number": "NV-UD001",
+    "count": 4
+   }
+  ],
+  "partner": "NV-PR017"
+ },
+ "recipe_2019_ocr3": {
+  "cards": [
+   {
+    "number": "TPSP-UD015",
+    "count": 4
+   },
+   {
+    "number": "TP-PR006",
+    "count": 2
+   },
+   {
+    "number": "CS-PR007",
+    "count": 1
+   },
+   {
+    "number": "TPSP-015",
+    "count": 2
+   },
+   {
+    "number": "TPSP-UD007",
+    "count": 4
+   },
+   {
+    "number": "TPSP-UD016",
+    "count": 4
+   },
+   {
+    "number": "TPSP-UD019",
+    "count": 2
+   },
+   {
+    "number": "永夜-007",
+    "count": 1
+   },
+   {
+    "number": "花風-014",
+    "count": 1
+   },
+   {
+    "number": "妖々-042",
+    "count": 3
+   },
+   {
+    "number": "妖々-043",
+    "count": 3
+   },
+   {
+    "number": "TP-233",
+    "count": 1
+   },
+   {
+    "number": "TP-273",
+    "count": 1
+   },
+   {
+    "number": "TPSP-023",
+    "count": 2
+   },
+   {
+    "number": "TPSP-UD008",
+    "count": 3
+   },
+   {
+    "number": "TPSP-UD017",
+    "count": 1
+   },
+   {
+    "number": "TPSP-UD020",
+    "count": 4
+   },
+   {
+    "number": "TPSP-UD021",
+    "count": 2
+   },
+   {
+    "number": "TPSP-UDPR001",
+    "count": 3
+   },
+   {
+    "number": "TPSP-UD006",
+    "count": 4
+   },
+   {
+    "number": "TPSP-UD009",
+    "count": 2
+   },
+   {
+    "number": "TPSP-036",
+    "count": 1
+   },
+   {
+    "number": "TPSP-UD010",
+    "count": 1
+   },
+   {
+    "number": "TPSP-UD014",
+    "count": 1
+   },
+   {
+    "number": "TPSP-UD018",
+    "count": 1
+   },
+   {
+    "number": "TPSP-UD022",
+    "count": 2
+   },
+   {
+    "number": "花風-043",
+    "count": 1
+   },
+   {
+    "number": "紅魔-056",
+    "count": 1
+   },
+   {
+    "number": "妖々-081",
+    "count": 2
+   }
+  ],
+  "partner": "TPSP-UD015"
+ },
+ "recipe_5th_osaka_12": {
+  "cards": [
+   {
+    "number": "SKM-PR008",
+    "count": 4
+   },
+   {
+    "number": "CS-PR003",
+    "count": 2
+   },
+   {
+    "number": "PR-065",
+    "count": 3
+   },
+   {
+    "number": "SK-053",
+    "count": 1
+   },
+   {
+    "number": "SK-117",
+    "count": 2
+   },
+   {
+    "number": "SK-123",
+    "count": 3
+   },
+   {
+    "number": "SK-159",
+    "count": 3
+   },
+   {
+    "number": "SK-162",
+    "count": 3
+   },
+   {
+    "number": "SKM-013",
+    "count": 3
+   },
+   {
+    "number": "SKM-032",
+    "count": 4
+   },
+   {
+    "number": "SKM-046",
+    "count": 1
+   },
+   {
+    "number": "SKM-PR002",
+    "count": 3
+   },
+   {
+    "number": "AT-086",
+    "count": 2
+   },
+   {
+    "number": "SK-087",
+    "count": 2
+   },
+   {
+    "number": "SK-091",
+    "count": 1
+   },
+   {
+    "number": "SK-191",
+    "count": 1
+   },
+   {
+    "number": "SKM-087",
+    "count": 1
+   },
+   {
+    "number": "SKM-092",
+    "count": 1
+   },
+   {
+    "number": "SKM-PR010",
+    "count": 1
+   },
+   {
+    "number": "AT-096",
+    "count": 2
+   },
+   {
+    "number": "SKM-096",
+    "count": 3
+   },
+   {
+    "number": "SKM-PR005",
+    "count": 4
+   },
+   {
+    "number": "SK-074",
+    "count": 2
+   },
+   {
+    "number": "SKM-057",
+    "count": 1
+   },
+   {
+    "number": "SKM-063",
+    "count": 1
+   },
+   {
+    "number": "SKM-PR003",
+    "count": 3
+   },
+   {
+    "number": "SKM-PR007",
+    "count": 3
+   }
+  ],
+  "partner": "SKM-PR008"
+ },
+ "recipe_5th_osaka_ocr22": {
+  "cards": [
+   {
+    "number": "永夜-029",
+    "count": 4
+   },
+   {
+    "number": "永夜-022",
+    "count": 4
+   },
+   {
+    "number": "永夜-037",
+    "count": 4
+   },
+   {
+    "number": "永夜-041",
+    "count": 4
+   },
+   {
+    "number": "永夜-043",
+    "count": 4
+   },
+   {
+    "number": "永夜-045",
+    "count": 2
+   },
+   {
+    "number": "永夜-046",
+    "count": 2
+   },
+   {
+    "number": "永夜-048",
+    "count": 4
+   },
+   {
+    "number": "永夜-065",
+    "count": 2
+   },
+   {
+    "number": "永夜-066",
+    "count": 2
+   },
+   {
+    "number": "永夜-067",
+    "count": 1
+   },
+   {
+    "number": "永夜-069",
+    "count": 2
+   },
+   {
+    "number": "永夜-071",
+    "count": 2
+   },
+   {
+    "number": "永夜-072",
+    "count": 1
+   },
+   {
+    "number": "永夜-075",
+    "count": 2
+   },
+   {
+    "number": "永夜-T17",
+    "count": 2
+   },
+   {
+    "number": "永夜-054",
+    "count": 2
+   },
+   {
+    "number": "永夜-058",
+    "count": 4
+   },
+   {
+    "number": "永夜-T10",
+    "count": 2
+   },
+   {
+    "number": "永夜-082",
+    "count": 1
+   },
+   {
+    "number": "永夜-083",
+    "count": 2
+   },
+   {
+    "number": "永夜-089",
+    "count": 4
+   },
+   {
+    "number": "永夜-090",
+    "count": 3
+   }
+  ],
+  "partner": "永夜-029"
+ },
+ "recipe_5th_tokyo_13": {
+  "cards": [
+   {
+    "number": "NV-195",
+    "count": 4
+   },
+   {
+    "number": "CS-PR001",
+    "count": 1
+   },
+   {
+    "number": "CS-PR002",
+    "count": 1
+   },
+   {
+    "number": "CS-PR003",
+    "count": 4
+   },
+   {
+    "number": "NV-189",
+    "count": 2
+   },
+   {
+    "number": "NV-190",
+    "count": 4
+   },
+   {
+    "number": "NV-191",
+    "count": 1
+   },
+   {
+    "number": "NV-192",
+    "count": 4
+   },
+   {
+    "number": "NV-199",
+    "count": 1
+   },
+   {
+    "number": "NV-200",
+    "count": 4
+   },
+   {
+    "number": "NV-201",
+    "count": 1
+   },
+   {
+    "number": "NV-202",
+    "count": 4
+   },
+   {
+    "number": "NV-PR001",
+    "count": 1
+   },
+   {
+    "number": "NV-116",
+    "count": 2
+   },
+   {
+    "number": "NV-163",
+    "count": 2
+   },
+   {
+    "number": "NV-T03",
+    "count": 3
+   },
+   {
+    "number": "NV-T05",
+    "count": 4
+   },
+   {
+    "number": "NV-118",
+    "count": 2
+   },
+   {
+    "number": "NV-166",
+    "count": 1
+   },
+   {
+    "number": "NV-217",
+    "count": 4
+   },
+   {
+    "number": "NV-084",
+    "count": 1
+   },
+   {
+    "number": "NV-206",
+    "count": 4
+   },
+   {
+    "number": "NV-207",
+    "count": 1
+   },
+   {
+    "number": "NV-208",
+    "count": 1
+   },
+   {
+    "number": "NV-209",
+    "count": 1
+   },
+   {
+    "number": "NV-210",
+    "count": 1
+   },
+   {
+    "number": "NV-211",
+    "count": 1
+   }
+  ],
+  "partner": "NV-195"
+ },
+ "recipe_5th_tokyo_ocr29": {
+  "cards": [
+   {
+    "number": "TP-250",
+    "count": 4
+   },
+   {
+    "number": "TP-013",
+    "count": 2
+   },
+   {
+    "number": "TP-122",
+    "count": 2
+   },
+   {
+    "number": "TP-206",
+    "count": 2
+   },
+   {
+    "number": "TP-214",
+    "count": 3
+   },
+   {
+    "number": "TP-224",
+    "count": 2
+   },
+   {
+    "number": "TP-244",
+    "count": 2
+   },
+   {
+    "number": "CS-PR003",
+    "count": 2
+   },
+   {
+    "number": "永夜-031",
+    "count": 4
+   },
+   {
+    "number": "妖々-038",
+    "count": 4
+   },
+   {
+    "number": "妖々-T07",
+    "count": 4
+   },
+   {
+    "number": "TP-182",
+    "count": 2
+   },
+   {
+    "number": "TP-189",
+    "count": 4
+   },
+   {
+    "number": "TP-T01",
+    "count": 3
+   },
+   {
+    "number": "TP-200",
+    "count": 2
+   },
+   {
+    "number": "TP-277",
+    "count": 4
+   },
+   {
+    "number": "TP-279",
+    "count": 4
+   },
+   {
+    "number": "TP-073",
+    "count": 3
+   },
+   {
+    "number": "TP-155",
+    "count": 1
+   },
+   {
+    "number": "TP-PR005",
+    "count": 4
+   },
+   {
+    "number": "PR-061",
+    "count": 2
+   }
+  ],
+  "partner": "TP-250"
+ },
+ "recipe_5th_tokyo_ocr30": {
+  "drop": true,
+  "note": "fragment of recipe_5th_tokyo_ocr29"
+ },
+ "recipe_ab_01_1": {
+  "cards": [
+   {
+    "number": "AB-001",
+    "count": 4
+   },
+   {
+    "number": "AB-004",
+    "count": 4
+   },
+   {
+    "number": "AB-011",
+    "count": 2
+   },
+   {
+    "number": "AB-012",
+    "count": 3
+   },
+   {
+    "number": "AB-019",
+    "count": 4
+   },
+   {
+    "number": "AB-020",
+    "count": 2
+   },
+   {
+    "number": "AB-022",
+    "count": 2
+   },
+   {
+    "number": "AB-030",
+    "count": 3
+   },
+   {
+    "number": "AB-035",
+    "count": 3
+   },
+   {
+    "number": "AB-036",
+    "count": 4
+   },
+   {
+    "number": "AB-T07",
+    "count": 4
+   },
+   {
+    "number": "AB-073",
+    "count": 4
+   },
+   {
+    "number": "AB-074",
+    "count": 2
+   },
+   {
+    "number": "AB-079",
+    "count": 2
+   },
+   {
+    "number": "AB-081",
+    "count": 2
+   },
+   {
+    "number": "AB-T14",
+    "count": 2
+   },
+   {
+    "number": "AB-093",
+    "count": 3
+   },
+   {
+    "number": "AB-050",
+    "count": 1
+   },
+   {
+    "number": "AB-062",
+    "count": 1
+   },
+   {
+    "number": "AB-068",
+    "count": 1
+   },
+   {
+    "number": "AB-069",
+    "count": 2
+   },
+   {
+    "number": "AB-071",
+    "count": 1
+   },
+   {
+    "number": "AB-T20",
+    "count": 4
+   }
+  ],
+  "partner": "AB-001"
+ },
+ "recipe_ab_04_1": {
+  "cards": [
+   {
+    "number": "AB-010",
+    "count": 4
+   },
+   {
+    "number": "AB-002",
+    "count": 4
+   },
+   {
+    "number": "AB-005",
+    "count": 4
+   },
+   {
+    "number": "AB-014",
+    "count": 4
+   },
+   {
+    "number": "AB-015",
+    "count": 1
+   },
+   {
+    "number": "AB-020",
+    "count": 1
+   },
+   {
+    "number": "AB-021",
+    "count": 4
+   },
+   {
+    "number": "AB-034",
+    "count": 2
+   },
+   {
+    "number": "AB-041",
+    "count": 4
+   },
+   {
+    "number": "AB-045",
+    "count": 2
+   },
+   {
+    "number": "AB-074",
+    "count": 2
+   },
+   {
+    "number": "AB-077",
+    "count": 1
+   },
+   {
+    "number": "AB-078",
+    "count": 3
+   },
+   {
+    "number": "AB-079",
+    "count": 2
+   },
+   {
+    "number": "AB-080",
+    "count": 2
+   },
+   {
+    "number": "AB-090",
+    "count": 1
+   },
+   {
+    "number": "AB-T14",
+    "count": 3
+   },
+   {
+    "number": "AB-092",
+    "count": 4
+   },
+   {
+    "number": "AB-T17",
+    "count": 2
+   },
+   {
+    "number": "AB-046",
+    "count": 1
+   },
+   {
+    "number": "AB-058",
+    "count": 2
+   },
+   {
+    "number": "AB-060",
+    "count": 1
+   },
+   {
+    "number": "AB-065",
+    "count": 1
+   },
+   {
+    "number": "AB-068",
+    "count": 2
+   },
+   {
+    "number": "AB-070",
+    "count": 1
+   },
+   {
+    "number": "AB-071",
+    "count": 2
+   }
+  ],
+  "partner": "AB-010"
+ },
+ "recipe_ab_05_1": {
+  "cards": [
+   {
+    "number": "AB-013",
+    "count": 4
+   },
+   {
+    "number": "AB-004",
+    "count": 4
+   },
+   {
+    "number": "AB-010",
+    "count": 3
+   },
+   {
+    "number": "AB-011",
+    "count": 2
+   },
+   {
+    "number": "AB-019",
+    "count": 4
+   },
+   {
+    "number": "AB-026",
+    "count": 4
+   },
+   {
+    "number": "AB-029",
+    "count": 4
+   },
+   {
+    "number": "AB-030",
+    "count": 2
+   },
+   {
+    "number": "AB-032",
+    "count": 3
+   },
+   {
+    "number": "AB-036",
+    "count": 4
+   },
+   {
+    "number": "AB-073",
+    "count": 4
+   },
+   {
+    "number": "AB-074",
+    "count": 1
+   },
+   {
+    "number": "AB-077",
+    "count": 1
+   },
+   {
+    "number": "AB-078",
+    "count": 1
+   },
+   {
+    "number": "AB-079",
+    "count": 2
+   },
+   {
+    "number": "AB-086",
+    "count": 1
+   },
+   {
+    "number": "AB-T13",
+    "count": 1
+   },
+   {
+    "number": "AB-092",
+    "count": 3
+   },
+   {
+    "number": "AB-100",
+    "count": 2
+   },
+   {
+    "number": "AB-053",
+    "count": 1
+   },
+   {
+    "number": "AB-057",
+    "count": 2
+   },
+   {
+    "number": "AB-060",
+    "count": 3
+   },
+   {
+    "number": "AB-062",
+    "count": 1
+   },
+   {
+    "number": "AB-068",
+    "count": 2
+   },
+   {
+    "number": "AB-071",
+    "count": 1
+   }
+  ],
+  "partner": "AB-013"
+ },
+ "recipe_and_01_1": {
+  "cards": [
+   {
+    "number": "AW-001",
+    "count": 4
+   },
+   {
+    "number": "AW-008",
+    "count": 4
+   },
+   {
+    "number": "AW-011",
+    "count": 4
+   },
+   {
+    "number": "AW-014",
+    "count": 4
+   },
+   {
+    "number": "AW-020",
+    "count": 4
+   },
+   {
+    "number": "AW-026",
+    "count": 4
+   },
+   {
+    "number": "AW-031",
+    "count": 4
+   },
+   {
+    "number": "AW-033",
+    "count": 4
+   },
+   {
+    "number": "AW-077",
+    "count": 1
+   },
+   {
+    "number": "AW-080",
+    "count": 2
+   },
+   {
+    "number": "AW-083",
+    "count": 2
+   },
+   {
+    "number": "AW-089",
+    "count": 3
+   },
+   {
+    "number": "AW-092",
+    "count": 4
+   },
+   {
+    "number": "AW-097",
+    "count": 3
+   },
+   {
+    "number": "AW-099",
+    "count": 3
+   },
+   {
+    "number": "AW-050",
+    "count": 3
+   },
+   {
+    "number": "AW-052",
+    "count": 2
+   },
+   {
+    "number": "AW-061",
+    "count": 2
+   },
+   {
+    "number": "AW-066",
+    "count": 3
+   }
+  ],
+  "partner": "AW-001"
+ },
+ "recipe_and_04_1": {
+  "cards": [
+   {
+    "number": "AW-013",
+    "count": 4
+   },
+   {
+    "number": "AW-002",
+    "count": 4
+   },
+   {
+    "number": "AW-007",
+    "count": 3
+   },
+   {
+    "number": "AW-012",
+    "count": 4
+   },
+   {
+    "number": "AW-023",
+    "count": 4
+   },
+   {
+    "number": "AW-026",
+    "count": 4
+   },
+   {
+    "number": "AW-027",
+    "count": 3
+   },
+   {
+    "number": "AW-031",
+    "count": 4
+   },
+   {
+    "number": "AW-043",
+    "count": 4
+   },
+   {
+    "number": "AW-080",
+    "count": 2
+   },
+   {
+    "number": "AW-081",
+    "count": 2
+   },
+   {
+    "number": "AW-082",
+    "count": 2
+   },
+   {
+    "number": "AW-083",
+    "count": 2
+   },
+   {
+    "number": "AW-088",
+    "count": 2
+   },
+   {
+    "number": "AW-097",
+    "count": 2
+   },
+   {
+    "number": "AW-100",
+    "count": 4
+   },
+   {
+    "number": "AW-056",
+    "count": 2
+   },
+   {
+    "number": "AW-063",
+    "count": 3
+   },
+   {
+    "number": "AW-064",
+    "count": 2
+   },
+   {
+    "number": "AW-069",
+    "count": 2
+   },
+   {
+    "number": "AW-070",
+    "count": 1
+   }
+  ],
+  "partner": "AW-013"
+ },
+ "recipe_ab_06_1": {
+  "cards": [
+   {
+    "number": "AB-016",
+    "count": 4
+   },
+   {
+    "number": "AB-005",
+    "count": 4
+   },
+   {
+    "number": "AB-019",
+    "count": 4
+   },
+   {
+    "number": "AB-022",
+    "count": 4
+   },
+   {
+    "number": "AB-024",
+    "count": 4
+   },
+   {
+    "number": "AB-034",
+    "count": 2
+   },
+   {
+    "number": "AB-040",
+    "count": 4
+   },
+   {
+    "number": "AB-T07",
+    "count": 4
+   },
+   {
+    "number": "AB-073",
+    "count": 4
+   },
+   {
+    "number": "AB-077",
+    "count": 1
+   },
+   {
+    "number": "AB-078",
+    "count": 3
+   },
+   {
+    "number": "AB-079",
+    "count": 2
+   },
+   {
+    "number": "AB-086",
+    "count": 2
+   },
+   {
+    "number": "AB-T13",
+    "count": 1
+   },
+   {
+    "number": "AB-T14",
+    "count": 3
+   },
+   {
+    "number": "AB-099",
+    "count": 4
+   },
+   {
+    "number": "AB-050",
+    "count": 1
+   },
+   {
+    "number": "AB-059",
+    "count": 1
+   },
+   {
+    "number": "AB-068",
+    "count": 3
+   },
+   {
+    "number": "AB-071",
+    "count": 2
+   },
+   {
+    "number": "AB-T20",
+    "count": 3
+   }
+  ],
+  "partner": "AB-016"
+ },
+ "recipe_ab_07_1": {
+  "cards": [
+   {
+    "number": "AB-035",
+    "count": 4
+   },
+   {
+    "number": "AB-002",
+    "count": 4
+   },
+   {
+    "number": "AB-004",
+    "count": 4
+   },
+   {
+    "number": "AB-012",
+    "count": 3
+   },
+   {
+    "number": "AB-015",
+    "count": 3
+   },
+   {
+    "number": "AB-019",
+    "count": 4
+   },
+   {
+    "number": "AB-041",
+    "count": 4
+   },
+   {
+    "number": "AB-045",
+    "count": 4
+   },
+   {
+    "number": "AB-075",
+    "count": 4
+   },
+   {
+    "number": "AB-077",
+    "count": 1
+   },
+   {
+    "number": "AB-079",
+    "count": 2
+   },
+   {
+    "number": "AB-087",
+    "count": 4
+   },
+   {
+    "number": "AB-T14",
+    "count": 3
+   },
+   {
+    "number": "AB-093",
+    "count": 2
+   },
+   {
+    "number": "AB-100",
+    "count": 4
+   },
+   {
+    "number": "AB-048",
+    "count": 1
+   },
+   {
+    "number": "AB-053",
+    "count": 2
+   },
+   {
+    "number": "AB-060",
+    "count": 2
+   },
+   {
+    "number": "AB-068",
+    "count": 2
+   },
+   {
+    "number": "AB-070",
+    "count": 1
+   },
+   {
+    "number": "AB-071",
+    "count": 2
+   }
+  ],
+  "partner": "AB-035"
+ },
+ "recipe_and_06_1": {
+  "cards": [
+   {
+    "number": "AW-021",
+    "count": 4
+   },
+   {
+    "number": "AW-004",
+    "count": 4
+   },
+   {
+    "number": "AW-006",
+    "count": 4
+   },
+   {
+    "number": "AW-012",
+    "count": 4
+   },
+   {
+    "number": "AW-014",
+    "count": 4
+   },
+   {
+    "number": "AW-025",
+    "count": 4
+   },
+   {
+    "number": "AW-030",
+    "count": 4
+   },
+   {
+    "number": "AW-034",
+    "count": 2
+   },
+   {
+    "number": "AW-038",
+    "count": 2
+   },
+   {
+    "number": "AW-077",
+    "count": 1
+   },
+   {
+    "number": "AW-080",
+    "count": 2
+   },
+   {
+    "number": "AW-083",
+    "count": 2
+   },
+   {
+    "number": "AW-085",
+    "count": 1
+   },
+   {
+    "number": "AW-090",
+    "count": 2
+   },
+   {
+    "number": "AW-091",
+    "count": 1
+   },
+   {
+    "number": "AW-095",
+    "count": 3
+   },
+   {
+    "number": "AW-097",
+    "count": 2
+   },
+   {
+    "number": "AW-100",
+    "count": 4
+   },
+   {
+    "number": "AW-047",
+    "count": 2
+   },
+   {
+    "number": "AW-053",
+    "count": 4
+   },
+   {
+    "number": "AW-066",
+    "count": 2
+   },
+   {
+    "number": "AW-069",
+    "count": 2
+   }
+  ],
+  "partner": "AW-021"
+ },
+ "recipe_and_07_1": {
+  "cards": [
+   {
+    "number": "AW-029",
+    "count": 4
+   },
+   {
+    "number": "AW-003",
+    "count": 4
+   },
+   {
+    "number": "AW-006",
+    "count": 4
+   },
+   {
+    "number": "AW-024",
+    "count": 4
+   },
+   {
+    "number": "AW-025",
+    "count": 4
+   },
+   {
+    "number": "AW-035",
+    "count": 4
+   },
+   {
+    "number": "AW-036",
+    "count": 4
+   },
+   {
+    "number": "AW-037",
+    "count": 4
+   },
+   {
+    "number": "AW-041",
+    "count": 2
+   },
+   {
+    "number": "AW-077",
+    "count": 3
+   },
+   {
+    "number": "AW-084",
+    "count": 2
+   },
+   {
+    "number": "AW-088",
+    "count": 3
+   },
+   {
+    "number": "AW-091",
+    "count": 2
+   },
+   {
+    "number": "AW-097",
+    "count": 2
+   },
+   {
+    "number": "AW-098",
+    "count": 4
+   },
+   {
+    "number": "AW-046",
+    "count": 2
+   },
+   {
+    "number": "AW-059",
+    "count": 1
+   },
+   {
+    "number": "AW-067",
+    "count": 2
+   },
+   {
+    "number": "AW-068",
+    "count": 4
+   },
+   {
+    "number": "AW-074",
+    "count": 1
+   }
+  ],
+  "partner": "AW-029"
+ },
+ "recipe_and_08_1": {
+  "cards": [
+   {
+    "number": "AW-044",
+    "count": 4
+   },
+   {
+    "number": "AW-004",
+    "count": 4
+   },
+   {
+    "number": "AW-008",
+    "count": 4
+   },
+   {
+    "number": "AW-012",
+    "count": 4
+   },
+   {
+    "number": "AW-014",
+    "count": 4
+   },
+   {
+    "number": "AW-025",
+    "count": 4
+   },
+   {
+    "number": "AW-031",
+    "count": 4
+   },
+   {
+    "number": "AW-033",
+    "count": 3
+   },
+   {
+    "number": "AW-080",
+    "count": 3
+   },
+   {
+    "number": "AW-083",
+    "count": 2
+   },
+   {
+    "number": "AW-085",
+    "count": 2
+   },
+   {
+    "number": "AW-086",
+    "count": 2
+   },
+   {
+    "number": "AW-096",
+    "count": 4
+   },
+   {
+    "number": "AW-097",
+    "count": 2
+   },
+   {
+    "number": "AW-098",
+    "count": 4
+   },
+   {
+    "number": "AW-048",
+    "count": 2
+   },
+   {
+    "number": "AW-053",
+    "count": 2
+   },
+   {
+    "number": "AW-061",
+    "count": 2
+   },
+   {
+    "number": "AW-066",
+    "count": 2
+   },
+   {
+    "number": "AW-069",
+    "count": 2
+   }
+  ],
+  "partner": "AW-044"
+ },
+ "recipe_aoki_08_1": {
+  "cards": [
+   {
+    "number": "ARP-073",
+    "count": 4
+   },
+   {
+    "number": "ARP-055",
+    "count": 4
+   },
+   {
+    "number": "ARP-059",
+    "count": 4
+   },
+   {
+    "number": "ARP-062",
+    "count": 4
+   },
+   {
+    "number": "ARP-070",
+    "count": 4
+   },
+   {
+    "number": "ARP-076",
+    "count": 2
+   },
+   {
+    "number": "ARP-078",
+    "count": 4
+   },
+   {
+    "number": "ARP-095",
+    "count": 10
+   },
+   {
+    "number": "ARP-T08",
+    "count": 3
+   },
+   {
+    "number": "ARP-121",
+    "count": 3
+   },
+   {
+    "number": "ARP-124",
+    "count": 2
+   },
+   {
+    "number": "ARP-132",
+    "count": 2
+   },
+   {
+    "number": "ARP-133",
+    "count": 2
+   },
+   {
+    "number": "ARP-T10",
+    "count": 2
+   },
+   {
+    "number": "ARP-104",
+    "count": 3
+   },
+   {
+    "number": "ARP-107",
+    "count": 2
+   },
+   {
+    "number": "ARP-112",
+    "count": 3
+   },
+   {
+    "number": "ARP-114",
+    "count": 2
+   }
+  ],
+  "partner": "ARP-073",
+  "note": "source lists ARP-095x10"
+ },
+ "recipe_aria02_1": {
+  "cards": [
+   {
+    "number": "HA-006",
+    "count": 4
+   },
+   {
+    "number": "HA-001",
+    "count": 4
+   },
+   {
+    "number": "HA-005",
+    "count": 4
+   },
+   {
+    "number": "HA-027",
+    "count": 4
+   },
+   {
+    "number": "HA-039",
+    "count": 4
+   },
+   {
+    "number": "HA-042",
+    "count": 4
+   },
+   {
+    "number": "HA-043",
+    "count": 3
+   },
+   {
+    "number": "HA-046",
+    "count": 3
+   },
+   {
+    "number": "HA-076",
+    "count": 2
+   },
+   {
+    "number": "HA-077",
+    "count": 1
+   },
+   {
+    "number": "HA-078",
+    "count": 2
+   },
+   {
+    "number": "HA-080",
+    "count": 2
+   },
+   {
+    "number": "HA-084",
+    "count": 2
+   },
+   {
+    "number": "HA-091",
+    "count": 3
+   },
+   {
+    "number": "HA-094",
+    "count": 2
+   },
+   {
+    "number": "HA-098",
+    "count": 2
+   },
+   {
+    "number": "HA-099",
+    "count": 3
+   },
+   {
+    "number": "HA-050",
+    "count": 1
+   },
+   {
+    "number": "HA-056",
+    "count": 2
+   },
+   {
+    "number": "HA-059",
+    "count": 1
+   },
+   {
+    "number": "HA-060",
+    "count": 1
+   },
+   {
+    "number": "HA-062",
+    "count": 2
+   },
+   {
+    "number": "HA-069",
+    "count": 2
+   },
+   {
+    "number": "HA-070",
+    "count": 1
+   }
+  ],
+  "partner": "HA-006",
+  "note": "source table totals 59"
+ },
+ "recipe_au200_01_1": {
+  "cards": [
+   {
+    "number": "AU-119",
+    "count": 4
+   },
+   {
+    "number": "AU-124",
+    "count": 4
+   },
+   {
+    "number": "AU-130",
+    "count": 4
+   },
+   {
+    "number": "AU-133",
+    "count": 4
+   },
+   {
+    "number": "AU-134",
+    "count": 4
+   },
+   {
+    "number": "AU-137",
+    "count": 3
+   },
+   {
+    "number": "AU-148",
+    "count": 4
+   },
+   {
+    "number": "AU-151",
+    "count": 4
+   },
+   {
+    "number": "AU-152",
+    "count": 2
+   },
+   {
+    "number": "AU-166",
+    "count": 3
+   },
+   {
+    "number": "AU-167",
+    "count": 1
+   },
+   {
+    "number": "AU-170",
+    "count": 2
+   },
+   {
+    "number": "AU-171",
+    "count": 1
+   },
+   {
+    "number": "AU-174",
+    "count": 1
+   },
+   {
+    "number": "AU-175",
+    "count": 2
+   },
+   {
+    "number": "AU-177",
+    "count": 2
+   },
+   {
+    "number": "AU-180",
+    "count": 2
+   },
+   {
+    "number": "AU-181",
+    "count": 3
+   },
+   {
+    "number": "AU-155",
+    "count": 3
+   },
+   {
+    "number": "AU-161",
+    "count": 2
+   },
+   {
+    "number": "AU-163",
+    "count": 1
+   },
+   {
+    "number": "AU-164",
+    "count": 2
+   },
+   {
+    "number": "AU-165",
+    "count": 2
+   }
+  ],
+  "partner": "AU-119"
+ },
+ "recipe_au200_05_1": {
+  "cards": [
+   {
+    "number": "AU-122",
+    "count": 4
+   },
+   {
+    "number": "AU-133",
+    "count": 4
+   },
+   {
+    "number": "AU-134",
+    "count": 3
+   },
+   {
+    "number": "AU-135",
+    "count": 3
+   },
+   {
+    "number": "AU-136",
+    "count": 4
+   },
+   {
+    "number": "AU-138",
+    "count": 3
+   },
+   {
+    "number": "AU-139",
+    "count": 3
+   },
+   {
+    "number": "AU-140",
+    "count": 4
+   },
+   {
+    "number": "AU-141",
+    "count": 4
+   },
+   {
+    "number": "AU-143",
+    "count": 2
+   },
+   {
+    "number": "AU-166",
+    "count": 2
+   },
+   {
+    "number": "AU-168",
+    "count": 2
+   },
+   {
+    "number": "AU-170",
+    "count": 2
+   },
+   {
+    "number": "AU-173",
+    "count": 3
+   },
+   {
+    "number": "AU-176",
+    "count": 4
+   },
+   {
+    "number": "AU-177",
+    "count": 3
+   },
+   {
+    "number": "AU-156",
+    "count": 4
+   },
+   {
+    "number": "AU-158",
+    "count": 4
+   },
+   {
+    "number": "AU-164",
+    "count": 2
+   }
+  ],
+  "partner": "AU-122"
+ },
+ "recipe_au200_06_1": {
+  "cards": [
+   {
+    "number": "AU-125",
+    "count": 4
+   },
+   {
+    "number": "AU-120",
+    "count": 3
+   },
+   {
+    "number": "AU-124",
+    "count": 3
+   },
+   {
+    "number": "AU-129",
+    "count": 4
+   },
+   {
+    "number": "AU-132",
+    "count": 3
+   },
+   {
+    "number": "AU-144",
+    "count": 4
+   },
+   {
+    "number": "AU-146",
+    "count": 4
+   },
+   {
+    "number": "AU-149",
+    "count": 4
+   },
+   {
+    "number": "AU-151",
+    "count": 4
+   },
+   {
+    "number": "AU-166",
+    "count": 2
+   },
+   {
+    "number": "AU-167",
+    "count": 1
+   },
+   {
+    "number": "AU-170",
+    "count": 3
+   },
+   {
+    "number": "AU-174",
+    "count": 2
+   },
+   {
+    "number": "AU-175",
+    "count": 2
+   },
+   {
+    "number": "AU-176",
+    "count": 3
+   },
+   {
+    "number": "AU-177",
+    "count": 2
+   },
+   {
+    "number": "AU-179",
+    "count": 2
+   },
+   {
+    "number": "AU-155",
+    "count": 4
+   },
+   {
+    "number": "AU-160",
+    "count": 2
+   },
+   {
+    "number": "AU-164",
+    "count": 2
+   },
+   {
+    "number": "AU-165",
+    "count": 2
+   }
+  ],
+  "partner": "AU-125"
+ },
+ "recipe_bcf2009_ha_2": {
+  "cards": [
+   {
+    "number": "NP-037",
+    "count": 4
+   },
+   {
+    "number": "NP-038",
+    "count": 4
+   },
+   {
+    "number": "NP-039",
+    "count": 3
+   },
+   {
+    "number": "NP-040",
+    "count": 4
+   },
+   {
+    "number": "NP-042",
+    "count": 4
+   },
+   {
+    "number": "NP-043",
+    "count": 1
+   },
+   {
+    "number": "NP-044",
+    "count": 4
+   },
+   {
+    "number": "NP-046",
+    "count": 4
+   },
+   {
+    "number": "NP-048",
+    "count": 3
+   },
+   {
+    "number": "NP-049",
+    "count": 4
+   },
+   {
+    "number": "NP-028",
+    "count": 2
+   },
+   {
+    "number": "NP-029",
+    "count": 2
+   },
+   {
+    "number": "NP-060",
+    "count": 2
+   },
+   {
+    "number": "NP-033",
+    "count": 2
+   },
+   {
+    "number": "NP-062",
+    "count": 4
+   },
+   {
+    "number": "NP-075",
+    "count": 3
+   },
+   {
+    "number": "NP-053",
+    "count": 3
+   },
+   {
+    "number": "NP-054",
+    "count": 4
+   },
+   {
+    "number": "NP-055",
+    "count": 3
+   }
+  ],
+  "partner": "NP-037"
+ },
+ "recipe_bcf2009_ha_3": {
+  "cards": [
+   {
+    "number": "AP-002",
+    "count": 4
+   },
+   {
+    "number": "AP-010",
+    "count": 3
+   },
+   {
+    "number": "AP-019",
+    "count": 2
+   },
+   {
+    "number": "AP-020",
+    "count": 2
+   },
+   {
+    "number": "AP-076",
+    "count": 2
+   },
+   {
+    "number": "AP-081",
+    "count": 4
+   },
+   {
+    "number": "AP-082",
+    "count": 4
+   },
+   {
+    "number": "AP-085",
+    "count": 4
+   },
+   {
+    "number": "AP-086",
+    "count": 4
+   },
+   {
+    "number": "PR-021",
+    "count": 2
+   },
+   {
+    "number": "AP-025",
+    "count": 2
+   },
+   {
+    "number": "AP-028",
+    "count": 4
+   },
+   {
+    "number": "AP-066",
+    "count": 3
+   },
+   {
+    "number": "AP-068",
+    "count": 2
+   },
+   {
+    "number": "AP-070",
+    "count": 2
+   },
+   {
+    "number": "AP-072",
+    "count": 2
+   },
+   {
+    "number": "AP-030",
+    "count": 2
+   },
+   {
+    "number": "AP-031",
+    "count": 2
+   },
+   {
+    "number": "AP-091",
+    "count": 2
+   },
+   {
+    "number": "AP-094",
+    "count": 4
+   },
+   {
+    "number": "AP-098",
+    "count": 4
+   }
+  ],
+  "partner": "AP-002"
+ },
+ "recipe_bcf2009_na_2": {
+  "cards": [
+   {
+    "number": "NP-037",
+    "count": 4
+   },
+   {
+    "number": "NP-038",
+    "count": 4
+   },
+   {
+    "number": "NP-039",
+    "count": 2
+   },
+   {
+    "number": "NP-040",
+    "count": 4
+   },
+   {
+    "number": "NP-042",
+    "count": 4
+   },
+   {
+    "number": "NP-044",
+    "count": 3
+   },
+   {
+    "number": "NP-046",
+    "count": 3
+   },
+   {
+    "number": "NP-048",
+    "count": 4
+   },
+   {
+    "number": "NP-049",
+    "count": 4
+   },
+   {
+    "number": "NP-028",
+    "count": 3
+   },
+   {
+    "number": "NP-029",
+    "count": 3
+   },
+   {
+    "number": "NP-058",
+    "count": 2
+   },
+   {
+    "number": "NP-060",
+    "count": 2
+   },
+   {
+    "number": "NP-061",
+    "count": 3
+   },
+   {
+    "number": "NP-062",
+    "count": 2
+   },
+   {
+    "number": "NP-075",
+    "count": 3
+   },
+   {
+    "number": "NP-053",
+    "count": 4
+   },
+   {
+    "number": "NP-054",
+    "count": 2
+   },
+   {
+    "number": "NP-055",
+    "count": 4
+   }
+  ],
+  "partner": "NP-037"
+ },
+ "recipe_bcf2009_na_3": {
+  "cards": [
+   {
+    "number": "AP-002",
+    "count": 4
+   },
+   {
+    "number": "AP-008",
+    "count": 2
+   },
+   {
+    "number": "AP-041",
+    "count": 3
+   },
+   {
+    "number": "AP-042",
+    "count": 2
+   },
+   {
+    "number": "AP-052",
+    "count": 2
+   },
+   {
+    "number": "AP-076",
+    "count": 2
+   },
+   {
+    "number": "AP-077",
+    "count": 3
+   },
+   {
+    "number": "AP-083",
+    "count": 4
+   },
+   {
+    "number": "AP-084",
+    "count": 4
+   },
+   {
+    "number": "AP-085",
+    "count": 4
+   },
+   {
+    "number": "AP-086",
+    "count": 4
+   },
+   {
+    "number": "AP-025",
+    "count": 2
+   },
+   {
+    "number": "AP-026",
+    "count": 4
+   },
+   {
+    "number": "AP-027",
+    "count": 1
+   },
+   {
+    "number": "AP-066",
+    "count": 3
+   },
+   {
+    "number": "AP-030",
+    "count": 4
+   },
+   {
+    "number": "AP-031",
+    "count": 2
+   },
+   {
+    "number": "AP-092",
+    "count": 4
+   },
+   {
+    "number": "AP-096",
+    "count": 3
+   },
+   {
+    "number": "AP-098",
+    "count": 3
+   }
+  ],
+  "partner": "AP-002"
+ },
+ "recipe_bcf2009_oo_2": {
+  "cards": [
+   {
+    "number": "NP-037",
+    "count": 4
+   },
+   {
+    "number": "NP-038",
+    "count": 4
+   },
+   {
+    "number": "NP-039",
+    "count": 3
+   },
+   {
+    "number": "NP-040",
+    "count": 4
+   },
+   {
+    "number": "NP-041",
+    "count": 1
+   },
+   {
+    "number": "NP-042",
+    "count": 4
+   },
+   {
+    "number": "NP-043",
+    "count": 1
+   },
+   {
+    "number": "NP-044",
+    "count": 4
+   },
+   {
+    "number": "NP-046",
+    "count": 4
+   },
+   {
+    "number": "NP-048",
+    "count": 3
+   },
+   {
+    "number": "NP-049",
+    "count": 4
+   },
+   {
+    "number": "NP-068",
+    "count": 1
+   },
+   {
+    "number": "NP-028",
+    "count": 1
+   },
+   {
+    "number": "NP-029",
+    "count": 2
+   },
+   {
+    "number": "NP-058",
+    "count": 2
+   },
+   {
+    "number": "NP-060",
+    "count": 2
+   },
+   {
+    "number": "NP-033",
+    "count": 2
+   },
+   {
+    "number": "NP-062",
+    "count": 4
+   },
+   {
+    "number": "NP-052",
+    "count": 2
+   },
+   {
+    "number": "NP-053",
+    "count": 4
+   },
+   {
+    "number": "NP-055",
+    "count": 4
+   }
+  ],
+  "partner": "NP-037"
+ },
+ "recipe_bcf2009_oo_3": {
+  "cards": [
+   {
+    "number": "AP-002",
+    "count": 4
+   },
+   {
+    "number": "AP-008",
+    "count": 1
+   },
+   {
+    "number": "AP-015",
+    "count": 2
+   },
+   {
+    "number": "AP-041",
+    "count": 3
+   },
+   {
+    "number": "AP-042",
+    "count": 2
+   },
+   {
+    "number": "AP-045",
+    "count": 2
+   },
+   {
+    "number": "AP-047",
+    "count": 3
+   },
+   {
+    "number": "AP-048",
+    "count": 2
+   },
+   {
+    "number": "AP-057",
+    "count": 2
+   },
+   {
+    "number": "AP-079",
+    "count": 4
+   },
+   {
+    "number": "AP-081",
+    "count": 4
+   },
+   {
+    "number": "AP-082",
+    "count": 4
+   },
+   {
+    "number": "AP-083",
+    "count": 3
+   },
+   {
+    "number": "AP-084",
+    "count": 3
+   },
+   {
+    "number": "AP-066",
+    "count": 3
+   },
+   {
+    "number": "AP-070",
+    "count": 3
+   },
+   {
+    "number": "AP-030",
+    "count": 3
+   },
+   {
+    "number": "AP-036",
+    "count": 2
+   },
+   {
+    "number": "AP-062",
+    "count": 3
+   },
+   {
+    "number": "AP-094",
+    "count": 3
+   },
+   {
+    "number": "AP-095",
+    "count": 3
+   },
+   {
+    "number": "AP-096",
+    "count": 1
+   }
+  ],
+  "partner": "AP-002"
+ },
+ "recipe_bcf2009_sa_1": {
+  "cards": [
+   {
+    "number": "NP-037",
+    "count": 4
+   },
+   {
+    "number": "NP-040",
+    "count": 4
+   },
+   {
+    "number": "NP-042",
+    "count": 4
+   },
+   {
+    "number": "NP-044",
+    "count": 4
+   },
+   {
+    "number": "NP-046",
+    "count": 4
+   },
+   {
+    "number": "NP-048",
+    "count": 3
+   },
+   {
+    "number": "NP-049",
+    "count": 4
+   },
+   {
+    "number": "AP-020",
+    "count": 2
+   },
+   {
+    "number": "AP-058",
+    "count": 3
+   },
+   {
+    "number": "NP-059",
+    "count": 1
+   },
+   {
+    "number": "NP-060",
+    "count": 1
+   },
+   {
+    "number": "AP-021",
+    "count": 4
+   },
+   {
+    "number": "AP-027",
+    "count": 1
+   },
+   {
+    "number": "AP-066",
+    "count": 2
+   },
+   {
+    "number": "AP-070",
+    "count": 2
+   },
+   {
+    "number": "NP-075",
+    "count": 3
+   },
+   {
+    "number": "AP-031",
+    "count": 4
+   },
+   {
+    "number": "NP-053",
+    "count": 3
+   },
+   {
+    "number": "NP-054",
+    "count": 4
+   },
+   {
+    "number": "NP-055",
+    "count": 3
+   }
+  ],
+  "partner": "NP-037"
+ },
+ "recipe_bcf2009_se_3": {
+  "cards": [
+   {
+    "number": "AP-002",
+    "count": 4
+   },
+   {
+    "number": "AP-019",
+    "count": 2
+   },
+   {
+    "number": "AP-041",
+    "count": 3
+   },
+   {
+    "number": "AP-042",
+    "count": 3
+   },
+   {
+    "number": "AP-081",
+    "count": 3
+   },
+   {
+    "number": "AP-082",
+    "count": 3
+   },
+   {
+    "number": "AP-085",
+    "count": 4
+   },
+   {
+    "number": "AP-086",
+    "count": 4
+   },
+   {
+    "number": "AP-087",
+    "count": 4
+   },
+   {
+    "number": "AP-088",
+    "count": 4
+   },
+   {
+    "number": "AP-066",
+    "count": 4
+   },
+   {
+    "number": "AP-070",
+    "count": 4
+   },
+   {
+    "number": "AP-030",
+    "count": 2
+   },
+   {
+    "number": "AP-036",
+    "count": 3
+   },
+   {
+    "number": "AP-037",
+    "count": 3
+   },
+   {
+    "number": "AP-094",
+    "count": 2
+   },
+   {
+    "number": "AP-098",
+    "count": 4
+   },
+   {
+    "number": "AP-100",
+    "count": 4
+   }
+  ],
+  "partner": "AP-002"
+ },
+ "recipe_bcf2009_to_2": {
+  "cards": [
+   {
+    "number": "NP-083",
+    "count": 4
+   },
+   {
+    "number": "NP-011",
+    "count": 1
+   },
+   {
+    "number": "NP-012",
+    "count": 1
+   },
+   {
+    "number": "NP-014",
+    "count": 3
+   },
+   {
+    "number": "NP-016",
+    "count": 1
+   },
+   {
+    "number": "NP-040",
+    "count": 3
+   },
+   {
+    "number": "NP-065",
+    "count": 3
+   },
+   {
+    "number": "NP-067",
+    "count": 1
+   },
+   {
+    "number": "NP-068",
+    "count": 4
+   },
+   {
+    "number": "NP-079",
+    "count": 4
+   },
+   {
+    "number": "NP-080",
+    "count": 1
+   },
+   {
+    "number": "NP-082",
+    "count": 2
+   },
+   {
+    "number": "NP-086",
+    "count": 1
+   },
+   {
+    "number": "PR-020",
+    "count": 3
+   },
+   {
+    "number": "NP-028",
+    "count": 1
+   },
+   {
+    "number": "NP-029",
+    "count": 2
+   },
+   {
+    "number": "NP-059",
+    "count": 1
+   },
+   {
+    "number": "NP-060",
+    "count": 2
+   },
+   {
+    "number": "NP-033",
+    "count": 2
+   },
+   {
+    "number": "NP-075",
+    "count": 4
+   },
+   {
+    "number": "NP-077",
+    "count": 2
+   },
+   {
+    "number": "NP-078",
+    "count": 4
+   },
+   {
+    "number": "NP-073",
+    "count": 3
+   },
+   {
+    "number": "NP-074",
+    "count": 1
+   },
+   {
+    "number": "NP-094",
+    "count": 3
+   },
+   {
+    "number": "NP-098",
+    "count": 3
+   }
+  ],
+  "partner": "NP-083"
+ },
+ "recipe_bcf2009_to_3": {
+  "cards": [
+   {
+    "number": "AP-002",
+    "count": 4
+   },
+   {
+    "number": "AP-020",
+    "count": 2
+   },
+   {
+    "number": "AP-041",
+    "count": 3
+   },
+   {
+    "number": "AP-042",
+    "count": 2
+   },
+   {
+    "number": "AP-076",
+    "count": 2
+   },
+   {
+    "number": "AP-083",
+    "count": 3
+   },
+   {
+    "number": "AP-084",
+    "count": 3
+   },
+   {
+    "number": "AP-085",
+    "count": 4
+   },
+   {
+    "number": "AP-086",
+    "count": 4
+   },
+   {
+    "number": "AP-087",
+    "count": 3
+   },
+   {
+    "number": "AP-088",
+    "count": 3
+   },
+   {
+    "number": "AP-027",
+    "count": 3
+   },
+   {
+    "number": "AP-066",
+    "count": 3
+   },
+   {
+    "number": "AP-070",
+    "count": 3
+   },
+   {
+    "number": "AP-030",
+    "count": 3
+   },
+   {
+    "number": "AP-036",
+    "count": 3
+   },
+   {
+    "number": "AP-037",
+    "count": 2
+   },
+   {
+    "number": "AP-096",
+    "count": 3
+   },
+   {
+    "number": "AP-098",
+    "count": 4
+   },
+   {
+    "number": "AP-100",
+    "count": 3
+   }
+  ],
+  "partner": "AP-002"
+ },
+ "recipe_bcf2009_zenkoku_3": {
+  "cards": [
+   {
+    "number": "NP-012",
+    "count": 4
+   },
+   {
+    "number": "NP-014",
+    "count": 3
+   },
+   {
+    "number": "NP-040",
+    "count": 3
+   },
+   {
+    "number": "NP-046",
+    "count": 3
+   },
+   {
+    "number": "SK-042",
+    "count": 4
+   },
+   {
+    "number": "SK-044",
+    "count": 4
+   },
+   {
+    "number": "NP-029",
+    "count": 1
+   },
+   {
+    "number": "NP-030",
+    "count": 3
+   },
+   {
+    "number": "NP-060",
+    "count": 4
+   },
+   {
+    "number": "AP-021",
+    "count": 3
+   },
+   {
+    "number": "AP-068",
+    "count": 4
+   },
+   {
+    "number": "SW-088",
+    "count": 4
+   },
+   {
+    "number": "SW-091",
+    "count": 1
+   },
+   {
+    "number": "SK-086",
+    "count": 2
+   },
+   {
+    "number": "SK-091",
+    "count": 1
+   },
+   {
+    "number": "NP-061",
+    "count": 4
+   },
+   {
+    "number": "AP-031",
+    "count": 2
+   },
+   {
+    "number": "NP-024",
+    "count": 4
+   },
+   {
+    "number": "NP-054",
+    "count": 4
+   },
+   {
+    "number": "AP-098",
+    "count": 2
+   }
+  ],
+  "partner": "NP-012"
+ },
+ "recipe_bcf2010_ha_3": {
+  "cards": [
+   {
+    "number": "PR-034",
+    "count": 4
+   },
+   {
+    "number": "AU-007",
+    "count": 2
+   },
+   {
+    "number": "AU-012",
+    "count": 2
+   },
+   {
+    "number": "AU-013",
+    "count": 2
+   },
+   {
+    "number": "AU-023",
+    "count": 4
+   },
+   {
+    "number": "AU-055",
+    "count": 2
+   },
+   {
+    "number": "AU-056",
+    "count": 2
+   },
+   {
+    "number": "AU-070",
+    "count": 3
+   },
+   {
+    "number": "AU-073",
+    "count": 3
+   },
+   {
+    "number": "AU-078",
+    "count": 3
+   },
+   {
+    "number": "PR-040",
+    "count": 4
+   },
+   {
+    "number": "AU-040",
+    "count": 4
+   },
+   {
+    "number": "AU-085",
+    "count": 2
+   },
+   {
+    "number": "AU-093",
+    "count": 2
+   },
+   {
+    "number": "AU-094",
+    "count": 2
+   },
+   {
+    "number": "AU-046",
+    "count": 3
+   },
+   {
+    "number": "AU-049",
+    "count": 2
+   },
+   {
+    "number": "AU-099",
+    "count": 4
+   },
+   {
+    "number": "AU-027",
+    "count": 4
+   },
+   {
+    "number": "AU-081",
+    "count": 2
+   },
+   {
+    "number": "AU-084",
+    "count": 4
+   }
+  ],
+  "partner": "PR-034"
+ },
+ "recipe_bcf2010_ka_1": {
+  "cards": [
+   {
+    "number": "AP-002",
+    "count": 4
+   },
+   {
+    "number": "NP-079",
+    "count": 4
+   },
+   {
+    "number": "NP-140",
+    "count": 4
+   },
+   {
+    "number": "NP-141",
+    "count": 3
+   },
+   {
+    "number": "AP-053",
+    "count": 3
+   },
+   {
+    "number": "AP-085",
+    "count": 4
+   },
+   {
+    "number": "AP-086",
+    "count": 3
+   },
+   {
+    "number": "SW-035",
+    "count": 2
+   },
+   {
+    "number": "SW-038",
+    "count": 1
+   },
+   {
+    "number": "SK-178",
+    "count": 2
+   },
+   {
+    "number": "QB-026",
+    "count": 2
+   },
+   {
+    "number": "QB-035",
+    "count": 2
+   },
+   {
+    "number": "PR-020",
+    "count": 3
+   },
+   {
+    "number": "NP-029",
+    "count": 1
+   },
+   {
+    "number": "NP-059",
+    "count": 1
+   },
+   {
+    "number": "AP-070",
+    "count": 1
+   },
+   {
+    "number": "SK-192",
+    "count": 2
+   },
+   {
+    "number": "NV-003",
+    "count": 2
+   },
+   {
+    "number": "AP-037",
+    "count": 4
+   },
+   {
+    "number": "NV-096",
+    "count": 2
+   },
+   {
+    "number": "NP-094",
+    "count": 4
+   },
+   {
+    "number": "NP-157",
+    "count": 2
+   },
+   {
+    "number": "AP-098",
+    "count": 4
+   }
+  ],
+  "partner": "AP-002",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_bcf2010_ku_1": {
+  "cards": [
+   {
+    "number": "SW-005",
+    "count": 4
+   },
+   {
+    "number": "SW-006",
+    "count": 4
+   },
+   {
+    "number": "SW-011",
+    "count": 4
+   },
+   {
+    "number": "SW-025",
+    "count": 4
+   },
+   {
+    "number": "SW-029",
+    "count": 4
+   },
+   {
+    "number": "SW-032",
+    "count": 4
+   },
+   {
+    "number": "SW-035",
+    "count": 3
+   },
+   {
+    "number": "SW-038",
+    "count": 3
+   },
+   {
+    "number": "NP-159",
+    "count": 2
+   },
+   {
+    "number": "AP-066",
+    "count": 1
+   },
+   {
+    "number": "SW-075",
+    "count": 3
+   },
+   {
+    "number": "AU-040",
+    "count": 2
+   },
+   {
+    "number": "NV-T03",
+    "count": 2
+   },
+   {
+    "number": "NV-T05",
+    "count": 1
+   },
+   {
+    "number": "NP-033",
+    "count": 2
+   },
+   {
+    "number": "AP-031",
+    "count": 4
+   },
+   {
+    "number": "SW-100",
+    "count": 3
+   },
+   {
+    "number": "SW-065",
+    "count": 3
+   },
+   {
+    "number": "SW-069",
+    "count": 3
+   },
+   {
+    "number": "SW-074",
+    "count": 4
+   }
+  ],
+  "partner": "SW-005",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_bcf2010_kyo_1": {
+  "cards": [
+   {
+    "number": "SW-005",
+    "count": 4
+   },
+   {
+    "number": "SW-006",
+    "count": 4
+   },
+   {
+    "number": "SW-011",
+    "count": 4
+   },
+   {
+    "number": "SW-025",
+    "count": 4
+   },
+   {
+    "number": "SW-028",
+    "count": 2
+   },
+   {
+    "number": "SW-029",
+    "count": 3
+   },
+   {
+    "number": "SW-032",
+    "count": 4
+   },
+   {
+    "number": "SW-035",
+    "count": 3
+   },
+   {
+    "number": "SW-038",
+    "count": 4
+   },
+   {
+    "number": "NP-159",
+    "count": 2
+   },
+   {
+    "number": "SW-075",
+    "count": 3
+   },
+   {
+    "number": "AU-040",
+    "count": 1
+   },
+   {
+    "number": "NV-T03",
+    "count": 1
+   },
+   {
+    "number": "NV-T05",
+    "count": 1
+   },
+   {
+    "number": "NP-033",
+    "count": 3
+   },
+   {
+    "number": "AP-031",
+    "count": 4
+   },
+   {
+    "number": "SW-100",
+    "count": 3
+   },
+   {
+    "number": "SW-065",
+    "count": 3
+   },
+   {
+    "number": "SW-069",
+    "count": 3
+   },
+   {
+    "number": "SW-074",
+    "count": 4
+   }
+  ],
+  "partner": "SW-005",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_bcf2010_na_1": {
+  "cards": [
+   {
+    "number": "SW-005",
+    "count": 4
+   },
+   {
+    "number": "SW-006",
+    "count": 4
+   },
+   {
+    "number": "SW-011",
+    "count": 4
+   },
+   {
+    "number": "SW-025",
+    "count": 3
+   },
+   {
+    "number": "SW-028",
+    "count": 2
+   },
+   {
+    "number": "SW-029",
+    "count": 3
+   },
+   {
+    "number": "SW-032",
+    "count": 4
+   },
+   {
+    "number": "SW-035",
+    "count": 3
+   },
+   {
+    "number": "SW-038",
+    "count": 4
+   },
+   {
+    "number": "AP-066",
+    "count": 2
+   },
+   {
+    "number": "SW-075",
+    "count": 3
+   },
+   {
+    "number": "NV-T03",
+    "count": 3
+   },
+   {
+    "number": "NV-T05",
+    "count": 1
+   },
+   {
+    "number": "NP-033",
+    "count": 2
+   },
+   {
+    "number": "AP-031",
+    "count": 4
+   },
+   {
+    "number": "SW-096",
+    "count": 1
+   },
+   {
+    "number": "SW-100",
+    "count": 3
+   },
+   {
+    "number": "SW-065",
+    "count": 4
+   },
+   {
+    "number": "SW-069",
+    "count": 3
+   },
+   {
+    "number": "SW-074",
+    "count": 3
+   }
+  ],
+  "partner": "SW-005",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_bcf2010_ok_3": {
+  "cards": [
+   {
+    "number": "PR-034",
+    "count": 4
+   },
+   {
+    "number": "AU-009",
+    "count": 3
+   },
+   {
+    "number": "AU-015",
+    "count": 4
+   },
+   {
+    "number": "AU-017",
+    "count": 4
+   },
+   {
+    "number": "AU-020",
+    "count": 2
+   },
+   {
+    "number": "AU-055",
+    "count": 3
+   },
+   {
+    "number": "AU-068",
+    "count": 4
+   },
+   {
+    "number": "AU-073",
+    "count": 3
+   },
+   {
+    "number": "AU-077",
+    "count": 2
+   },
+   {
+    "number": "PR-058",
+    "count": 3
+   },
+   {
+    "number": "AU-040",
+    "count": 3
+   },
+   {
+    "number": "AU-045",
+    "count": 2
+   },
+   {
+    "number": "AU-085",
+    "count": 2
+   },
+   {
+    "number": "AU-093",
+    "count": 2
+   },
+   {
+    "number": "AU-094",
+    "count": 2
+   },
+   {
+    "number": "AU-046",
+    "count": 2
+   },
+   {
+    "number": "AU-047",
+    "count": 3
+   },
+   {
+    "number": "AU-098",
+    "count": 2
+   },
+   {
+    "number": "AU-027",
+    "count": 4
+   },
+   {
+    "number": "AU-030",
+    "count": 4
+   },
+   {
+    "number": "AU-084",
+    "count": 2
+   }
+  ],
+  "partner": "PR-034",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_bcf2010_ok_5": {
+  "cards": [
+   {
+    "number": "NV-053",
+    "count": 4
+   },
+   {
+    "number": "NV-001",
+    "count": 4
+   },
+   {
+    "number": "NV-004",
+    "count": 4
+   },
+   {
+    "number": "NV-006",
+    "count": 4
+   },
+   {
+    "number": "NV-014",
+    "count": 2
+   },
+   {
+    "number": "NV-017",
+    "count": 3
+   },
+   {
+    "number": "NV-018",
+    "count": 4
+   },
+   {
+    "number": "NV-025",
+    "count": 3
+   },
+   {
+    "number": "NV-028",
+    "count": 3
+   },
+   {
+    "number": "NV-063",
+    "count": 2
+   },
+   {
+    "number": "NV-069",
+    "count": 1
+   },
+   {
+    "number": "NV-075",
+    "count": 1
+   },
+   {
+    "number": "PR-063",
+    "count": 4
+   },
+   {
+    "number": "NV-T02",
+    "count": 1
+   },
+   {
+    "number": "NV-T03",
+    "count": 3
+   },
+   {
+    "number": "NV-048",
+    "count": 4
+   },
+   {
+    "number": "NV-T06",
+    "count": 3
+   },
+   {
+    "number": "NV-032",
+    "count": 3
+   },
+   {
+    "number": "NV-033",
+    "count": 2
+   },
+   {
+    "number": "NV-035",
+    "count": 2
+   },
+   {
+    "number": "NV-037",
+    "count": 2
+   },
+   {
+    "number": "NV-084",
+    "count": 1
+   }
+  ],
+  "partner": "NV-053",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_bcf2010_sa_1": {
+  "cards": [
+   {
+    "number": "AP-002",
+    "count": 4
+   },
+   {
+    "number": "AP-041",
+    "count": 3
+   },
+   {
+    "number": "AP-042",
+    "count": 2
+   },
+   {
+    "number": "AP-074",
+    "count": 4
+   },
+   {
+    "number": "AP-079",
+    "count": 4
+   },
+   {
+    "number": "AP-087",
+    "count": 4
+   },
+   {
+    "number": "AP-088",
+    "count": 4
+   },
+   {
+    "number": "SW-002",
+    "count": 4
+   },
+   {
+    "number": "SW-030",
+    "count": 4
+   },
+   {
+    "number": "SK-178",
+    "count": 3
+   },
+   {
+    "number": "AP-066",
+    "count": 3
+   },
+   {
+    "number": "NV-T05",
+    "count": 4
+   },
+   {
+    "number": "NP-033",
+    "count": 1
+   },
+   {
+    "number": "AP-037",
+    "count": 2
+   },
+   {
+    "number": "QB-050",
+    "count": 4
+   },
+   {
+    "number": "AP-090",
+    "count": 3
+   },
+   {
+    "number": "AP-100",
+    "count": 4
+   },
+   {
+    "number": "SW-072",
+    "count": 3
+   }
+  ],
+  "partner": "AP-002",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_bcf2010_sa_5": {
+  "cards": [
+   {
+    "number": "NV-053",
+    "count": 4
+   },
+   {
+    "number": "PR-063",
+    "count": 4
+   },
+   {
+    "number": "NV-001",
+    "count": 4
+   },
+   {
+    "number": "NV-004",
+    "count": 4
+   },
+   {
+    "number": "NV-006",
+    "count": 4
+   },
+   {
+    "number": "NV-017",
+    "count": 4
+   },
+   {
+    "number": "NV-018",
+    "count": 4
+   },
+   {
+    "number": "NV-028",
+    "count": 4
+   },
+   {
+    "number": "NV-055",
+    "count": 2
+   },
+   {
+    "number": "NV-058",
+    "count": 2
+   },
+   {
+    "number": "NV-075",
+    "count": 4
+   },
+   {
+    "number": "NV-089",
+    "count": 2
+   },
+   {
+    "number": "NV-092",
+    "count": 3
+   },
+   {
+    "number": "NV-T03",
+    "count": 2
+   },
+   {
+    "number": "NV-096",
+    "count": 3
+   },
+   {
+    "number": "NV-032",
+    "count": 4
+   },
+   {
+    "number": "NV-033",
+    "count": 2
+   },
+   {
+    "number": "NV-035",
+    "count": 2
+   },
+   {
+    "number": "NV-081",
+    "count": 1
+   },
+   {
+    "number": "NV-082",
+    "count": 1
+   }
+  ],
+  "partner": "NV-053",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_bcf2010_se_5": {
+  "cards": [
+   {
+    "number": "NV-006",
+    "count": 4
+   },
+   {
+    "number": "NV-017",
+    "count": 4
+   },
+   {
+    "number": "NV-018",
+    "count": 4
+   },
+   {
+    "number": "NV-021",
+    "count": 4
+   },
+   {
+    "number": "NV-025",
+    "count": 4
+   },
+   {
+    "number": "NV-027",
+    "count": 2
+   },
+   {
+    "number": "NV-051",
+    "count": 4
+   },
+   {
+    "number": "NV-054",
+    "count": 4
+   },
+   {
+    "number": "NV-095",
+    "count": 4
+   },
+   {
+    "number": "NV-T03",
+    "count": 4
+   },
+   {
+    "number": "NV-T05",
+    "count": 2
+   },
+   {
+    "number": "NV-048",
+    "count": 4
+   },
+   {
+    "number": "NV-096",
+    "count": 3
+   },
+   {
+    "number": "NV-T06",
+    "count": 3
+   },
+   {
+    "number": "NV-035",
+    "count": 2
+   },
+   {
+    "number": "NV-037",
+    "count": 4
+   },
+   {
+    "number": "NV-081",
+    "count": 4
+   }
+  ],
+  "partner": "NV-006",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_bcf2010_sz_1": {
+  "cards": [
+   {
+    "number": "SW-005",
+    "count": 4
+   },
+   {
+    "number": "SW-006",
+    "count": 4
+   },
+   {
+    "number": "SW-011",
+    "count": 4
+   },
+   {
+    "number": "SW-025",
+    "count": 3
+   },
+   {
+    "number": "SW-029",
+    "count": 4
+   },
+   {
+    "number": "SW-032",
+    "count": 4
+   },
+   {
+    "number": "SW-035",
+    "count": 3
+   },
+   {
+    "number": "SW-038",
+    "count": 3
+   },
+   {
+    "number": "NP-159",
+    "count": 2
+   },
+   {
+    "number": "AP-066",
+    "count": 2
+   },
+   {
+    "number": "AP-070",
+    "count": 2
+   },
+   {
+    "number": "SW-075",
+    "count": 3
+   },
+   {
+    "number": "NV-T03",
+    "count": 1
+   },
+   {
+    "number": "NV-T05",
+    "count": 1
+   },
+   {
+    "number": "NP-033",
+    "count": 3
+   },
+   {
+    "number": "AP-031",
+    "count": 4
+   },
+   {
+    "number": "SW-100",
+    "count": 3
+   },
+   {
+    "number": "SW-065",
+    "count": 3
+   },
+   {
+    "number": "SW-069",
+    "count": 3
+   },
+   {
+    "number": "SW-074",
+    "count": 4
+   }
+  ],
+  "partner": "SW-005",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_bcf2010_to_5": {
+  "cards": [
+   {
+    "number": "NV-T01",
+    "count": 4
+   },
+   {
+    "number": "NV-001",
+    "count": 4
+   },
+   {
+    "number": "NV-004",
+    "count": 3
+   },
+   {
+    "number": "NV-012",
+    "count": 3
+   },
+   {
+    "number": "NV-051",
+    "count": 4
+   },
+   {
+    "number": "NV-059",
+    "count": 3
+   },
+   {
+    "number": "NV-060",
+    "count": 3
+   },
+   {
+    "number": "NV-063",
+    "count": 4
+   },
+   {
+    "number": "NV-069",
+    "count": 4
+   },
+   {
+    "number": "NV-077",
+    "count": 3
+   },
+   {
+    "number": "NV-095",
+    "count": 4
+   },
+   {
+    "number": "NV-T02",
+    "count": 4
+   },
+   {
+    "number": "NV-048",
+    "count": 3
+   },
+   {
+    "number": "NV-T06",
+    "count": 4
+   },
+   {
+    "number": "NV-032",
+    "count": 2
+   },
+   {
+    "number": "NV-079",
+    "count": 2
+   },
+   {
+    "number": "NV-082",
+    "count": 3
+   },
+   {
+    "number": "NV-084",
+    "count": 3
+   }
+  ],
+  "partner": "NV-T01",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_bcf2010_to_6": {
+  "cards": [
+   {
+    "number": "NP-009",
+    "count": 4
+   },
+   {
+    "number": "NP-004",
+    "count": 4
+   },
+   {
+    "number": "NP-005",
+    "count": 3
+   },
+   {
+    "number": "NP-006",
+    "count": 3
+   },
+   {
+    "number": "NP-012",
+    "count": 4
+   },
+   {
+    "number": "NP-014",
+    "count": 3
+   },
+   {
+    "number": "NP-021",
+    "count": 3
+   },
+   {
+    "number": "NP-207",
+    "count": 3
+   },
+   {
+    "number": "NP-210",
+    "count": 3
+   },
+   {
+    "number": "NP-219",
+    "count": 2
+   },
+   {
+    "number": "NP-032",
+    "count": 1
+   },
+   {
+    "number": "NP-058",
+    "count": 1
+   },
+   {
+    "number": "NP-159",
+    "count": 2
+   },
+   {
+    "number": "NP-161",
+    "count": 3
+   },
+   {
+    "number": "NP-222",
+    "count": 4
+   },
+   {
+    "number": "NP-223",
+    "count": 3
+   },
+   {
+    "number": "NP-035",
+    "count": 4
+   },
+   {
+    "number": "NP-024",
+    "count": 3
+   },
+   {
+    "number": "NP-157",
+    "count": 3
+   },
+   {
+    "number": "NP-221",
+    "count": 4
+   }
+  ],
+  "partner": "NP-009",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_bcf2010_yo_4": {
+  "cards": [
+   {
+    "number": "QB-004",
+    "count": 4
+   },
+   {
+    "number": "QB-001",
+    "count": 4
+   },
+   {
+    "number": "QB-007",
+    "count": 3
+   },
+   {
+    "number": "QB-017",
+    "count": 4
+   },
+   {
+    "number": "QB-021",
+    "count": 4
+   },
+   {
+    "number": "QB-023",
+    "count": 4
+   },
+   {
+    "number": "QB-026",
+    "count": 3
+   },
+   {
+    "number": "QB-028",
+    "count": 3
+   },
+   {
+    "number": "QB-035",
+    "count": 2
+   },
+   {
+    "number": "PR-044",
+    "count": 3
+   },
+   {
+    "number": "QB-042",
+    "count": 2
+   },
+   {
+    "number": "QB-043",
+    "count": 3
+   },
+   {
+    "number": "QB-044",
+    "count": 3
+   },
+   {
+    "number": "AB-T02",
+    "count": 2
+   },
+   {
+    "number": "QB-049",
+    "count": 4
+   },
+   {
+    "number": "QB-050",
+    "count": 2
+   },
+   {
+    "number": "QB-038",
+    "count": 4
+   },
+   {
+    "number": "QB-039",
+    "count": 2
+   },
+   {
+    "number": "QB-040",
+    "count": 4
+   }
+  ],
+  "partner": "QB-004",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_bcf2010_zenkoku_2": {
+  "cards": [
+   {
+    "number": "NP-012",
+    "count": 4
+   },
+   {
+    "number": "NP-014",
+    "count": 3
+   },
+   {
+    "number": "NP-172",
+    "count": 4
+   },
+   {
+    "number": "NP-182",
+    "count": 3
+   },
+   {
+    "number": "NP-217",
+    "count": 4
+   },
+   {
+    "number": "NP-230",
+    "count": 1
+   },
+   {
+    "number": "AP-053",
+    "count": 3
+   },
+   {
+    "number": "AP-076",
+    "count": 4
+   },
+   {
+    "number": "AP-077",
+    "count": 3
+   },
+   {
+    "number": "SW-035",
+    "count": 4
+   },
+   {
+    "number": "IT-058",
+    "count": 1
+   },
+   {
+    "number": "PR-040",
+    "count": 1
+   },
+   {
+    "number": "NV-052",
+    "count": 1
+   },
+   {
+    "number": "AP-070",
+    "count": 2
+   },
+   {
+    "number": "SW-T01",
+    "count": 2
+   },
+   {
+    "number": "SK-192",
+    "count": 2
+   },
+   {
+    "number": "AU-040",
+    "count": 1
+   },
+   {
+    "number": "AB-T02",
+    "count": 1
+   },
+   {
+    "number": "IT-090",
+    "count": 2
+   },
+   {
+    "number": "IT-091",
+    "count": 1
+   },
+   {
+    "number": "NV-T02",
+    "count": 1
+   },
+   {
+    "number": "NV-T03",
+    "count": 2
+   },
+   {
+    "number": "NP-024",
+    "count": 2
+   },
+   {
+    "number": "NP-189",
+    "count": 4
+   },
+   {
+    "number": "AP-091",
+    "count": 4
+   }
+  ],
+  "partner": "NP-012",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_bcf2011_hak_4": {
+  "cards": [
+   {
+    "number": "VA-T01",
+    "count": 4
+   },
+   {
+    "number": "VA-004",
+    "count": 2
+   },
+   {
+    "number": "VA-013",
+    "count": 2
+   },
+   {
+    "number": "VA-014",
+    "count": 3
+   },
+   {
+    "number": "VA-041",
+    "count": 3
+   },
+   {
+    "number": "VA-044",
+    "count": 3
+   },
+   {
+    "number": "VA-048",
+    "count": 3
+   },
+   {
+    "number": "VA-050",
+    "count": 3
+   },
+   {
+    "number": "VA-079",
+    "count": 1
+   },
+   {
+    "number": "VA-T02",
+    "count": 1
+   },
+   {
+    "number": "VA-T03",
+    "count": 4
+   },
+   {
+    "number": "VA-032",
+    "count": 2
+   },
+   {
+    "number": "VA-063",
+    "count": 1
+   },
+   {
+    "number": "VA-064",
+    "count": 2
+   },
+   {
+    "number": "VA-065",
+    "count": 1
+   },
+   {
+    "number": "VA-066",
+    "count": 2
+   },
+   {
+    "number": "VA-T11",
+    "count": 3
+   },
+   {
+    "number": "VA-T14",
+    "count": 2
+   },
+   {
+    "number": "VA-099",
+    "count": 2
+   },
+   {
+    "number": "VA-100",
+    "count": 3
+   },
+   {
+    "number": "VA-T15",
+    "count": 3
+   },
+   {
+    "number": "VA-026",
+    "count": 2
+   },
+   {
+    "number": "VA-059",
+    "count": 2
+   },
+   {
+    "number": "VA-062",
+    "count": 2
+   },
+   {
+    "number": "VA-T18",
+    "count": 4
+   }
+  ],
+  "partner": "VA-T01",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_bcf2011_kan_1": {
+  "cards": [
+   {
+    "number": "GR-001",
+    "count": 4
+   },
+   {
+    "number": "GR-006",
+    "count": 3
+   },
+   {
+    "number": "GR-016",
+    "count": 4
+   },
+   {
+    "number": "GR-020",
+    "count": 2
+   },
+   {
+    "number": "GR-021",
+    "count": 2
+   },
+   {
+    "number": "GR-022",
+    "count": 2
+   },
+   {
+    "number": "GR-024",
+    "count": 1
+   },
+   {
+    "number": "GR-025",
+    "count": 4
+   },
+   {
+    "number": "GR-028",
+    "count": 2
+   },
+   {
+    "number": "GR-T03",
+    "count": 4
+   },
+   {
+    "number": "PR-133",
+    "count": 2
+   },
+   {
+    "number": "GR-068",
+    "count": 2
+   },
+   {
+    "number": "GR-079",
+    "count": 3
+   },
+   {
+    "number": "GR-T09",
+    "count": 3
+   },
+   {
+    "number": "GR-091",
+    "count": 3
+   },
+   {
+    "number": "GR-095",
+    "count": 2
+   },
+   {
+    "number": "GR-096",
+    "count": 3
+   },
+   {
+    "number": "GR-099",
+    "count": 4
+   },
+   {
+    "number": "GR-049",
+    "count": 1
+   },
+   {
+    "number": "GR-054",
+    "count": 2
+   },
+   {
+    "number": "GR-057",
+    "count": 2
+   },
+   {
+    "number": "GR-062",
+    "count": 1
+   },
+   {
+    "number": "GR-064",
+    "count": 1
+   },
+   {
+    "number": "GR-065",
+    "count": 1
+   },
+   {
+    "number": "GR-T18",
+    "count": 1
+   },
+   {
+    "number": "GR-T19",
+    "count": 1
+   }
+  ],
+  "partner": "GR-001",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_bcf2011_ma_1": {
+  "cards": [
+   {
+    "number": "NV-121",
+    "count": 4
+   },
+   {
+    "number": "NV-123",
+    "count": 4
+   },
+   {
+    "number": "NV-125",
+    "count": 3
+   },
+   {
+    "number": "NV-126",
+    "count": 1
+   },
+   {
+    "number": "NV-129",
+    "count": 4
+   },
+   {
+    "number": "NV-132",
+    "count": 2
+   },
+   {
+    "number": "NV-135",
+    "count": 3
+   },
+   {
+    "number": "NV-137",
+    "count": 4
+   },
+   {
+    "number": "NV-138",
+    "count": 3
+   },
+   {
+    "number": "NV-139",
+    "count": 2
+   },
+   {
+    "number": "NV-116",
+    "count": 2
+   },
+   {
+    "number": "NV-160",
+    "count": 1
+   },
+   {
+    "number": "NV-162",
+    "count": 2
+   },
+   {
+    "number": "NV-163",
+    "count": 3
+   },
+   {
+    "number": "NV-T03",
+    "count": 3
+   },
+   {
+    "number": "NV-T05",
+    "count": 1
+   },
+   {
+    "number": "NV-096",
+    "count": 1
+   },
+   {
+    "number": "NV-164",
+    "count": 3
+   },
+   {
+    "number": "NV-167",
+    "count": 1
+   },
+   {
+    "number": "NV-168",
+    "count": 3
+   },
+   {
+    "number": "NV-150",
+    "count": 3
+   },
+   {
+    "number": "NV-151",
+    "count": 4
+   },
+   {
+    "number": "NV-154",
+    "count": 1
+   },
+   {
+    "number": "NV-155",
+    "count": 1
+   },
+   {
+    "number": "NV-158",
+    "count": 1
+   }
+  ],
+  "partner": "NV-121",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_bcf2011_oka_1": {
+  "cards": [
+   {
+    "number": "NV-121",
+    "count": 4
+   },
+   {
+    "number": "NV-122",
+    "count": 1
+   },
+   {
+    "number": "NV-123",
+    "count": 3
+   },
+   {
+    "number": "NV-125",
+    "count": 4
+   },
+   {
+    "number": "NV-127",
+    "count": 1
+   },
+   {
+    "number": "NV-129",
+    "count": 3
+   },
+   {
+    "number": "NV-132",
+    "count": 2
+   },
+   {
+    "number": "NV-135",
+    "count": 2
+   },
+   {
+    "number": "NV-137",
+    "count": 3
+   },
+   {
+    "number": "NV-138",
+    "count": 3
+   },
+   {
+    "number": "NV-139",
+    "count": 1
+   },
+   {
+    "number": "NV-116",
+    "count": 1
+   },
+   {
+    "number": "NV-159",
+    "count": 1
+   },
+   {
+    "number": "NV-162",
+    "count": 2
+   },
+   {
+    "number": "NV-163",
+    "count": 3
+   },
+   {
+    "number": "NV-T03",
+    "count": 3
+   },
+   {
+    "number": "NV-T05",
+    "count": 2
+   },
+   {
+    "number": "NV-096",
+    "count": 2
+   },
+   {
+    "number": "NV-164",
+    "count": 4
+   },
+   {
+    "number": "NV-167",
+    "count": 1
+   },
+   {
+    "number": "NV-168",
+    "count": 3
+   },
+   {
+    "number": "NV-188",
+    "count": 1
+   },
+   {
+    "number": "NV-150",
+    "count": 3
+   },
+   {
+    "number": "NV-151",
+    "count": 4
+   },
+   {
+    "number": "NV-154",
+    "count": 2
+   },
+   {
+    "number": "NV-155",
+    "count": 1
+   }
+  ],
+  "partner": "NV-121",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_bcf2011_sapp_1": {
+  "cards": [
+   {
+    "number": "NV-121",
+    "count": 4
+   },
+   {
+    "number": "NV-123",
+    "count": 4
+   },
+   {
+    "number": "NV-125",
+    "count": 3
+   },
+   {
+    "number": "NV-127",
+    "count": 1
+   },
+   {
+    "number": "NV-129",
+    "count": 3
+   },
+   {
+    "number": "NV-133",
+    "count": 3
+   },
+   {
+    "number": "NV-135",
+    "count": 4
+   },
+   {
+    "number": "NV-137",
+    "count": 3
+   },
+   {
+    "number": "NV-138",
+    "count": 2
+   },
+   {
+    "number": "NV-139",
+    "count": 2
+   },
+   {
+    "number": "NV-107",
+    "count": 2
+   },
+   {
+    "number": "NV-116",
+    "count": 3
+   },
+   {
+    "number": "NV-162",
+    "count": 2
+   },
+   {
+    "number": "NV-163",
+    "count": 1
+   },
+   {
+    "number": "NV-T03",
+    "count": 3
+   },
+   {
+    "number": "NV-T05",
+    "count": 2
+   },
+   {
+    "number": "NV-050",
+    "count": 1
+   },
+   {
+    "number": "NV-164",
+    "count": 4
+   },
+   {
+    "number": "NV-168",
+    "count": 3
+   },
+   {
+    "number": "NV-150",
+    "count": 3
+   },
+   {
+    "number": "NV-151",
+    "count": 2
+   },
+   {
+    "number": "NV-154",
+    "count": 3
+   },
+   {
+    "number": "NV-158",
+    "count": 2
+   }
+  ],
+  "partner": "NV-121",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_bcf2011_sapp_2": {
+  "cards": [
+   {
+    "number": "NP-012",
+    "count": 4
+   },
+   {
+    "number": "NP-217",
+    "count": 2
+   },
+   {
+    "number": "AP-076",
+    "count": 4
+   },
+   {
+    "number": "AP-077",
+    "count": 4
+   },
+   {
+    "number": "SW-035",
+    "count": 4
+   },
+   {
+    "number": "SO-001",
+    "count": 3
+   },
+   {
+    "number": "SO-003",
+    "count": 2
+   },
+   {
+    "number": "SO-007",
+    "count": 2
+   },
+   {
+    "number": "SO-008",
+    "count": 1
+   },
+   {
+    "number": "SO-013",
+    "count": 2
+   },
+   {
+    "number": "GR-018",
+    "count": 3
+   },
+   {
+    "number": "SW-T01",
+    "count": 2
+   },
+   {
+    "number": "NV-T03",
+    "count": 2
+   },
+   {
+    "number": "NV-T05",
+    "count": 2
+   },
+   {
+    "number": "VA-T11",
+    "count": 2
+   },
+   {
+    "number": "SKM-085",
+    "count": 3
+   },
+   {
+    "number": "SO-031",
+    "count": 1
+   },
+   {
+    "number": "VA-100",
+    "count": 2
+   },
+   {
+    "number": "SKM-099",
+    "count": 2
+   },
+   {
+    "number": "SO-034",
+    "count": 3
+   },
+   {
+    "number": "AP-091",
+    "count": 4
+   },
+   {
+    "number": "SO-022",
+    "count": 3
+   },
+   {
+    "number": "SO-023",
+    "count": 2
+   },
+   {
+    "number": "GR-049",
+    "count": 1
+   }
+  ],
+  "partner": "NP-012",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_bcf2011_sen_1": {
+  "cards": [
+   {
+    "number": "NV-121",
+    "count": 4
+   },
+   {
+    "number": "NV-122",
+    "count": 1
+   },
+   {
+    "number": "NV-123",
+    "count": 3
+   },
+   {
+    "number": "NV-125",
+    "count": 3
+   },
+   {
+    "number": "NV-127",
+    "count": 1
+   },
+   {
+    "number": "NV-129",
+    "count": 4
+   },
+   {
+    "number": "NV-132",
+    "count": 2
+   },
+   {
+    "number": "NV-133",
+    "count": 1
+   },
+   {
+    "number": "NV-135",
+    "count": 3
+   },
+   {
+    "number": "NV-137",
+    "count": 4
+   },
+   {
+    "number": "NV-138",
+    "count": 3
+   },
+   {
+    "number": "NV-139",
+    "count": 2
+   },
+   {
+    "number": "NV-107",
+    "count": 1
+   },
+   {
+    "number": "NV-116",
+    "count": 1
+   },
+   {
+    "number": "NV-159",
+    "count": 1
+   },
+   {
+    "number": "NV-160",
+    "count": 1
+   },
+   {
+    "number": "NV-162",
+    "count": 2
+   },
+   {
+    "number": "NV-163",
+    "count": 2
+   },
+   {
+    "number": "NV-T03",
+    "count": 1
+   },
+   {
+    "number": "NV-T05",
+    "count": 2
+   },
+   {
+    "number": "NV-164",
+    "count": 4
+   },
+   {
+    "number": "NV-167",
+    "count": 1
+   },
+   {
+    "number": "NV-168",
+    "count": 2
+   },
+   {
+    "number": "NV-188",
+    "count": 1
+   },
+   {
+    "number": "NV-150",
+    "count": 3
+   },
+   {
+    "number": "NV-151",
+    "count": 4
+   },
+   {
+    "number": "NV-154",
+    "count": 2
+   },
+   {
+    "number": "NV-155",
+    "count": 1
+   }
+  ],
+  "partner": "NV-121",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_bcf2011_to_1": {
+  "cards": [
+   {
+    "number": "NV-121",
+    "count": 4
+   },
+   {
+    "number": "NV-123",
+    "count": 4
+   },
+   {
+    "number": "NV-125",
+    "count": 2
+   },
+   {
+    "number": "NV-126",
+    "count": 2
+   },
+   {
+    "number": "NV-129",
+    "count": 4
+   },
+   {
+    "number": "NV-133",
+    "count": 2
+   },
+   {
+    "number": "NV-135",
+    "count": 4
+   },
+   {
+    "number": "NV-137",
+    "count": 4
+   },
+   {
+    "number": "NV-138",
+    "count": 3
+   },
+   {
+    "number": "NV-139",
+    "count": 1
+   },
+   {
+    "number": "NV-144",
+    "count": 1
+   },
+   {
+    "number": "NV-107",
+    "count": 2
+   },
+   {
+    "number": "NV-116",
+    "count": 2
+   },
+   {
+    "number": "NV-162",
+    "count": 1
+   },
+   {
+    "number": "NV-163",
+    "count": 1
+   },
+   {
+    "number": "NV-T03",
+    "count": 2
+   },
+   {
+    "number": "NV-T05",
+    "count": 1
+   },
+   {
+    "number": "NV-050",
+    "count": 1
+   },
+   {
+    "number": "NV-096",
+    "count": 1
+   },
+   {
+    "number": "NV-164",
+    "count": 4
+   },
+   {
+    "number": "NV-167",
+    "count": 1
+   },
+   {
+    "number": "NV-168",
+    "count": 3
+   },
+   {
+    "number": "NV-150",
+    "count": 4
+   },
+   {
+    "number": "NV-151",
+    "count": 3
+   },
+   {
+    "number": "NV-152",
+    "count": 1
+   },
+   {
+    "number": "NV-154",
+    "count": 2
+   }
+  ],
+  "partner": "NV-121",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_bcf2011_zenkokun_4": {
+  "cards": [
+   {
+    "number": "NV-121",
+    "count": 4
+   },
+   {
+    "number": "NV-122",
+    "count": 1
+   },
+   {
+    "number": "NV-123",
+    "count": 3
+   },
+   {
+    "number": "NV-125",
+    "count": 3
+   },
+   {
+    "number": "NV-126",
+    "count": 1
+   },
+   {
+    "number": "NV-129",
+    "count": 4
+   },
+   {
+    "number": "NV-132",
+    "count": 2
+   },
+   {
+    "number": "NV-135",
+    "count": 3
+   },
+   {
+    "number": "NV-137",
+    "count": 4
+   },
+   {
+    "number": "NV-138",
+    "count": 3
+   },
+   {
+    "number": "NV-139",
+    "count": 1
+   },
+   {
+    "number": "NV-107",
+    "count": 2
+   },
+   {
+    "number": "NV-116",
+    "count": 1
+   },
+   {
+    "number": "NV-159",
+    "count": 2
+   },
+   {
+    "number": "NV-160",
+    "count": 1
+   },
+   {
+    "number": "NV-162",
+    "count": 2
+   },
+   {
+    "number": "NV-163",
+    "count": 1
+   },
+   {
+    "number": "NV-T03",
+    "count": 2
+   },
+   {
+    "number": "NV-T05",
+    "count": 2
+   },
+   {
+    "number": "NV-164",
+    "count": 4
+   },
+   {
+    "number": "NV-167",
+    "count": 1
+   },
+   {
+    "number": "NV-168",
+    "count": 2
+   },
+   {
+    "number": "NV-188",
+    "count": 1
+   },
+   {
+    "number": "NV-150",
+    "count": 3
+   },
+   {
+    "number": "NV-151",
+    "count": 4
+   },
+   {
+    "number": "NV-154",
+    "count": 2
+   },
+   {
+    "number": "NV-155",
+    "count": 1
+   }
+  ],
+  "partner": "NV-121",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_bcf2011_zenkokun_5": {
+  "cards": [
+   {
+    "number": "AP-119",
+    "count": 4
+   },
+   {
+    "number": "AP-052",
+    "count": 4
+   },
+   {
+    "number": "AP-123",
+    "count": 4
+   },
+   {
+    "number": "AP-129",
+    "count": 4
+   },
+   {
+    "number": "AP-130",
+    "count": 4
+   },
+   {
+    "number": "AP-131",
+    "count": 4
+   },
+   {
+    "number": "AP-134",
+    "count": 3
+   },
+   {
+    "number": "AP-136",
+    "count": 3
+   },
+   {
+    "number": "AP-137",
+    "count": 4
+   },
+   {
+    "number": "AP-066",
+    "count": 1
+   },
+   {
+    "number": "AP-068",
+    "count": 2
+   },
+   {
+    "number": "AP-147",
+    "count": 3
+   },
+   {
+    "number": "AP-150",
+    "count": 2
+   },
+   {
+    "number": "AP-036",
+    "count": 4
+   },
+   {
+    "number": "AP-039",
+    "count": 4
+   },
+   {
+    "number": "AP-141",
+    "count": 3
+   },
+   {
+    "number": "AP-144",
+    "count": 3
+   },
+   {
+    "number": "AP-146",
+    "count": 4
+   }
+  ],
+  "partner": "AP-119",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_bcf2011_zenkokun_8": {
+  "cards": [
+   {
+    "number": "NP-315",
+    "count": 4
+   },
+   {
+    "number": "NP-317",
+    "count": 4
+   },
+   {
+    "number": "NP-319",
+    "count": 1
+   },
+   {
+    "number": "NP-320",
+    "count": 4
+   },
+   {
+    "number": "NP-322",
+    "count": 4
+   },
+   {
+    "number": "NP-324",
+    "count": 4
+   },
+   {
+    "number": "NP-326",
+    "count": 3
+   },
+   {
+    "number": "NP-327",
+    "count": 2
+   },
+   {
+    "number": "NP-328",
+    "count": 3
+   },
+   {
+    "number": "NP-330",
+    "count": 4
+   },
+   {
+    "number": "NP-159",
+    "count": 2
+   },
+   {
+    "number": "NP-286",
+    "count": 2
+   },
+   {
+    "number": "NP-289",
+    "count": 2
+   },
+   {
+    "number": "NP-296",
+    "count": 1
+   },
+   {
+    "number": "NP-297",
+    "count": 2
+   },
+   {
+    "number": "NP-298",
+    "count": 1
+   },
+   {
+    "number": "NP-341",
+    "count": 2
+   },
+   {
+    "number": "NP-061",
+    "count": 3
+   },
+   {
+    "number": "NP-344",
+    "count": 2
+   },
+   {
+    "number": "NP-053",
+    "count": 1
+   },
+   {
+    "number": "NP-333",
+    "count": 1
+   },
+   {
+    "number": "NP-334",
+    "count": 4
+   },
+   {
+    "number": "NP-336",
+    "count": 4
+   }
+  ],
+  "partner": "NP-315",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_bcf2011_zenkokun_9": {
+  "cards": [
+   {
+    "number": "NV-121",
+    "count": 4
+   },
+   {
+    "number": "NV-123",
+    "count": 4
+   },
+   {
+    "number": "NV-125",
+    "count": 4
+   },
+   {
+    "number": "NV-126",
+    "count": 2
+   },
+   {
+    "number": "NV-129",
+    "count": 4
+   },
+   {
+    "number": "NV-132",
+    "count": 2
+   },
+   {
+    "number": "NV-135",
+    "count": 3
+   },
+   {
+    "number": "NV-137",
+    "count": 4
+   },
+   {
+    "number": "NV-138",
+    "count": 4
+   },
+   {
+    "number": "NV-144",
+    "count": 1
+   },
+   {
+    "number": "NV-107",
+    "count": 2
+   },
+   {
+    "number": "NV-159",
+    "count": 2
+   },
+   {
+    "number": "NV-161",
+    "count": 2
+   },
+   {
+    "number": "NV-162",
+    "count": 1
+   },
+   {
+    "number": "NV-T03",
+    "count": 4
+   },
+   {
+    "number": "NV-T05",
+    "count": 2
+   },
+   {
+    "number": "NV-164",
+    "count": 3
+   },
+   {
+    "number": "NV-188",
+    "count": 2
+   },
+   {
+    "number": "NV-150",
+    "count": 3
+   },
+   {
+    "number": "NV-151",
+    "count": 4
+   },
+   {
+    "number": "NV-154",
+    "count": 2
+   },
+   {
+    "number": "NV-155",
+    "count": 1
+   }
+  ],
+  "partner": "NV-121",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_bcf2011_zenkokun_10": {
+  "cards": [
+   {
+    "number": "NV-128",
+    "count": 4
+   },
+   {
+    "number": "NV-119",
+    "count": 4
+   },
+   {
+    "number": "NV-123",
+    "count": 4
+   },
+   {
+    "number": "NV-125",
+    "count": 4
+   },
+   {
+    "number": "NV-132",
+    "count": 2
+   },
+   {
+    "number": "NV-134",
+    "count": 2
+   },
+   {
+    "number": "NV-135",
+    "count": 4
+   },
+   {
+    "number": "NV-137",
+    "count": 4
+   },
+   {
+    "number": "NV-138",
+    "count": 3
+   },
+   {
+    "number": "NV-147",
+    "count": 3
+   },
+   {
+    "number": "NV-159",
+    "count": 1
+   },
+   {
+    "number": "NV-162",
+    "count": 2
+   },
+   {
+    "number": "NV-163",
+    "count": 4
+   },
+   {
+    "number": "NV-T03",
+    "count": 2
+   },
+   {
+    "number": "NV-096",
+    "count": 3
+   },
+   {
+    "number": "NV-164",
+    "count": 2
+   },
+   {
+    "number": "NV-167",
+    "count": 2
+   },
+   {
+    "number": "NV-150",
+    "count": 3
+   },
+   {
+    "number": "NV-151",
+    "count": 3
+   },
+   {
+    "number": "NV-153",
+    "count": 2
+   },
+   {
+    "number": "NV-154",
+    "count": 1
+   },
+   {
+    "number": "NV-155",
+    "count": 1
+   }
+  ],
+  "partner": "NV-128",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_bcf2011_zenkokus_1": {
+  "cards": [
+   {
+    "number": "RIO-001",
+    "count": 4
+   },
+   {
+    "number": "SI-008",
+    "count": 4
+   },
+   {
+    "number": "SKM-001",
+    "count": 1
+   },
+   {
+    "number": "GR-003",
+    "count": 4
+   },
+   {
+    "number": "GR-006",
+    "count": 4
+   },
+   {
+    "number": "GR-T03",
+    "count": 4
+   },
+   {
+    "number": "GR-T05",
+    "count": 4
+   },
+   {
+    "number": "RIO-020",
+    "count": 3
+   },
+   {
+    "number": "PR-144",
+    "count": 3
+   },
+   {
+    "number": "AP-066",
+    "count": 2
+   },
+   {
+    "number": "BT-071",
+    "count": 4
+   },
+   {
+    "number": "RIO-T10",
+    "count": 3
+   },
+   {
+    "number": "RIO-T11",
+    "count": 1
+   },
+   {
+    "number": "AP-031",
+    "count": 1
+   },
+   {
+    "number": "AP-036",
+    "count": 4
+   },
+   {
+    "number": "GR-095",
+    "count": 4
+   },
+   {
+    "number": "SI-063",
+    "count": 2
+   },
+   {
+    "number": "SKM-049",
+    "count": 1
+   },
+   {
+    "number": "GR-050",
+    "count": 3
+   },
+   {
+    "number": "GR-058",
+    "count": 3
+   },
+   {
+    "number": "RIO-T20",
+    "count": 1
+   }
+  ],
+  "partner": "RIO-001",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_bcf2011_zenkokus_7": {
+  "cards": [
+   {
+    "number": "VA-048",
+    "count": 4
+   },
+   {
+    "number": "AP-053",
+    "count": 2
+   },
+   {
+    "number": "AP-076",
+    "count": 3
+   },
+   {
+    "number": "NV-144",
+    "count": 2
+   },
+   {
+    "number": "NV-199",
+    "count": 2
+   },
+   {
+    "number": "VA-004",
+    "count": 4
+   },
+   {
+    "number": "VA-074",
+    "count": 4
+   },
+   {
+    "number": "VA-076",
+    "count": 2
+   },
+   {
+    "number": "VA-T03",
+    "count": 4
+   },
+   {
+    "number": "RIO-024",
+    "count": 3
+   },
+   {
+    "number": "RIO-T07",
+    "count": 4
+   },
+   {
+    "number": "AP-T02",
+    "count": 2
+   },
+   {
+    "number": "NV-095",
+    "count": 1
+   },
+   {
+    "number": "NV-214",
+    "count": 2
+   },
+   {
+    "number": "NV-T05",
+    "count": 2
+   },
+   {
+    "number": "NV-109",
+    "count": 3
+   },
+   {
+    "number": "NV-177",
+    "count": 2
+   },
+   {
+    "number": "VA-T15",
+    "count": 4
+   },
+   {
+    "number": "VA-091",
+    "count": 2
+   },
+   {
+    "number": "VA-T18",
+    "count": 4
+   },
+   {
+    "number": "RIO-T19",
+    "count": 4
+   }
+  ],
+  "partner": "VA-048",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_bcf2012_hak_1": {
+  "cards": [
+   {
+    "number": "GR-120",
+    "count": 4
+   },
+   {
+    "number": "GR-004",
+    "count": 3
+   },
+   {
+    "number": "GR-021",
+    "count": 1
+   },
+   {
+    "number": "GR-102",
+    "count": 1
+   },
+   {
+    "number": "GR-106",
+    "count": 4
+   },
+   {
+    "number": "GR-114",
+    "count": 3
+   },
+   {
+    "number": "GR-117",
+    "count": 1
+   },
+   {
+    "number": "GR-119",
+    "count": 3
+   },
+   {
+    "number": "GR-123",
+    "count": 2
+   },
+   {
+    "number": "GR-124",
+    "count": 1
+   },
+   {
+    "number": "GR-125",
+    "count": 3
+   },
+   {
+    "number": "GR-T03",
+    "count": 4
+   },
+   {
+    "number": "GR-075",
+    "count": 1
+   },
+   {
+    "number": "GR-077",
+    "count": 1
+   },
+   {
+    "number": "GR-137",
+    "count": 2
+   },
+   {
+    "number": "GR-138",
+    "count": 2
+   },
+   {
+    "number": "GR-140",
+    "count": 2
+   },
+   {
+    "number": "GR-141",
+    "count": 1
+   },
+   {
+    "number": "GR-T09",
+    "count": 1
+   },
+   {
+    "number": "GR-T11",
+    "count": 2
+   },
+   {
+    "number": "GR-096",
+    "count": 2
+   },
+   {
+    "number": "GR-100",
+    "count": 3
+   },
+   {
+    "number": "GR-143",
+    "count": 3
+   },
+   {
+    "number": "GR-051",
+    "count": 2
+   },
+   {
+    "number": "GR-053",
+    "count": 2
+   },
+   {
+    "number": "GR-129",
+    "count": 3
+   },
+   {
+    "number": "GR-130",
+    "count": 1
+   },
+   {
+    "number": "GR-133",
+    "count": 1
+   },
+   {
+    "number": "GR-135",
+    "count": 1
+   }
+  ],
+  "partner": "GR-120",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_bcf2012_hak_9": {
+  "cards": [
+   {
+    "number": "NM-009",
+    "count": 4
+   },
+   {
+    "number": "NM-003",
+    "count": 4
+   },
+   {
+    "number": "NM-004",
+    "count": 1
+   },
+   {
+    "number": "NM-007",
+    "count": 2
+   },
+   {
+    "number": "NM-015",
+    "count": 3
+   },
+   {
+    "number": "NM-017",
+    "count": 4
+   },
+   {
+    "number": "NM-018",
+    "count": 1
+   },
+   {
+    "number": "NM-022",
+    "count": 3
+   },
+   {
+    "number": "NM-023",
+    "count": 4
+   },
+   {
+    "number": "NM-028",
+    "count": 3
+   },
+   {
+    "number": "NM-032",
+    "count": 3
+   },
+   {
+    "number": "NM-063",
+    "count": 2
+   },
+   {
+    "number": "NM-065",
+    "count": 2
+   },
+   {
+    "number": "NM-066",
+    "count": 3
+   },
+   {
+    "number": "NM-068",
+    "count": 1
+   },
+   {
+    "number": "NM-071",
+    "count": 2
+   },
+   {
+    "number": "NM-076",
+    "count": 4
+   },
+   {
+    "number": "NM-077",
+    "count": 2
+   },
+   {
+    "number": "NM-T15",
+    "count": 2
+   },
+   {
+    "number": "NM-035",
+    "count": 1
+   },
+   {
+    "number": "NM-040",
+    "count": 1
+   },
+   {
+    "number": "NM-050",
+    "count": 1
+   },
+   {
+    "number": "NM-051",
+    "count": 2
+   },
+   {
+    "number": "NM-052",
+    "count": 3
+   },
+   {
+    "number": "NM-T19",
+    "count": 2
+   }
+  ],
+  "partner": "NM-009",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_bcf2012_hiro_1": {
+  "cards": [
+   {
+    "number": "GR-120",
+    "count": 4
+   },
+   {
+    "number": "GR-004",
+    "count": 2
+   },
+   {
+    "number": "GR-102",
+    "count": 2
+   },
+   {
+    "number": "GR-106",
+    "count": 4
+   },
+   {
+    "number": "GR-114",
+    "count": 4
+   },
+   {
+    "number": "GR-119",
+    "count": 4
+   },
+   {
+    "number": "GR-123",
+    "count": 2
+   },
+   {
+    "number": "GR-124",
+    "count": 2
+   },
+   {
+    "number": "GR-125",
+    "count": 3
+   },
+   {
+    "number": "GR-T03",
+    "count": 4
+   },
+   {
+    "number": "GR-069",
+    "count": 1
+   },
+   {
+    "number": "GR-075",
+    "count": 2
+   },
+   {
+    "number": "GR-138",
+    "count": 3
+   },
+   {
+    "number": "GR-T09",
+    "count": 3
+   },
+   {
+    "number": "GR-T15",
+    "count": 1
+   },
+   {
+    "number": "GR-100",
+    "count": 3
+   },
+   {
+    "number": "GR-143",
+    "count": 3
+   },
+   {
+    "number": "GR-145",
+    "count": 3
+   },
+   {
+    "number": "GR-053",
+    "count": 3
+   },
+   {
+    "number": "GR-058",
+    "count": 3
+   },
+   {
+    "number": "GR-129",
+    "count": 2
+   },
+   {
+    "number": "GR-135",
+    "count": 2
+   }
+  ],
+  "partner": "GR-120",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_bcf2012_hiro_3": {
+  "cards": [
+   {
+    "number": "AU-119",
+    "count": 4
+   },
+   {
+    "number": "PR-172",
+    "count": 3
+   },
+   {
+    "number": "AU-123",
+    "count": 2
+   },
+   {
+    "number": "AU-127",
+    "count": 4
+   },
+   {
+    "number": "AU-133",
+    "count": 1
+   },
+   {
+    "number": "AU-134",
+    "count": 3
+   },
+   {
+    "number": "AU-137",
+    "count": 4
+   },
+   {
+    "number": "AU-145",
+    "count": 3
+   },
+   {
+    "number": "AU-148",
+    "count": 3
+   },
+   {
+    "number": "AU-189",
+    "count": 1
+   },
+   {
+    "number": "AU-PR001",
+    "count": 2
+   },
+   {
+    "number": "AU-166",
+    "count": 3
+   },
+   {
+    "number": "AU-167",
+    "count": 1
+   },
+   {
+    "number": "AU-170",
+    "count": 3
+   },
+   {
+    "number": "AU-171",
+    "count": 2
+   },
+   {
+    "number": "AU-175",
+    "count": 2
+   },
+   {
+    "number": "AU-PR004",
+    "count": 1
+   },
+   {
+    "number": "AU-177",
+    "count": 3
+   },
+   {
+    "number": "AU-180",
+    "count": 4
+   },
+   {
+    "number": "AU-199",
+    "count": 1
+   },
+   {
+    "number": "AU-154",
+    "count": 3
+   },
+   {
+    "number": "AU-161",
+    "count": 2
+   },
+   {
+    "number": "AU-162",
+    "count": 2
+   },
+   {
+    "number": "AU-164",
+    "count": 2
+   },
+   {
+    "number": "AU-165",
+    "count": 1
+   }
+  ],
+  "partner": "AU-119",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_bcf2012_nag_1": {
+  "cards": [
+   {
+    "number": "GR-120",
+    "count": 4
+   },
+   {
+    "number": "GR-004",
+    "count": 2
+   },
+   {
+    "number": "GR-102",
+    "count": 2
+   },
+   {
+    "number": "GR-106",
+    "count": 4
+   },
+   {
+    "number": "GR-114",
+    "count": 4
+   },
+   {
+    "number": "GR-119",
+    "count": 4
+   },
+   {
+    "number": "GR-123",
+    "count": 2
+   },
+   {
+    "number": "GR-124",
+    "count": 2
+   },
+   {
+    "number": "GR-125",
+    "count": 3
+   },
+   {
+    "number": "GR-T03",
+    "count": 4
+   },
+   {
+    "number": "GR-068",
+    "count": 1
+   },
+   {
+    "number": "GR-075",
+    "count": 2
+   },
+   {
+    "number": "GR-136",
+    "count": 1
+   },
+   {
+    "number": "GR-138",
+    "count": 4
+   },
+   {
+    "number": "GR-141",
+    "count": 1
+   },
+   {
+    "number": "GR-142",
+    "count": 1
+   },
+   {
+    "number": "GR-T09",
+    "count": 2
+   },
+   {
+    "number": "GR-T15",
+    "count": 1
+   },
+   {
+    "number": "GR-143",
+    "count": 4
+   },
+   {
+    "number": "GR-145",
+    "count": 2
+   },
+   {
+    "number": "GR-053",
+    "count": 2
+   },
+   {
+    "number": "GR-058",
+    "count": 2
+   },
+   {
+    "number": "GR-129",
+    "count": 3
+   },
+   {
+    "number": "GR-133",
+    "count": 1
+   },
+   {
+    "number": "GR-135",
+    "count": 2
+   }
+  ],
+  "partner": "GR-120",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_bcf2012_nag_10": {
+  "cards": [
+   {
+    "number": "NM-009",
+    "count": 4
+   },
+   {
+    "number": "NM-003",
+    "count": 4
+   },
+   {
+    "number": "NM-004",
+    "count": 1
+   },
+   {
+    "number": "NM-017",
+    "count": 2
+   },
+   {
+    "number": "NM-018",
+    "count": 2
+   },
+   {
+    "number": "NM-020",
+    "count": 2
+   },
+   {
+    "number": "NM-027",
+    "count": 2
+   },
+   {
+    "number": "NM-028",
+    "count": 2
+   },
+   {
+    "number": "NM-032",
+    "count": 4
+   },
+   {
+    "number": "NM-PR002",
+    "count": 1
+   },
+   {
+    "number": "NM-T02",
+    "count": 2
+   },
+   {
+    "number": "NM-T04",
+    "count": 2
+   },
+   {
+    "number": "NM-T06",
+    "count": 2
+   },
+   {
+    "number": "NM-056",
+    "count": 2
+   },
+   {
+    "number": "NM-057",
+    "count": 2
+   },
+   {
+    "number": "NM-064",
+    "count": 1
+   },
+   {
+    "number": "NM-065",
+    "count": 3
+   },
+   {
+    "number": "NM-067",
+    "count": 1
+   },
+   {
+    "number": "NM-068",
+    "count": 1
+   },
+   {
+    "number": "NM-071",
+    "count": 1
+   },
+   {
+    "number": "NM-T11",
+    "count": 2
+   },
+   {
+    "number": "NM-T14",
+    "count": 1
+   },
+   {
+    "number": "NM-075",
+    "count": 1
+   },
+   {
+    "number": "NM-076",
+    "count": 2
+   },
+   {
+    "number": "NM-T15",
+    "count": 3
+   },
+   {
+    "number": "NM-035",
+    "count": 1
+   },
+   {
+    "number": "NM-045",
+    "count": 1
+   },
+   {
+    "number": "NM-048",
+    "count": 1
+   },
+   {
+    "number": "NM-050",
+    "count": 1
+   },
+   {
+    "number": "NM-051",
+    "count": 3
+   },
+   {
+    "number": "NM-052",
+    "count": 3
+   }
+  ],
+  "partner": "NM-009",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_bcf2012_osa_5": {
+  "cards": [
+   {
+    "number": "AU-128",
+    "count": 4
+   },
+   {
+    "number": "AU-126",
+    "count": 3
+   },
+   {
+    "number": "AU-127",
+    "count": 3
+   },
+   {
+    "number": "AU-133",
+    "count": 3
+   },
+   {
+    "number": "AU-145",
+    "count": 4
+   },
+   {
+    "number": "AU-148",
+    "count": 4
+   },
+   {
+    "number": "AU-150",
+    "count": 4
+   },
+   {
+    "number": "AU-189",
+    "count": 2
+   },
+   {
+    "number": "AU-086",
+    "count": 1
+   },
+   {
+    "number": "AU-108",
+    "count": 2
+   },
+   {
+    "number": "AU-166",
+    "count": 4
+   },
+   {
+    "number": "AU-171",
+    "count": 3
+   },
+   {
+    "number": "AU-175",
+    "count": 1
+   },
+   {
+    "number": "AU-215",
+    "count": 3
+   },
+   {
+    "number": "AU-PR004",
+    "count": 2
+   },
+   {
+    "number": "AU-179",
+    "count": 4
+   },
+   {
+    "number": "AU-199",
+    "count": 3
+   },
+   {
+    "number": "AU-154",
+    "count": 3
+   },
+   {
+    "number": "AU-162",
+    "count": 3
+   },
+   {
+    "number": "AU-164",
+    "count": 1
+   },
+   {
+    "number": "AU-165",
+    "count": 2
+   },
+   {
+    "number": "AU-194",
+    "count": 1
+   }
+  ],
+  "partner": "AU-128",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_bcf2012_osa_8": {
+  "cards": [
+   {
+    "number": "MJS-009",
+    "count": 4
+   },
+   {
+    "number": "MJ-012",
+    "count": 2
+   },
+   {
+    "number": "MJS-002",
+    "count": 4
+   },
+   {
+    "number": "MJS-012",
+    "count": 4
+   },
+   {
+    "number": "MJS-016",
+    "count": 2
+   },
+   {
+    "number": "MJS-017",
+    "count": 4
+   },
+   {
+    "number": "MJS-026",
+    "count": 4
+   },
+   {
+    "number": "MJS-031",
+    "count": 3
+   },
+   {
+    "number": "MJS-T08",
+    "count": 3
+   },
+   {
+    "number": "MJ-087",
+    "count": 1
+   },
+   {
+    "number": "MJS-084",
+    "count": 1
+   },
+   {
+    "number": "MJS-085",
+    "count": 1
+   },
+   {
+    "number": "MJS-086",
+    "count": 1
+   },
+   {
+    "number": "MJS-087",
+    "count": 2
+   },
+   {
+    "number": "MJS-T10",
+    "count": 2
+   },
+   {
+    "number": "MJS-T12",
+    "count": 2
+   },
+   {
+    "number": "MJS-T13",
+    "count": 1
+   },
+   {
+    "number": "IS-T14",
+    "count": 1
+   },
+   {
+    "number": "MJ-093",
+    "count": 3
+   },
+   {
+    "number": "MJS-092",
+    "count": 3
+   },
+   {
+    "number": "MJS-098",
+    "count": 2
+   },
+   {
+    "number": "MJ-066",
+    "count": 2
+   },
+   {
+    "number": "MJS-054",
+    "count": 1
+   },
+   {
+    "number": "MJS-059",
+    "count": 1
+   },
+   {
+    "number": "MJS-062",
+    "count": 1
+   },
+   {
+    "number": "MJS-072",
+    "count": 1
+   },
+   {
+    "number": "MJS-079",
+    "count": 3
+   },
+   {
+    "number": "MJS-T19",
+    "count": 1
+   }
+  ],
+  "partner": "MJS-009",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_bcf2012_osa_9": {
+  "cards": [
+   {
+    "number": "SW-101",
+    "count": 4
+   },
+   {
+    "number": "SW-006",
+    "count": 2
+   },
+   {
+    "number": "SW-032",
+    "count": 2
+   },
+   {
+    "number": "SW-110",
+    "count": 3
+   },
+   {
+    "number": "SW-114",
+    "count": 2
+   },
+   {
+    "number": "SW-121",
+    "count": 2
+   },
+   {
+    "number": "SW-123",
+    "count": 1
+   },
+   {
+    "number": "SW-131",
+    "count": 1
+   },
+   {
+    "number": "SW-140",
+    "count": 2
+   },
+   {
+    "number": "SW-142",
+    "count": 1
+   },
+   {
+    "number": "SW-146",
+    "count": 3
+   },
+   {
+    "number": "SW-148",
+    "count": 1
+   },
+   {
+    "number": "SW-158",
+    "count": 1
+   },
+   {
+    "number": "SW-PR001",
+    "count": 1
+   },
+   {
+    "number": "SW-T04",
+    "count": 2
+   },
+   {
+    "number": "SW-T11",
+    "count": 2
+   },
+   {
+    "number": "SW-T13",
+    "count": 1
+   },
+   {
+    "number": "SW-082",
+    "count": 2
+   },
+   {
+    "number": "SW-186",
+    "count": 1
+   },
+   {
+    "number": "SW-188",
+    "count": 1
+   },
+   {
+    "number": "SW-194",
+    "count": 2
+   },
+   {
+    "number": "SW-199",
+    "count": 2
+   },
+   {
+    "number": "SW-201",
+    "count": 1
+   },
+   {
+    "number": "SW-202",
+    "count": 1
+   },
+   {
+    "number": "SW-206",
+    "count": 1
+   },
+   {
+    "number": "SW-208",
+    "count": 1
+   },
+   {
+    "number": "SW-T16",
+    "count": 1
+   },
+   {
+    "number": "SW-210",
+    "count": 2
+   },
+   {
+    "number": "SW-220",
+    "count": 4
+   },
+   {
+    "number": "SW-069",
+    "count": 1
+   },
+   {
+    "number": "SW-160",
+    "count": 2
+   },
+   {
+    "number": "SW-166",
+    "count": 1
+   },
+   {
+    "number": "SW-168",
+    "count": 1
+   },
+   {
+    "number": "SW-169",
+    "count": 1
+   },
+   {
+    "number": "SW-174",
+    "count": 1
+   },
+   {
+    "number": "SW-178",
+    "count": 1
+   },
+   {
+    "number": "SW-T20",
+    "count": 2
+   }
+  ],
+  "partner": "SW-101",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_bcf2012_sapp_1": {
+  "cards": [
+   {
+    "number": "GR-120",
+    "count": 4
+   },
+   {
+    "number": "GR-004",
+    "count": 4
+   },
+   {
+    "number": "GR-006",
+    "count": 4
+   },
+   {
+    "number": "GR-017",
+    "count": 2
+   },
+   {
+    "number": "GR-023",
+    "count": 2
+   },
+   {
+    "number": "GR-034",
+    "count": 1
+   },
+   {
+    "number": "GR-103",
+    "count": 1
+   },
+   {
+    "number": "GR-114",
+    "count": 4
+   },
+   {
+    "number": "GR-117",
+    "count": 1
+   },
+   {
+    "number": "GR-118",
+    "count": 2
+   },
+   {
+    "number": "GR-123",
+    "count": 2
+   },
+   {
+    "number": "GR-125",
+    "count": 3
+   },
+   {
+    "number": "PR-192",
+    "count": 1
+   },
+   {
+    "number": "GR-075",
+    "count": 2
+   },
+   {
+    "number": "GR-136",
+    "count": 1
+   },
+   {
+    "number": "GR-137",
+    "count": 3
+   },
+   {
+    "number": "GR-138",
+    "count": 3
+   },
+   {
+    "number": "GR-140",
+    "count": 1
+   },
+   {
+    "number": "GR-141",
+    "count": 1
+   },
+   {
+    "number": "GR-093",
+    "count": 2
+   },
+   {
+    "number": "GR-100",
+    "count": 2
+   },
+   {
+    "number": "GR-145",
+    "count": 4
+   },
+   {
+    "number": "GR-049",
+    "count": 1
+   },
+   {
+    "number": "GR-050",
+    "count": 3
+   },
+   {
+    "number": "GR-127",
+    "count": 4
+   },
+   {
+    "number": "GR-129",
+    "count": 1
+   },
+   {
+    "number": "GR-133",
+    "count": 1
+   }
+  ],
+  "partner": "GR-120",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_bcf2012_sapp_5": {
+  "cards": [
+   {
+    "number": "TA-051",
+    "count": 4
+   },
+   {
+    "number": "TA-002",
+    "count": 2
+   },
+   {
+    "number": "TA-004",
+    "count": 2
+   },
+   {
+    "number": "TA-018",
+    "count": 2
+   },
+   {
+    "number": "TA-037",
+    "count": 4
+   },
+   {
+    "number": "TA-041",
+    "count": 2
+   },
+   {
+    "number": "TA-045",
+    "count": 4
+   },
+   {
+    "number": "TA-062",
+    "count": 2
+   },
+   {
+    "number": "TA-066",
+    "count": 1
+   },
+   {
+    "number": "TA-075",
+    "count": 3
+   },
+   {
+    "number": "TA-077",
+    "count": 3
+   },
+   {
+    "number": "TA-080",
+    "count": 1
+   },
+   {
+    "number": "TA-085",
+    "count": 3
+   },
+   {
+    "number": "TA-028",
+    "count": 1
+   },
+   {
+    "number": "TA-111",
+    "count": 2
+   },
+   {
+    "number": "TA-112",
+    "count": 1
+   },
+   {
+    "number": "TA-121",
+    "count": 1
+   },
+   {
+    "number": "TA-122",
+    "count": 1
+   },
+   {
+    "number": "TA-124",
+    "count": 2
+   },
+   {
+    "number": "TA-T11",
+    "count": 2
+   },
+   {
+    "number": "TA-132",
+    "count": 2
+   },
+   {
+    "number": "TA-136",
+    "count": 2
+   },
+   {
+    "number": "TA-T17",
+    "count": 3
+   },
+   {
+    "number": "TA-021",
+    "count": 2
+   },
+   {
+    "number": "TA-090",
+    "count": 2
+   },
+   {
+    "number": "TA-091",
+    "count": 1
+   },
+   {
+    "number": "TA-092",
+    "count": 1
+   },
+   {
+    "number": "TA-094",
+    "count": 1
+   },
+   {
+    "number": "TA-099",
+    "count": 2
+   },
+   {
+    "number": "TA-105",
+    "count": 1
+   }
+  ],
+  "partner": "TA-051",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_bcf2012_sapp_7": {
+  "cards": [
+   {
+    "number": "SW-141",
+    "count": 4
+   },
+   {
+    "number": "SW-104",
+    "count": 3
+   },
+   {
+    "number": "SW-106",
+    "count": 1
+   },
+   {
+    "number": "SW-110",
+    "count": 4
+   },
+   {
+    "number": "SW-114",
+    "count": 3
+   },
+   {
+    "number": "SW-120",
+    "count": 3
+   },
+   {
+    "number": "SW-139",
+    "count": 4
+   },
+   {
+    "number": "SW-140",
+    "count": 1
+   },
+   {
+    "number": "SW-145",
+    "count": 2
+   },
+   {
+    "number": "SW-146",
+    "count": 1
+   },
+   {
+    "number": "SW-T04",
+    "count": 4
+   },
+   {
+    "number": "SW-T11",
+    "count": 2
+   },
+   {
+    "number": "SW-186",
+    "count": 1
+   },
+   {
+    "number": "SW-188",
+    "count": 3
+   },
+   {
+    "number": "SW-191",
+    "count": 2
+   },
+   {
+    "number": "SW-194",
+    "count": 1
+   },
+   {
+    "number": "SW-206",
+    "count": 1
+   },
+   {
+    "number": "SW-T16",
+    "count": 2
+   },
+   {
+    "number": "SW-099",
+    "count": 2
+   },
+   {
+    "number": "SW-100",
+    "count": 2
+   },
+   {
+    "number": "SW-209",
+    "count": 4
+   },
+   {
+    "number": "SW-065",
+    "count": 1
+   },
+   {
+    "number": "SW-160",
+    "count": 3
+   },
+   {
+    "number": "SW-168",
+    "count": 1
+   },
+   {
+    "number": "SW-175",
+    "count": 1
+   },
+   {
+    "number": "SW-182",
+    "count": 2
+   },
+   {
+    "number": "SW-T20",
+    "count": 2
+   }
+  ],
+  "partner": "SW-141",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_bcf2012_sen_8": {
+  "cards": [
+   {
+    "number": "ES-003",
+    "count": 4
+   },
+   {
+    "number": "ES-027",
+    "count": 4
+   },
+   {
+    "number": "ES-028",
+    "count": 3
+   },
+   {
+    "number": "ES-038",
+    "count": 2
+   },
+   {
+    "number": "ES-042",
+    "count": 4
+   },
+   {
+    "number": "ES-043",
+    "count": 4
+   },
+   {
+    "number": "ES-048",
+    "count": 3
+   },
+   {
+    "number": "ES-049",
+    "count": 4
+   },
+   {
+    "number": "ES-063",
+    "count": 2
+   },
+   {
+    "number": "ES-064",
+    "count": 2
+   },
+   {
+    "number": "ES-085",
+    "count": 1
+   },
+   {
+    "number": "ES-086",
+    "count": 2
+   },
+   {
+    "number": "ES-089",
+    "count": 1
+   },
+   {
+    "number": "ES-090",
+    "count": 2
+   },
+   {
+    "number": "ES-092",
+    "count": 1
+   },
+   {
+    "number": "ES-T09",
+    "count": 1
+   },
+   {
+    "number": "ES-T12",
+    "count": 1
+   },
+   {
+    "number": "ES-097",
+    "count": 3
+   },
+   {
+    "number": "ES-099",
+    "count": 3
+   },
+   {
+    "number": "ES-T15",
+    "count": 3
+   },
+   {
+    "number": "ES-074",
+    "count": 3
+   },
+   {
+    "number": "ES-077",
+    "count": 3
+   },
+   {
+    "number": "ES-079",
+    "count": 4
+   }
+  ],
+  "partner": "ES-003",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_bcf2012_sen_9": {
+  "cards": [
+   {
+    "number": "NM-009",
+    "count": 4
+   },
+   {
+    "number": "NM-003",
+    "count": 2
+   },
+   {
+    "number": "NM-004",
+    "count": 2
+   },
+   {
+    "number": "NM-015",
+    "count": 3
+   },
+   {
+    "number": "NM-017",
+    "count": 4
+   },
+   {
+    "number": "NM-027",
+    "count": 1
+   },
+   {
+    "number": "NM-028",
+    "count": 3
+   },
+   {
+    "number": "NM-032",
+    "count": 3
+   },
+   {
+    "number": "NM-034",
+    "count": 3
+   },
+   {
+    "number": "NM-PR002",
+    "count": 4
+   },
+   {
+    "number": "NM-T06",
+    "count": 3
+   },
+   {
+    "number": "NM-057",
+    "count": 3
+   },
+   {
+    "number": "NM-058",
+    "count": 1
+   },
+   {
+    "number": "NM-065",
+    "count": 4
+   },
+   {
+    "number": "NM-071",
+    "count": 1
+   },
+   {
+    "number": "NM-T11",
+    "count": 2
+   },
+   {
+    "number": "NM-076",
+    "count": 4
+   },
+   {
+    "number": "NM-077",
+    "count": 3
+   },
+   {
+    "number": "NM-035",
+    "count": 1
+   },
+   {
+    "number": "NM-038",
+    "count": 1
+   },
+   {
+    "number": "NM-041",
+    "count": 1
+   },
+   {
+    "number": "NM-045",
+    "count": 2
+   },
+   {
+    "number": "NM-048",
+    "count": 1
+   },
+   {
+    "number": "NM-051",
+    "count": 2
+   },
+   {
+    "number": "NM-052",
+    "count": 2
+   }
+  ],
+  "partner": "NM-009",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_bcf2012_yoko_1": {
+  "cards": [
+   {
+    "number": "GR-120",
+    "count": 4
+   },
+   {
+    "number": "GR-004",
+    "count": 2
+   },
+   {
+    "number": "GR-102",
+    "count": 2
+   },
+   {
+    "number": "GR-106",
+    "count": 4
+   },
+   {
+    "number": "GR-114",
+    "count": 3
+   },
+   {
+    "number": "GR-119",
+    "count": 3
+   },
+   {
+    "number": "GR-123",
+    "count": 2
+   },
+   {
+    "number": "GR-124",
+    "count": 2
+   },
+   {
+    "number": "GR-125",
+    "count": 3
+   },
+   {
+    "number": "GR-T03",
+    "count": 4
+   },
+   {
+    "number": "GR-068",
+    "count": 1
+   },
+   {
+    "number": "GR-069",
+    "count": 2
+   },
+   {
+    "number": "GR-075",
+    "count": 1
+   },
+   {
+    "number": "GR-137",
+    "count": 2
+   },
+   {
+    "number": "GR-138",
+    "count": 3
+   },
+   {
+    "number": "GR-142",
+    "count": 1
+   },
+   {
+    "number": "GR-T09",
+    "count": 3
+   },
+   {
+    "number": "GR-T15",
+    "count": 1
+   },
+   {
+    "number": "GR-100",
+    "count": 3
+   },
+   {
+    "number": "GR-143",
+    "count": 3
+   },
+   {
+    "number": "GR-145",
+    "count": 1
+   },
+   {
+    "number": "GR-053",
+    "count": 2
+   },
+   {
+    "number": "GR-058",
+    "count": 2
+   },
+   {
+    "number": "GR-062",
+    "count": 1
+   },
+   {
+    "number": "GR-129",
+    "count": 3
+   },
+   {
+    "number": "GR-135",
+    "count": 2
+   }
+  ],
+  "partner": "GR-120",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_bcf2014_sen_10": {
+  "cards": [
+   {
+    "number": "SKO-009",
+    "count": 4
+   },
+   {
+    "number": "SKO-001",
+    "count": 4
+   },
+   {
+    "number": "SKO-003",
+    "count": 4
+   },
+   {
+    "number": "SKO-010",
+    "count": 4
+   },
+   {
+    "number": "SKO-011",
+    "count": 4
+   },
+   {
+    "number": "SKO-012",
+    "count": 4
+   },
+   {
+    "number": "SKO-015",
+    "count": 4
+   },
+   {
+    "number": "SKO-024",
+    "count": 4
+   },
+   {
+    "number": "SKO-076",
+    "count": 2
+   },
+   {
+    "number": "SKO-078",
+    "count": 2
+   },
+   {
+    "number": "SKO-079",
+    "count": 1
+   },
+   {
+    "number": "SKO-080",
+    "count": 2
+   },
+   {
+    "number": "SKO-083",
+    "count": 2
+   },
+   {
+    "number": "SKO-087",
+    "count": 4
+   },
+   {
+    "number": "SKO-T14",
+    "count": 1
+   },
+   {
+    "number": "SKO-090",
+    "count": 4
+   },
+   {
+    "number": "SKO-050",
+    "count": 1
+   },
+   {
+    "number": "SKO-056",
+    "count": 4
+   },
+   {
+    "number": "SKO-057",
+    "count": 2
+   },
+   {
+    "number": "SKO-058",
+    "count": 3
+   }
+  ],
+  "partner": "SKO-009",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_bcf2017_osaka_7": {
+  "cards": [
+   {
+    "number": "YZ-301",
+    "count": 4
+   },
+   {
+    "number": "YZ-312",
+    "count": 3
+   },
+   {
+    "number": "YZ-326",
+    "count": 2
+   },
+   {
+    "number": "YZ-327",
+    "count": 4
+   },
+   {
+    "number": "YZ-332",
+    "count": 3
+   },
+   {
+    "number": "YZ-340",
+    "count": 4
+   },
+   {
+    "number": "YZ-343",
+    "count": 3
+   },
+   {
+    "number": "YZ-346",
+    "count": 3
+   },
+   {
+    "number": "YZ-PR017",
+    "count": 4
+   },
+   {
+    "number": "YZ-037",
+    "count": 2
+   },
+   {
+    "number": "YZ-086",
+    "count": 1
+   },
+   {
+    "number": "YZ-090",
+    "count": 2
+   },
+   {
+    "number": "YZ-189",
+    "count": 1
+   },
+   {
+    "number": "YZ-274",
+    "count": 2
+   },
+   {
+    "number": "YZ-279",
+    "count": 3
+   },
+   {
+    "number": "YZ-284",
+    "count": 1
+   },
+   {
+    "number": "YZ-387",
+    "count": 1
+   },
+   {
+    "number": "YZ-389",
+    "count": 1
+   },
+   {
+    "number": "YZ-390",
+    "count": 2
+   },
+   {
+    "number": "YZ-292",
+    "count": 4
+   },
+   {
+    "number": "YZ-351",
+    "count": 1
+   },
+   {
+    "number": "YZ-352",
+    "count": 2
+   },
+   {
+    "number": "YZ-353",
+    "count": 1
+   },
+   {
+    "number": "YZ-363",
+    "count": 2
+   },
+   {
+    "number": "YZ-366",
+    "count": 1
+   },
+   {
+    "number": "YZ-371",
+    "count": 1
+   },
+   {
+    "number": "YZ-373",
+    "count": 1
+   },
+   {
+    "number": "YZ-385",
+    "count": 1
+   }
+  ],
+  "partner": "YZ-301",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_carnival_oo_3": {
+  "cards": [
+   {
+    "number": "GR-120",
+    "count": 4
+   },
+   {
+    "number": "GR-004",
+    "count": 3
+   },
+   {
+    "number": "GR-021",
+    "count": 1
+   },
+   {
+    "number": "GR-022",
+    "count": 1
+   },
+   {
+    "number": "GR-102",
+    "count": 1
+   },
+   {
+    "number": "GR-106",
+    "count": 4
+   },
+   {
+    "number": "GR-114",
+    "count": 4
+   },
+   {
+    "number": "GR-117",
+    "count": 1
+   },
+   {
+    "number": "GR-123",
+    "count": 3
+   },
+   {
+    "number": "GR-125",
+    "count": 4
+   },
+   {
+    "number": "GR-T03",
+    "count": 4
+   },
+   {
+    "number": "GR-075",
+    "count": 1
+   },
+   {
+    "number": "GR-136",
+    "count": 1
+   },
+   {
+    "number": "GR-137",
+    "count": 1
+   },
+   {
+    "number": "GR-138",
+    "count": 3
+   },
+   {
+    "number": "GR-140",
+    "count": 1
+   },
+   {
+    "number": "GR-142",
+    "count": 1
+   },
+   {
+    "number": "GR-T09",
+    "count": 1
+   },
+   {
+    "number": "GR-T11",
+    "count": 1
+   },
+   {
+    "number": "GR-T13",
+    "count": 1
+   },
+   {
+    "number": "GR-T15",
+    "count": 1
+   },
+   {
+    "number": "GR-096",
+    "count": 2
+   },
+   {
+    "number": "GR-100",
+    "count": 3
+   },
+   {
+    "number": "GR-143",
+    "count": 3
+   },
+   {
+    "number": "GR-049",
+    "count": 1
+   },
+   {
+    "number": "GR-053",
+    "count": 2
+   },
+   {
+    "number": "GR-058",
+    "count": 3
+   },
+   {
+    "number": "GR-062",
+    "count": 1
+   },
+   {
+    "number": "GR-130",
+    "count": 1
+   },
+   {
+    "number": "GR-132",
+    "count": 1
+   },
+   {
+    "number": "GR-135",
+    "count": 1
+   }
+  ],
+  "partner": "GR-120",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_carnival_sa_2": {
+  "cards": [
+   {
+    "number": "AU-128",
+    "count": 4
+   },
+   {
+    "number": "AU-123",
+    "count": 2
+   },
+   {
+    "number": "AU-127",
+    "count": 4
+   },
+   {
+    "number": "AU-133",
+    "count": 3
+   },
+   {
+    "number": "AU-134",
+    "count": 3
+   },
+   {
+    "number": "AU-137",
+    "count": 2
+   },
+   {
+    "number": "AU-143",
+    "count": 1
+   },
+   {
+    "number": "AU-145",
+    "count": 2
+   },
+   {
+    "number": "AU-148",
+    "count": 3
+   },
+   {
+    "number": "AU-150",
+    "count": 4
+   },
+   {
+    "number": "AU-152",
+    "count": 1
+   },
+   {
+    "number": "AU-189",
+    "count": 1
+   },
+   {
+    "number": "AU-PR001",
+    "count": 2
+   },
+   {
+    "number": "AU-108",
+    "count": 2
+   },
+   {
+    "number": "AU-166",
+    "count": 3
+   },
+   {
+    "number": "AU-167",
+    "count": 1
+   },
+   {
+    "number": "AU-171",
+    "count": 2
+   },
+   {
+    "number": "AU-215",
+    "count": 2
+   },
+   {
+    "number": "AU-177",
+    "count": 3
+   },
+   {
+    "number": "AU-179",
+    "count": 3
+   },
+   {
+    "number": "AU-218",
+    "count": 2
+   },
+   {
+    "number": "AU-154",
+    "count": 2
+   },
+   {
+    "number": "AU-161",
+    "count": 4
+   },
+   {
+    "number": "AU-162",
+    "count": 2
+   },
+   {
+    "number": "AU-164",
+    "count": 1
+   },
+   {
+    "number": "AU-165",
+    "count": 1
+   }
+  ],
+  "partner": "AU-128",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_carnival_sa_3": {
+  "cards": [
+   {
+    "number": "SW-141",
+    "count": 4
+   },
+   {
+    "number": "SW-103",
+    "count": 3
+   },
+   {
+    "number": "SW-110",
+    "count": 3
+   },
+   {
+    "number": "SW-123",
+    "count": 3
+   },
+   {
+    "number": "SW-130",
+    "count": 3
+   },
+   {
+    "number": "SW-138",
+    "count": 4
+   },
+   {
+    "number": "SW-148",
+    "count": 2
+   },
+   {
+    "number": "SW-154",
+    "count": 2
+   },
+   {
+    "number": "SW-T04",
+    "count": 3
+   },
+   {
+    "number": "SW-T09",
+    "count": 3
+   },
+   {
+    "number": "SW-186",
+    "count": 1
+   },
+   {
+    "number": "SW-187",
+    "count": 3
+   },
+   {
+    "number": "SW-199",
+    "count": 1
+   },
+   {
+    "number": "SW-202",
+    "count": 2
+   },
+   {
+    "number": "SW-206",
+    "count": 2
+   },
+   {
+    "number": "SW-114",
+    "count": 1
+   },
+   {
+    "number": "SW-T16",
+    "count": 1
+   },
+   {
+    "number": "SW-211",
+    "count": 1
+   },
+   {
+    "number": "SW-212",
+    "count": 2
+   },
+   {
+    "number": "SW-214",
+    "count": 2
+   },
+   {
+    "number": "SW-215",
+    "count": 3
+   },
+   {
+    "number": "SW-T19",
+    "count": 1
+   },
+   {
+    "number": "SW-160",
+    "count": 2
+   },
+   {
+    "number": "SW-165",
+    "count": 1
+   },
+   {
+    "number": "SW-166",
+    "count": 1
+   },
+   {
+    "number": "SW-169",
+    "count": 1
+   },
+   {
+    "number": "SW-171",
+    "count": 1
+   },
+   {
+    "number": "SW-175",
+    "count": 2
+   },
+   {
+    "number": "SW-179",
+    "count": 2
+   }
+  ],
+  "partner": "SW-141",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_carnival_sa_5": {
+  "cards": [
+   {
+    "number": "GR-120",
+    "count": 4
+   },
+   {
+    "number": "GR-004",
+    "count": 4
+   },
+   {
+    "number": "GR-006",
+    "count": 4
+   },
+   {
+    "number": "GR-013",
+    "count": 2
+   },
+   {
+    "number": "GR-017",
+    "count": 2
+   },
+   {
+    "number": "GR-114",
+    "count": 3
+   },
+   {
+    "number": "GR-117",
+    "count": 3
+   },
+   {
+    "number": "GR-118",
+    "count": 2
+   },
+   {
+    "number": "GR-119",
+    "count": 1
+   },
+   {
+    "number": "GR-123",
+    "count": 2
+   },
+   {
+    "number": "GR-125",
+    "count": 3
+   },
+   {
+    "number": "PR-192",
+    "count": 1
+   },
+   {
+    "number": "GR-075",
+    "count": 2
+   },
+   {
+    "number": "GR-137",
+    "count": 3
+   },
+   {
+    "number": "GR-138",
+    "count": 3
+   },
+   {
+    "number": "GR-140",
+    "count": 1
+   },
+   {
+    "number": "GR-T09",
+    "count": 1
+   },
+   {
+    "number": "GR-T11",
+    "count": 1
+   },
+   {
+    "number": "GR-T15",
+    "count": 1
+   },
+   {
+    "number": "GR-100",
+    "count": 3
+   },
+   {
+    "number": "GR-145",
+    "count": 4
+   },
+   {
+    "number": "GR-049",
+    "count": 1
+   },
+   {
+    "number": "GR-050",
+    "count": 4
+   },
+   {
+    "number": "GR-127",
+    "count": 4
+   },
+   {
+    "number": "GR-133",
+    "count": 1
+   }
+  ],
+  "partner": "GR-120",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_carnival_to_2": {
+  "cards": [
+   {
+    "number": "GR-120",
+    "count": 4
+   },
+   {
+    "number": "GR-004",
+    "count": 3
+   },
+   {
+    "number": "GR-102",
+    "count": 2
+   },
+   {
+    "number": "GR-106",
+    "count": 4
+   },
+   {
+    "number": "GR-112",
+    "count": 3
+   },
+   {
+    "number": "GR-114",
+    "count": 4
+   },
+   {
+    "number": "GR-123",
+    "count": 3
+   },
+   {
+    "number": "GR-125",
+    "count": 4
+   },
+   {
+    "number": "GR-T03",
+    "count": 4
+   },
+   {
+    "number": "GR-075",
+    "count": 2
+   },
+   {
+    "number": "GR-136",
+    "count": 1
+   },
+   {
+    "number": "GR-137",
+    "count": 2
+   },
+   {
+    "number": "GR-138",
+    "count": 2
+   },
+   {
+    "number": "GR-141",
+    "count": 1
+   },
+   {
+    "number": "GR-T09",
+    "count": 1
+   },
+   {
+    "number": "GR-T15",
+    "count": 1
+   },
+   {
+    "number": "GR-096",
+    "count": 3
+   },
+   {
+    "number": "GR-100",
+    "count": 1
+   },
+   {
+    "number": "GR-143",
+    "count": 3
+   },
+   {
+    "number": "GR-144",
+    "count": 2
+   },
+   {
+    "number": "GR-053",
+    "count": 2
+   },
+   {
+    "number": "GR-057",
+    "count": 2
+   },
+   {
+    "number": "GR-058",
+    "count": 3
+   },
+   {
+    "number": "GR-132",
+    "count": 1
+   },
+   {
+    "number": "GR-135",
+    "count": 2
+   }
+  ],
+  "partner": "GR-120",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_murap_2": {
+  "cards": [
+   {
+    "number": "BT-096",
+    "count": 4
+   },
+   {
+    "number": "BT-006",
+    "count": 1
+   },
+   {
+    "number": "BT-089",
+    "count": 4
+   },
+   {
+    "number": "BT-092",
+    "count": 4
+   },
+   {
+    "number": "BT-102",
+    "count": 3
+   },
+   {
+    "number": "BT-S12",
+    "count": 3
+   },
+   {
+    "number": "BT-T02",
+    "count": 1
+   },
+   {
+    "number": "BT-T03",
+    "count": 2
+   },
+   {
+    "number": "BT-T04",
+    "count": 4
+   },
+   {
+    "number": "BT-T05",
+    "count": 2
+   },
+   {
+    "number": "PR-176",
+    "count": 3
+   },
+   {
+    "number": "BT-073",
+    "count": 2
+   },
+   {
+    "number": "BT-116",
+    "count": 1
+   },
+   {
+    "number": "BT-117",
+    "count": 4
+   },
+   {
+    "number": "BT-T11",
+    "count": 2
+   },
+   {
+    "number": "BT-T12",
+    "count": 1
+   },
+   {
+    "number": "BT-119",
+    "count": 1
+   },
+   {
+    "number": "BT-120",
+    "count": 4
+   },
+   {
+    "number": "BT-T16",
+    "count": 4
+   },
+   {
+    "number": "BT-108",
+    "count": 2
+   },
+   {
+    "number": "BT-112",
+    "count": 1
+   },
+   {
+    "number": "BT-113",
+    "count": 2
+   },
+   {
+    "number": "BT-114",
+    "count": 1
+   },
+   {
+    "number": "BT-T19",
+    "count": 2
+   },
+   {
+    "number": "PR-091",
+    "count": 2
+   }
+  ],
+  "partner": "BT-096",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_murap4_2": {
+  "cards": [
+   {
+    "number": "SW-147",
+    "count": 4
+   },
+   {
+    "number": "SW-019",
+    "count": 1
+   },
+   {
+    "number": "SW-103",
+    "count": 2
+   },
+   {
+    "number": "SW-111",
+    "count": 3
+   },
+   {
+    "number": "SW-120",
+    "count": 3
+   },
+   {
+    "number": "SW-140",
+    "count": 4
+   },
+   {
+    "number": "SW-142",
+    "count": 2
+   },
+   {
+    "number": "SW-146",
+    "count": 4
+   },
+   {
+    "number": "SW-148",
+    "count": 3
+   },
+   {
+    "number": "SW-156",
+    "count": 4
+   },
+   {
+    "number": "SW-T13",
+    "count": 2
+   },
+   {
+    "number": "SW-187",
+    "count": 2
+   },
+   {
+    "number": "SW-194",
+    "count": 1
+   },
+   {
+    "number": "SW-199",
+    "count": 1
+   },
+   {
+    "number": "SW-201",
+    "count": 1
+   },
+   {
+    "number": "SW-206",
+    "count": 1
+   },
+   {
+    "number": "SW-213",
+    "count": 3
+   },
+   {
+    "number": "SW-216",
+    "count": 4
+   },
+   {
+    "number": "SW-218",
+    "count": 3
+   },
+   {
+    "number": "SW-219",
+    "count": 2
+   },
+   {
+    "number": "SW-159",
+    "count": 1
+   },
+   {
+    "number": "SW-169",
+    "count": 4
+   },
+   {
+    "number": "SW-174",
+    "count": 2
+   },
+   {
+    "number": "SW-180",
+    "count": 2
+   },
+   {
+    "number": "SW-182",
+    "count": 1
+   }
+  ],
+  "partner": "SW-147",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_murap6_1": {
+  "cards": [
+   {
+    "number": "GR-001",
+    "count": 4
+   },
+   {
+    "number": "GR-105",
+    "count": 4
+   },
+   {
+    "number": "GR-114",
+    "count": 3
+   },
+   {
+    "number": "GR-119",
+    "count": 3
+   },
+   {
+    "number": "GR-121",
+    "count": 2
+   },
+   {
+    "number": "GR-123",
+    "count": 4
+   },
+   {
+    "number": "GR-125",
+    "count": 3
+   },
+   {
+    "number": "GR-T03",
+    "count": 4
+   },
+   {
+    "number": "PR-192",
+    "count": 3
+   },
+   {
+    "number": "GR-068",
+    "count": 3
+   },
+   {
+    "number": "GR-077",
+    "count": 1
+   },
+   {
+    "number": "GR-079",
+    "count": 1
+   },
+   {
+    "number": "GR-140",
+    "count": 1
+   },
+   {
+    "number": "GR-141",
+    "count": 1
+   },
+   {
+    "number": "GR-T09",
+    "count": 1
+   },
+   {
+    "number": "GR-T15",
+    "count": 1
+   },
+   {
+    "number": "GR-091",
+    "count": 2
+   },
+   {
+    "number": "GR-099",
+    "count": 4
+   },
+   {
+    "number": "GR-143",
+    "count": 3
+   },
+   {
+    "number": "GR-144",
+    "count": 2
+   },
+   {
+    "number": "GR-054",
+    "count": 1
+   },
+   {
+    "number": "GR-062",
+    "count": 2
+   },
+   {
+    "number": "GR-129",
+    "count": 2
+   },
+   {
+    "number": "GR-131",
+    "count": 1
+   },
+   {
+    "number": "GR-133",
+    "count": 1
+   },
+   {
+    "number": "GR-135",
+    "count": 3
+   }
+  ],
+  "partner": "GR-001",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_murap7_1": {
+  "cards": [
+   {
+    "number": "MJ-001",
+    "count": 4
+   },
+   {
+    "number": "MJ-016",
+    "count": 4
+   },
+   {
+    "number": "MJ-023",
+    "count": 3
+   },
+   {
+    "number": "MJ-025",
+    "count": 4
+   },
+   {
+    "number": "MJ-034",
+    "count": 1
+   },
+   {
+    "number": "MJS-006",
+    "count": 3
+   },
+   {
+    "number": "MJS-023",
+    "count": 4
+   },
+   {
+    "number": "MJS-028",
+    "count": 4
+   },
+   {
+    "number": "MJS-038",
+    "count": 4
+   },
+   {
+    "number": "MJS-087",
+    "count": 4
+   },
+   {
+    "number": "MJS-088",
+    "count": 1
+   },
+   {
+    "number": "MJS-089",
+    "count": 1
+   },
+   {
+    "number": "MJS-090",
+    "count": 1
+   },
+   {
+    "number": "MJS-091",
+    "count": 2
+   },
+   {
+    "number": "MJS-T10",
+    "count": 1
+   },
+   {
+    "number": "MJ-093",
+    "count": 4
+   },
+   {
+    "number": "MJS-093",
+    "count": 1
+   },
+   {
+    "number": "MJS-T17",
+    "count": 4
+   },
+   {
+    "number": "MJ-073",
+    "count": 1
+   },
+   {
+    "number": "MJ-T20",
+    "count": 3
+   },
+   {
+    "number": "MJS-064",
+    "count": 2
+   },
+   {
+    "number": "MJS-068",
+    "count": 3
+   },
+   {
+    "number": "MJS-081",
+    "count": 1
+   }
+  ],
+  "partner": "MJ-001",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_scf2010_oo_1": {
+  "cards": [
+   {
+    "number": "SW-014",
+    "count": 4
+   },
+   {
+    "number": "SW-002",
+    "count": 4
+   },
+   {
+    "number": "SW-006",
+    "count": 3
+   },
+   {
+    "number": "SW-011",
+    "count": 3
+   },
+   {
+    "number": "SW-025",
+    "count": 3
+   },
+   {
+    "number": "SW-029",
+    "count": 4
+   },
+   {
+    "number": "SW-030",
+    "count": 3
+   },
+   {
+    "number": "SW-035",
+    "count": 2
+   },
+   {
+    "number": "SW-038",
+    "count": 3
+   },
+   {
+    "number": "SW-052",
+    "count": 4
+   },
+   {
+    "number": "SW-075",
+    "count": 4
+   },
+   {
+    "number": "SW-083",
+    "count": 2
+   },
+   {
+    "number": "SW-087",
+    "count": 3
+   },
+   {
+    "number": "SW-T02",
+    "count": 1
+   },
+   {
+    "number": "SW-096",
+    "count": 4
+   },
+   {
+    "number": "SW-097",
+    "count": 2
+   },
+   {
+    "number": "SW-100",
+    "count": 1
+   },
+   {
+    "number": "SW-061",
+    "count": 1
+   },
+   {
+    "number": "SW-063",
+    "count": 2
+   },
+   {
+    "number": "SW-065",
+    "count": 2
+   },
+   {
+    "number": "SW-069",
+    "count": 2
+   },
+   {
+    "number": "SW-074",
+    "count": 3
+   }
+  ],
+  "partner": "SW-014",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_scf2011_ha_2": {
+  "cards": [
+   {
+    "number": "AP-119",
+    "count": 4
+   },
+   {
+    "number": "AP-020",
+    "count": 2
+   },
+   {
+    "number": "AP-052",
+    "count": 3
+   },
+   {
+    "number": "AP-076",
+    "count": 1
+   },
+   {
+    "number": "AP-123",
+    "count": 4
+   },
+   {
+    "number": "AP-126",
+    "count": 2
+   },
+   {
+    "number": "AP-132",
+    "count": 3
+   },
+   {
+    "number": "AP-133",
+    "count": 4
+   },
+   {
+    "number": "AP-134",
+    "count": 3
+   },
+   {
+    "number": "AP-136",
+    "count": 3
+   },
+   {
+    "number": "AP-137",
+    "count": 4
+   },
+   {
+    "number": "AP-072",
+    "count": 3
+   },
+   {
+    "number": "AP-149",
+    "count": 2
+   },
+   {
+    "number": "AP-150",
+    "count": 3
+   },
+   {
+    "number": "AP-036",
+    "count": 4
+   },
+   {
+    "number": "AP-039",
+    "count": 3
+   },
+   {
+    "number": "AP-152",
+    "count": 2
+   },
+   {
+    "number": "AP-141",
+    "count": 4
+   },
+   {
+    "number": "AP-144",
+    "count": 2
+   },
+   {
+    "number": "AP-145",
+    "count": 4
+   }
+  ],
+  "partner": "AP-119",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_scf2011_ha_3": {
+  "cards": [
+   {
+    "number": "SO-002",
+    "count": 4
+   },
+   {
+    "number": "SO-005",
+    "count": 1
+   },
+   {
+    "number": "SO-006",
+    "count": 1
+   },
+   {
+    "number": "SO-008",
+    "count": 1
+   },
+   {
+    "number": "SO-009",
+    "count": 3
+   },
+   {
+    "number": "SO-010",
+    "count": 4
+   },
+   {
+    "number": "SO-012",
+    "count": 3
+   },
+   {
+    "number": "SO-014",
+    "count": 2
+   },
+   {
+    "number": "SO-015",
+    "count": 1
+   },
+   {
+    "number": "SO-018",
+    "count": 3
+   },
+   {
+    "number": "SO-021",
+    "count": 1
+   },
+   {
+    "number": "SO-038",
+    "count": 3
+   },
+   {
+    "number": "SO-040",
+    "count": 3
+   },
+   {
+    "number": "SO-030",
+    "count": 1
+   },
+   {
+    "number": "SO-031",
+    "count": 3
+   },
+   {
+    "number": "SO-032",
+    "count": 4
+   },
+   {
+    "number": "SO-049",
+    "count": 2
+   },
+   {
+    "number": "SO-050",
+    "count": 1
+   },
+   {
+    "number": "SO-051",
+    "count": 2
+   },
+   {
+    "number": "SO-034",
+    "count": 3
+   },
+   {
+    "number": "SO-035",
+    "count": 4
+   },
+   {
+    "number": "SO-023",
+    "count": 2
+   },
+   {
+    "number": "SO-024",
+    "count": 4
+   },
+   {
+    "number": "SO-028",
+    "count": 1
+   },
+   {
+    "number": "SO-047",
+    "count": 1
+   },
+   {
+    "number": "SO-048",
+    "count": 2
+   }
+  ],
+  "partner": "SO-002",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_scf2011_na_1": {
+  "cards": [
+   {
+    "number": "AP-119",
+    "count": 4
+   },
+   {
+    "number": "AP-020",
+    "count": 1
+   },
+   {
+    "number": "AP-052",
+    "count": 4
+   },
+   {
+    "number": "AP-053",
+    "count": 1
+   },
+   {
+    "number": "AP-123",
+    "count": 4
+   },
+   {
+    "number": "AP-129",
+    "count": 4
+   },
+   {
+    "number": "AP-130",
+    "count": 3
+   },
+   {
+    "number": "AP-131",
+    "count": 3
+   },
+   {
+    "number": "AP-134",
+    "count": 3
+   },
+   {
+    "number": "AP-136",
+    "count": 3
+   },
+   {
+    "number": "AP-137",
+    "count": 4
+   },
+   {
+    "number": "AP-066",
+    "count": 1
+   },
+   {
+    "number": "AP-070",
+    "count": 2
+   },
+   {
+    "number": "AP-147",
+    "count": 2
+   },
+   {
+    "number": "AP-149",
+    "count": 1
+   },
+   {
+    "number": "AP-036",
+    "count": 4
+   },
+   {
+    "number": "AP-039",
+    "count": 4
+   },
+   {
+    "number": "AP-152",
+    "count": 2
+   },
+   {
+    "number": "AP-141",
+    "count": 3
+   },
+   {
+    "number": "AP-144",
+    "count": 3
+   },
+   {
+    "number": "AP-146",
+    "count": 4
+   }
+  ],
+  "partner": "AP-119",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_shirokuro2013_3": {
+  "cards": [
+   {
+    "number": "TJ-001",
+    "count": 4
+   },
+   {
+    "number": "TJ-004",
+    "count": 4
+   },
+   {
+    "number": "TJ-007",
+    "count": 4
+   },
+   {
+    "number": "TJ-009",
+    "count": 4
+   },
+   {
+    "number": "TJ-010",
+    "count": 3
+   },
+   {
+    "number": "TJ-017",
+    "count": 3
+   },
+   {
+    "number": "TJ-019",
+    "count": 3
+   },
+   {
+    "number": "TJ-020",
+    "count": 2
+   },
+   {
+    "number": "TJ-PR004",
+    "count": 4
+   },
+   {
+    "number": "MJ-T12",
+    "count": 2
+   },
+   {
+    "number": "TJ-036",
+    "count": 3
+   },
+   {
+    "number": "TJ-037",
+    "count": 2
+   },
+   {
+    "number": "TJ-038",
+    "count": 3
+   },
+   {
+    "number": "TJ-040",
+    "count": 1
+   },
+   {
+    "number": "TJ-042",
+    "count": 4
+   },
+   {
+    "number": "TJ-045",
+    "count": 4
+   },
+   {
+    "number": "TJ-026",
+    "count": 2
+   },
+   {
+    "number": "TJ-030",
+    "count": 1
+   },
+   {
+    "number": "TJ-032",
+    "count": 1
+   },
+   {
+    "number": "TJ-034",
+    "count": 2
+   },
+   {
+    "number": "TJ-035",
+    "count": 4
+   }
+  ],
+  "partner": "TJ-001",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_ss_trio_3": {
+  "cards": [
+   {
+    "number": "AP-002",
+    "count": 4
+   },
+   {
+    "number": "AP-020",
+    "count": 3
+   },
+   {
+    "number": "AP-041",
+    "count": 4
+   },
+   {
+    "number": "AP-042",
+    "count": 3
+   },
+   {
+    "number": "AP-053",
+    "count": 2
+   },
+   {
+    "number": "AP-077",
+    "count": 3
+   },
+   {
+    "number": "AP-085",
+    "count": 4
+   },
+   {
+    "number": "AP-086",
+    "count": 4
+   },
+   {
+    "number": "AP-087",
+    "count": 4
+   },
+   {
+    "number": "AP-088",
+    "count": 4
+   },
+   {
+    "number": "AP-066",
+    "count": 4
+   },
+   {
+    "number": "AP-070",
+    "count": 3
+   },
+   {
+    "number": "AP-036",
+    "count": 4
+   },
+   {
+    "number": "AP-037",
+    "count": 4
+   },
+   {
+    "number": "AP-092",
+    "count": 3
+   },
+   {
+    "number": "AP-098",
+    "count": 4
+   },
+   {
+    "number": "AP-100",
+    "count": 3
+   }
+  ],
+  "partner": "AP-002",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_tag_1": {
+  "cards": [
+   {
+    "number": "GR-120",
+    "count": 4
+   },
+   {
+    "number": "GR-004",
+    "count": 2
+   },
+   {
+    "number": "GR-006",
+    "count": 2
+   },
+   {
+    "number": "GR-102",
+    "count": 1
+   },
+   {
+    "number": "GR-105",
+    "count": 2
+   },
+   {
+    "number": "GR-106",
+    "count": 1
+   },
+   {
+    "number": "GR-111",
+    "count": 2
+   },
+   {
+    "number": "GR-114",
+    "count": 3
+   },
+   {
+    "number": "GR-119",
+    "count": 3
+   },
+   {
+    "number": "GR-123",
+    "count": 3
+   },
+   {
+    "number": "GR-125",
+    "count": 3
+   },
+   {
+    "number": "GR-T03",
+    "count": 3
+   },
+   {
+    "number": "GR-073",
+    "count": 1
+   },
+   {
+    "number": "GR-075",
+    "count": 1
+   },
+   {
+    "number": "GR-136",
+    "count": 1
+   },
+   {
+    "number": "GR-137",
+    "count": 1
+   },
+   {
+    "number": "GR-138",
+    "count": 3
+   },
+   {
+    "number": "GR-140",
+    "count": 1
+   },
+   {
+    "number": "GR-142",
+    "count": 2
+   },
+   {
+    "number": "GR-T09",
+    "count": 3
+   },
+   {
+    "number": "GR-T15",
+    "count": 1
+   },
+   {
+    "number": "GR-098",
+    "count": 2
+   },
+   {
+    "number": "GR-100",
+    "count": 3
+   },
+   {
+    "number": "GR-145",
+    "count": 2
+   },
+   {
+    "number": "GR-053",
+    "count": 2
+   },
+   {
+    "number": "GR-062",
+    "count": 1
+   },
+   {
+    "number": "GR-127",
+    "count": 1
+   },
+   {
+    "number": "GR-128",
+    "count": 2
+   },
+   {
+    "number": "GR-129",
+    "count": 2
+   },
+   {
+    "number": "GR-133",
+    "count": 1
+   },
+   {
+    "number": "GR-135",
+    "count": 1
+   }
+  ],
+  "partner": "GR-120",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_wcf2011_ha_4": {
+  "cards": [
+   {
+    "number": "VA-T01",
+    "count": 4
+   },
+   {
+    "number": "VA-004",
+    "count": 4
+   },
+   {
+    "number": "VA-048",
+    "count": 1
+   },
+   {
+    "number": "VA-076",
+    "count": 3
+   },
+   {
+    "number": "VA-079",
+    "count": 1
+   },
+   {
+    "number": "VA-081",
+    "count": 2
+   },
+   {
+    "number": "VA-T03",
+    "count": 4
+   },
+   {
+    "number": "VA-T07",
+    "count": 4
+   },
+   {
+    "number": "VA-T08",
+    "count": 4
+   },
+   {
+    "number": "VA-050",
+    "count": 4
+   },
+   {
+    "number": "PR-112",
+    "count": 2
+   },
+   {
+    "number": "VA-032",
+    "count": 2
+   },
+   {
+    "number": "VA-066",
+    "count": 2
+   },
+   {
+    "number": "VA-095",
+    "count": 2
+   },
+   {
+    "number": "VA-096",
+    "count": 1
+   },
+   {
+    "number": "VA-T11",
+    "count": 1
+   },
+   {
+    "number": "VA-T14",
+    "count": 1
+   },
+   {
+    "number": "VA-099",
+    "count": 2
+   },
+   {
+    "number": "VA-T15",
+    "count": 4
+   },
+   {
+    "number": "VA-T17",
+    "count": 2
+   },
+   {
+    "number": "VA-062",
+    "count": 2
+   },
+   {
+    "number": "VA-089",
+    "count": 1
+   },
+   {
+    "number": "VA-092",
+    "count": 2
+   },
+   {
+    "number": "VA-T18",
+    "count": 4
+   },
+   {
+    "number": "VA-T20",
+    "count": 1
+   }
+  ],
+  "partner": "VA-T01",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_wcf2011_oo_2": {
+  "cards": [
+   {
+    "number": "VA-T01",
+    "count": 4
+   },
+   {
+    "number": "VA-004",
+    "count": 4
+   },
+   {
+    "number": "VA-020",
+    "count": 1
+   },
+   {
+    "number": "VA-074",
+    "count": 1
+   },
+   {
+    "number": "VA-076",
+    "count": 4
+   },
+   {
+    "number": "VA-079",
+    "count": 2
+   },
+   {
+    "number": "VA-081",
+    "count": 4
+   },
+   {
+    "number": "VA-T03",
+    "count": 4
+   },
+   {
+    "number": "VA-T06",
+    "count": 3
+   },
+   {
+    "number": "VA-T07",
+    "count": 4
+   },
+   {
+    "number": "VA-032",
+    "count": 1
+   },
+   {
+    "number": "VA-063",
+    "count": 2
+   },
+   {
+    "number": "VA-066",
+    "count": 2
+   },
+   {
+    "number": "VA-095",
+    "count": 2
+   },
+   {
+    "number": "VA-T11",
+    "count": 2
+   },
+   {
+    "number": "VA-T14",
+    "count": 1
+   },
+   {
+    "number": "VA-099",
+    "count": 2
+   },
+   {
+    "number": "VA-T15",
+    "count": 4
+   },
+   {
+    "number": "VA-T17",
+    "count": 3
+   },
+   {
+    "number": "VA-089",
+    "count": 1
+   },
+   {
+    "number": "VA-092",
+    "count": 3
+   },
+   {
+    "number": "VA-T18",
+    "count": 4
+   },
+   {
+    "number": "VA-T20",
+    "count": 2
+   }
+  ],
+  "partner": "VA-T01",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_wgp2009_ha_1": {
+  "cards": [
+   {
+    "number": "SW-005",
+    "count": 4
+   },
+   {
+    "number": "SW-006",
+    "count": 4
+   },
+   {
+    "number": "SW-010",
+    "count": 3
+   },
+   {
+    "number": "SW-011",
+    "count": 4
+   },
+   {
+    "number": "SW-025",
+    "count": 4
+   },
+   {
+    "number": "SW-029",
+    "count": 4
+   },
+   {
+    "number": "SW-032",
+    "count": 4
+   },
+   {
+    "number": "SW-035",
+    "count": 4
+   },
+   {
+    "number": "SW-038",
+    "count": 4
+   },
+   {
+    "number": "AP-066",
+    "count": 1
+   },
+   {
+    "number": "SW-075",
+    "count": 4
+   },
+   {
+    "number": "AU-040",
+    "count": 1
+   },
+   {
+    "number": "NP-077",
+    "count": 3
+   },
+   {
+    "number": "AP-031",
+    "count": 4
+   },
+   {
+    "number": "SW-096",
+    "count": 2
+   },
+   {
+    "number": "SW-065",
+    "count": 3
+   },
+   {
+    "number": "SW-069",
+    "count": 4
+   },
+   {
+    "number": "SW-074",
+    "count": 3
+   }
+  ],
+  "partner": "SW-005",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_wgp2009_na_4": {
+  "cards": [
+   {
+    "number": "SW-014",
+    "count": 4
+   },
+   {
+    "number": "SW-002",
+    "count": 4
+   },
+   {
+    "number": "SW-006",
+    "count": 4
+   },
+   {
+    "number": "SW-011",
+    "count": 4
+   },
+   {
+    "number": "SW-025",
+    "count": 1
+   },
+   {
+    "number": "SW-029",
+    "count": 4
+   },
+   {
+    "number": "SW-030",
+    "count": 4
+   },
+   {
+    "number": "SW-038",
+    "count": 2
+   },
+   {
+    "number": "SW-052",
+    "count": 4
+   },
+   {
+    "number": "PR-018",
+    "count": 3
+   },
+   {
+    "number": "SW-075",
+    "count": 2
+   },
+   {
+    "number": "SW-082",
+    "count": 4
+   },
+   {
+    "number": "SW-090",
+    "count": 2
+   },
+   {
+    "number": "SW-096",
+    "count": 4
+   },
+   {
+    "number": "SW-099",
+    "count": 2
+   },
+   {
+    "number": "SW-100",
+    "count": 2
+   },
+   {
+    "number": "SW-063",
+    "count": 3
+   },
+   {
+    "number": "SW-065",
+    "count": 3
+   },
+   {
+    "number": "SW-074",
+    "count": 4
+   }
+  ],
+  "partner": "SW-014",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_wgp2009_sa_2": {
+  "cards": [
+   {
+    "number": "SW-024",
+    "count": 4
+   },
+   {
+    "number": "NP-014",
+    "count": 2
+   },
+   {
+    "number": "NP-079",
+    "count": 2
+   },
+   {
+    "number": "NP-082",
+    "count": 2
+   },
+   {
+    "number": "AP-001",
+    "count": 2
+   },
+   {
+    "number": "AP-020",
+    "count": 3
+   },
+   {
+    "number": "SW-026",
+    "count": 4
+   },
+   {
+    "number": "SW-038",
+    "count": 3
+   },
+   {
+    "number": "SW-041",
+    "count": 1
+   },
+   {
+    "number": "SW-043",
+    "count": 3
+   },
+   {
+    "number": "SK-061",
+    "count": 2
+   },
+   {
+    "number": "AU-004",
+    "count": 2
+   },
+   {
+    "number": "PR-020",
+    "count": 2
+   },
+   {
+    "number": "PR-040",
+    "count": 2
+   },
+   {
+    "number": "AP-066",
+    "count": 2
+   },
+   {
+    "number": "AP-T02",
+    "count": 3
+   },
+   {
+    "number": "SW-087",
+    "count": 1
+   },
+   {
+    "number": "AU-093",
+    "count": 1
+   },
+   {
+    "number": "AU-T02",
+    "count": 2
+   },
+   {
+    "number": "AP-031",
+    "count": 4
+   },
+   {
+    "number": "SW-100",
+    "count": 3
+   },
+   {
+    "number": "NP-094",
+    "count": 4
+   },
+   {
+    "number": "SW-067",
+    "count": 3
+   },
+   {
+    "number": "SW-074",
+    "count": 3
+   }
+  ],
+  "partner": "SW-024",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_wgp2009_sa_3": {
+  "cards": [
+   {
+    "number": "SW-014",
+    "count": 4
+   },
+   {
+    "number": "SW-002",
+    "count": 4
+   },
+   {
+    "number": "SW-006",
+    "count": 4
+   },
+   {
+    "number": "SW-011",
+    "count": 4
+   },
+   {
+    "number": "SW-024",
+    "count": 4
+   },
+   {
+    "number": "SW-029",
+    "count": 4
+   },
+   {
+    "number": "SW-030",
+    "count": 4
+   },
+   {
+    "number": "SW-052",
+    "count": 4
+   },
+   {
+    "number": "SW-075",
+    "count": 4
+   },
+   {
+    "number": "SW-081",
+    "count": 4
+   },
+   {
+    "number": "SW-089",
+    "count": 4
+   },
+   {
+    "number": "SW-T02",
+    "count": 2
+   },
+   {
+    "number": "SW-096",
+    "count": 4
+   },
+   {
+    "number": "SW-063",
+    "count": 3
+   },
+   {
+    "number": "SW-065",
+    "count": 3
+   },
+   {
+    "number": "SW-074",
+    "count": 4
+   }
+  ],
+  "partner": "SW-014",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_wgp2011_ha_3": {
+  "cards": [
+   {
+    "number": "NV-128",
+    "count": 4
+   },
+   {
+    "number": "NV-075",
+    "count": 1
+   },
+   {
+    "number": "NV-119",
+    "count": 2
+   },
+   {
+    "number": "NV-120",
+    "count": 1
+   },
+   {
+    "number": "NV-123",
+    "count": 4
+   },
+   {
+    "number": "NV-125",
+    "count": 2
+   },
+   {
+    "number": "NV-126",
+    "count": 2
+   },
+   {
+    "number": "NV-132",
+    "count": 1
+   },
+   {
+    "number": "NV-134",
+    "count": 3
+   },
+   {
+    "number": "NV-135",
+    "count": 4
+   },
+   {
+    "number": "NV-137",
+    "count": 3
+   },
+   {
+    "number": "NV-138",
+    "count": 3
+   },
+   {
+    "number": "NV-139",
+    "count": 1
+   },
+   {
+    "number": "NV-147",
+    "count": 2
+   },
+   {
+    "number": "NV-159",
+    "count": 2
+   },
+   {
+    "number": "NV-162",
+    "count": 2
+   },
+   {
+    "number": "NV-163",
+    "count": 2
+   },
+   {
+    "number": "NV-T05",
+    "count": 1
+   },
+   {
+    "number": "NV-050",
+    "count": 1
+   },
+   {
+    "number": "NV-096",
+    "count": 3
+   },
+   {
+    "number": "NV-164",
+    "count": 3
+   },
+   {
+    "number": "NV-167",
+    "count": 3
+   },
+   {
+    "number": "NV-150",
+    "count": 3
+   },
+   {
+    "number": "NV-151",
+    "count": 4
+   },
+   {
+    "number": "NV-153",
+    "count": 2
+   },
+   {
+    "number": "NV-155",
+    "count": 1
+   }
+  ],
+  "partner": "NV-128",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_wgp2011_ha_5": {
+  "cards": [
+   {
+    "number": "NV-128",
+    "count": 4
+   },
+   {
+    "number": "NV-119",
+    "count": 4
+   },
+   {
+    "number": "NV-123",
+    "count": 4
+   },
+   {
+    "number": "NV-125",
+    "count": 4
+   },
+   {
+    "number": "NV-132",
+    "count": 2
+   },
+   {
+    "number": "NV-134",
+    "count": 3
+   },
+   {
+    "number": "NV-135",
+    "count": 4
+   },
+   {
+    "number": "NV-137",
+    "count": 4
+   },
+   {
+    "number": "NV-138",
+    "count": 3
+   },
+   {
+    "number": "NV-147",
+    "count": 2
+   },
+   {
+    "number": "NV-162",
+    "count": 1
+   },
+   {
+    "number": "NV-163",
+    "count": 4
+   },
+   {
+    "number": "NV-T03",
+    "count": 2
+   },
+   {
+    "number": "NV-T05",
+    "count": 1
+   },
+   {
+    "number": "NV-164",
+    "count": 3
+   },
+   {
+    "number": "NV-167",
+    "count": 2
+   },
+   {
+    "number": "NV-168",
+    "count": 3
+   },
+   {
+    "number": "NV-150",
+    "count": 2
+   },
+   {
+    "number": "NV-151",
+    "count": 4
+   },
+   {
+    "number": "NV-153",
+    "count": 2
+   },
+   {
+    "number": "NV-154",
+    "count": 1
+   },
+   {
+    "number": "NV-155",
+    "count": 1
+   }
+  ],
+  "partner": "NV-128",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_wgp2011_na_2": {
+  "cards": [
+   {
+    "number": "AU-128",
+    "count": 4
+   },
+   {
+    "number": "AU-123",
+    "count": 3
+   },
+   {
+    "number": "AU-127",
+    "count": 4
+   },
+   {
+    "number": "AU-133",
+    "count": 4
+   },
+   {
+    "number": "AU-134",
+    "count": 3
+   },
+   {
+    "number": "AU-137",
+    "count": 1
+   },
+   {
+    "number": "AU-145",
+    "count": 3
+   },
+   {
+    "number": "AU-148",
+    "count": 2
+   },
+   {
+    "number": "AU-150",
+    "count": 4
+   },
+   {
+    "number": "AU-152",
+    "count": 1
+   },
+   {
+    "number": "AU-189",
+    "count": 2
+   },
+   {
+    "number": "AU-108",
+    "count": 1
+   },
+   {
+    "number": "AU-166",
+    "count": 3
+   },
+   {
+    "number": "AU-167",
+    "count": 1
+   },
+   {
+    "number": "AU-171",
+    "count": 2
+   },
+   {
+    "number": "AU-175",
+    "count": 1
+   },
+   {
+    "number": "AU-215",
+    "count": 2
+   },
+   {
+    "number": "AU-118",
+    "count": 3
+   },
+   {
+    "number": "AU-179",
+    "count": 3
+   },
+   {
+    "number": "AU-199",
+    "count": 1
+   },
+   {
+    "number": "AU-218",
+    "count": 2
+   },
+   {
+    "number": "AU-154",
+    "count": 3
+   },
+   {
+    "number": "AU-161",
+    "count": 2
+   },
+   {
+    "number": "AU-162",
+    "count": 2
+   },
+   {
+    "number": "AU-164",
+    "count": 1
+   },
+   {
+    "number": "AU-165",
+    "count": 1
+   },
+   {
+    "number": "AU-194",
+    "count": 1
+   }
+  ],
+  "partner": "AU-128",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_wgp2011_na_10": {
+  "cards": [
+   {
+    "number": "AU-128",
+    "count": 4
+   },
+   {
+    "number": "AU-123",
+    "count": 2
+   },
+   {
+    "number": "AU-127",
+    "count": 4
+   },
+   {
+    "number": "AU-133",
+    "count": 4
+   },
+   {
+    "number": "AU-134",
+    "count": 3
+   },
+   {
+    "number": "AU-137",
+    "count": 2
+   },
+   {
+    "number": "AU-145",
+    "count": 3
+   },
+   {
+    "number": "AU-148",
+    "count": 1
+   },
+   {
+    "number": "AU-150",
+    "count": 4
+   },
+   {
+    "number": "AU-152",
+    "count": 1
+   },
+   {
+    "number": "AU-189",
+    "count": 2
+   },
+   {
+    "number": "AU-093",
+    "count": 1
+   },
+   {
+    "number": "AU-166",
+    "count": 3
+   },
+   {
+    "number": "AU-167",
+    "count": 2
+   },
+   {
+    "number": "AU-171",
+    "count": 2
+   },
+   {
+    "number": "AU-215",
+    "count": 2
+   },
+   {
+    "number": "AU-118",
+    "count": 3
+   },
+   {
+    "number": "AU-179",
+    "count": 3
+   },
+   {
+    "number": "AU-199",
+    "count": 2
+   },
+   {
+    "number": "AU-218",
+    "count": 2
+   },
+   {
+    "number": "AU-154",
+    "count": 3
+   },
+   {
+    "number": "AU-161",
+    "count": 2
+   },
+   {
+    "number": "AU-162",
+    "count": 2
+   },
+   {
+    "number": "AU-164",
+    "count": 2
+   },
+   {
+    "number": "AU-165",
+    "count": 1
+   }
+  ],
+  "partner": "AU-128",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_wgp2011_oka_3": {
+  "cards": [
+   {
+    "number": "RIO-T01",
+    "count": 4
+   },
+   {
+    "number": "RIO-014",
+    "count": 1
+   },
+   {
+    "number": "RIO-020",
+    "count": 4
+   },
+   {
+    "number": "RIO-030",
+    "count": 1
+   },
+   {
+    "number": "RIO-032",
+    "count": 2
+   },
+   {
+    "number": "RIO-T02",
+    "count": 4
+   },
+   {
+    "number": "RIO-T03",
+    "count": 4
+   },
+   {
+    "number": "RIO-T04",
+    "count": 2
+   },
+   {
+    "number": "RIO-T05",
+    "count": 4
+   },
+   {
+    "number": "RIO-T07",
+    "count": 4
+   },
+   {
+    "number": "RIO-T08",
+    "count": 2
+   },
+   {
+    "number": "RIO-083",
+    "count": 1
+   },
+   {
+    "number": "RIO-T10",
+    "count": 4
+   },
+   {
+    "number": "RIO-T11",
+    "count": 4
+   },
+   {
+    "number": "RIO-T14",
+    "count": 3
+   },
+   {
+    "number": "RIO-092",
+    "count": 2
+   },
+   {
+    "number": "RIO-094",
+    "count": 4
+   },
+   {
+    "number": "RIO-062",
+    "count": 1
+   },
+   {
+    "number": "RIO-066",
+    "count": 2
+   },
+   {
+    "number": "RIO-070",
+    "count": 1
+   },
+   {
+    "number": "RIO-T18",
+    "count": 1
+   },
+   {
+    "number": "RIO-T19",
+    "count": 3
+   },
+   {
+    "number": "RIO-T20",
+    "count": 2
+   }
+  ],
+  "partner": "RIO-T01",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_wgp2011_oka_4": {
+  "cards": [
+   {
+    "number": "NV-128",
+    "count": 4
+   },
+   {
+    "number": "NV-119",
+    "count": 4
+   },
+   {
+    "number": "NV-123",
+    "count": 4
+   },
+   {
+    "number": "NV-125",
+    "count": 2
+   },
+   {
+    "number": "NV-126",
+    "count": 2
+   },
+   {
+    "number": "NV-132",
+    "count": 2
+   },
+   {
+    "number": "NV-134",
+    "count": 3
+   },
+   {
+    "number": "NV-135",
+    "count": 4
+   },
+   {
+    "number": "NV-137",
+    "count": 4
+   },
+   {
+    "number": "NV-138",
+    "count": 3
+   },
+   {
+    "number": "NV-139",
+    "count": 1
+   },
+   {
+    "number": "NV-147",
+    "count": 2
+   },
+   {
+    "number": "NV-160",
+    "count": 1
+   },
+   {
+    "number": "NV-162",
+    "count": 2
+   },
+   {
+    "number": "NV-163",
+    "count": 2
+   },
+   {
+    "number": "NV-T03",
+    "count": 3
+   },
+   {
+    "number": "NV-T05",
+    "count": 1
+   },
+   {
+    "number": "NV-096",
+    "count": 3
+   },
+   {
+    "number": "NV-164",
+    "count": 2
+   },
+   {
+    "number": "NV-167",
+    "count": 1
+   },
+   {
+    "number": "NV-150",
+    "count": 3
+   },
+   {
+    "number": "NV-151",
+    "count": 4
+   },
+   {
+    "number": "NV-153",
+    "count": 1
+   },
+   {
+    "number": "NV-154",
+    "count": 1
+   },
+   {
+    "number": "NV-155",
+    "count": 1
+   }
+  ],
+  "partner": "NV-128",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_wgp2011_sa_1": {
+  "cards": [
+   {
+    "number": "AU-128",
+    "count": 4
+   },
+   {
+    "number": "AU-123",
+    "count": 4
+   },
+   {
+    "number": "AU-127",
+    "count": 3
+   },
+   {
+    "number": "AU-133",
+    "count": 3
+   },
+   {
+    "number": "AU-134",
+    "count": 3
+   },
+   {
+    "number": "AU-137",
+    "count": 2
+   },
+   {
+    "number": "AU-143",
+    "count": 1
+   },
+   {
+    "number": "AU-145",
+    "count": 2
+   },
+   {
+    "number": "AU-148",
+    "count": 2
+   },
+   {
+    "number": "AU-150",
+    "count": 4
+   },
+   {
+    "number": "AU-152",
+    "count": 1
+   },
+   {
+    "number": "AU-189",
+    "count": 1
+   },
+   {
+    "number": "AU-108",
+    "count": 1
+   },
+   {
+    "number": "AU-166",
+    "count": 3
+   },
+   {
+    "number": "AU-167",
+    "count": 1
+   },
+   {
+    "number": "AU-171",
+    "count": 2
+   },
+   {
+    "number": "AU-175",
+    "count": 2
+   },
+   {
+    "number": "AU-215",
+    "count": 2
+   },
+   {
+    "number": "AU-118",
+    "count": 1
+   },
+   {
+    "number": "AU-177",
+    "count": 2
+   },
+   {
+    "number": "AU-179",
+    "count": 3
+   },
+   {
+    "number": "AU-218",
+    "count": 3
+   },
+   {
+    "number": "AU-154",
+    "count": 2
+   },
+   {
+    "number": "AU-161",
+    "count": 4
+   },
+   {
+    "number": "AU-162",
+    "count": 2
+   },
+   {
+    "number": "AU-164",
+    "count": 1
+   },
+   {
+    "number": "AU-165",
+    "count": 1
+   }
+  ],
+  "partner": "AU-128",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_wgp2011_sa_5": {
+  "cards": [
+   {
+    "number": "NV-192",
+    "count": 4
+   },
+   {
+    "number": "NV-119",
+    "count": 3
+   },
+   {
+    "number": "NV-125",
+    "count": 2
+   },
+   {
+    "number": "NV-127",
+    "count": 2
+   },
+   {
+    "number": "NV-130",
+    "count": 2
+   },
+   {
+    "number": "NV-134",
+    "count": 3
+   },
+   {
+    "number": "NV-137",
+    "count": 3
+   },
+   {
+    "number": "NV-138",
+    "count": 2
+   },
+   {
+    "number": "NV-144",
+    "count": 2
+   },
+   {
+    "number": "NV-147",
+    "count": 2
+   },
+   {
+    "number": "NV-170",
+    "count": 2
+   },
+   {
+    "number": "NV-193",
+    "count": 2
+   },
+   {
+    "number": "NV-116",
+    "count": 2
+   },
+   {
+    "number": "NV-159",
+    "count": 2
+   },
+   {
+    "number": "NV-162",
+    "count": 2
+   },
+   {
+    "number": "NV-163",
+    "count": 2
+   },
+   {
+    "number": "NV-176",
+    "count": 1
+   },
+   {
+    "number": "NV-T03",
+    "count": 2
+   },
+   {
+    "number": "NV-T05",
+    "count": 3
+   },
+   {
+    "number": "NV-164",
+    "count": 2
+   },
+   {
+    "number": "NV-168",
+    "count": 2
+   },
+   {
+    "number": "NV-216",
+    "count": 3
+   },
+   {
+    "number": "NV-150",
+    "count": 4
+   },
+   {
+    "number": "NV-151",
+    "count": 2
+   },
+   {
+    "number": "NV-152",
+    "count": 1
+   },
+   {
+    "number": "NV-153",
+    "count": 3
+   }
+  ],
+  "partner": "NV-192",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_wgp2011_se_4": {
+  "cards": [
+   {
+    "number": "NV-128",
+    "count": 4
+   },
+   {
+    "number": "NV-075",
+    "count": 2
+   },
+   {
+    "number": "NV-119",
+    "count": 2
+   },
+   {
+    "number": "NV-123",
+    "count": 4
+   },
+   {
+    "number": "NV-125",
+    "count": 2
+   },
+   {
+    "number": "NV-126",
+    "count": 1
+   },
+   {
+    "number": "NV-132",
+    "count": 1
+   },
+   {
+    "number": "NV-134",
+    "count": 2
+   },
+   {
+    "number": "NV-135",
+    "count": 4
+   },
+   {
+    "number": "NV-137",
+    "count": 4
+   },
+   {
+    "number": "NV-138",
+    "count": 3
+   },
+   {
+    "number": "NV-147",
+    "count": 2
+   },
+   {
+    "number": "NV-117",
+    "count": 1
+   },
+   {
+    "number": "NV-160",
+    "count": 1
+   },
+   {
+    "number": "NV-163",
+    "count": 3
+   },
+   {
+    "number": "NV-176",
+    "count": 1
+   },
+   {
+    "number": "NV-T03",
+    "count": 2
+   },
+   {
+    "number": "NV-T05",
+    "count": 2
+   },
+   {
+    "number": "NV-096",
+    "count": 3
+   },
+   {
+    "number": "NV-167",
+    "count": 2
+   },
+   {
+    "number": "NV-188",
+    "count": 2
+   },
+   {
+    "number": "NV-218",
+    "count": 2
+   },
+   {
+    "number": "NV-150",
+    "count": 3
+   },
+   {
+    "number": "NV-151",
+    "count": 3
+   },
+   {
+    "number": "NV-153",
+    "count": 1
+   },
+   {
+    "number": "NV-154",
+    "count": 1
+   },
+   {
+    "number": "NV-155",
+    "count": 1
+   },
+   {
+    "number": "NV-158",
+    "count": 1
+   }
+  ],
+  "partner": "NV-128",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_wgp2011_se_5": {
+  "cards": [
+   {
+    "number": "NP-251",
+    "count": 4
+   },
+   {
+    "number": "NP-185",
+    "count": 1
+   },
+   {
+    "number": "NP-245",
+    "count": 4
+   },
+   {
+    "number": "NP-254",
+    "count": 2
+   },
+   {
+    "number": "NP-256",
+    "count": 1
+   },
+   {
+    "number": "NP-258",
+    "count": 2
+   },
+   {
+    "number": "NP-264",
+    "count": 4
+   },
+   {
+    "number": "NP-265",
+    "count": 3
+   },
+   {
+    "number": "NP-269",
+    "count": 2
+   },
+   {
+    "number": "NP-350",
+    "count": 2
+   },
+   {
+    "number": "NP-357",
+    "count": 3
+   },
+   {
+    "number": "NP-358",
+    "count": 1
+   },
+   {
+    "number": "NP-159",
+    "count": 1
+   },
+   {
+    "number": "NP-204",
+    "count": 2
+   },
+   {
+    "number": "NP-287",
+    "count": 3
+   },
+   {
+    "number": "NP-290",
+    "count": 1
+   },
+   {
+    "number": "NP-293",
+    "count": 1
+   },
+   {
+    "number": "NP-295",
+    "count": 1
+   },
+   {
+    "number": "NP-297",
+    "count": 2
+   },
+   {
+    "number": "NP-374",
+    "count": 1
+   },
+   {
+    "number": "NP-375",
+    "count": 1
+   },
+   {
+    "number": "NP-301",
+    "count": 4
+   },
+   {
+    "number": "NP-379",
+    "count": 4
+   },
+   {
+    "number": "NP-270",
+    "count": 1
+   },
+   {
+    "number": "NP-274",
+    "count": 2
+   },
+   {
+    "number": "NP-282",
+    "count": 1
+   },
+   {
+    "number": "NP-283",
+    "count": 3
+   },
+   {
+    "number": "NP-362",
+    "count": 1
+   },
+   {
+    "number": "NP-365",
+    "count": 2
+   }
+  ],
+  "partner": "NP-251",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_wgp2011_to_1": {
+  "cards": [
+   {
+    "number": "NV-128",
+    "count": 4
+   },
+   {
+    "number": "NV-119",
+    "count": 4
+   },
+   {
+    "number": "NV-123",
+    "count": 4
+   },
+   {
+    "number": "NV-125",
+    "count": 4
+   },
+   {
+    "number": "NV-132",
+    "count": 1
+   },
+   {
+    "number": "NV-134",
+    "count": 4
+   },
+   {
+    "number": "NV-135",
+    "count": 4
+   },
+   {
+    "number": "NV-137",
+    "count": 4
+   },
+   {
+    "number": "NV-138",
+    "count": 3
+   },
+   {
+    "number": "NV-147",
+    "count": 2
+   },
+   {
+    "number": "NV-116",
+    "count": 1
+   },
+   {
+    "number": "NV-117",
+    "count": 1
+   },
+   {
+    "number": "NV-163",
+    "count": 4
+   },
+   {
+    "number": "NV-T03",
+    "count": 2
+   },
+   {
+    "number": "NV-T05",
+    "count": 2
+   },
+   {
+    "number": "NV-164",
+    "count": 4
+   },
+   {
+    "number": "NV-188",
+    "count": 2
+   },
+   {
+    "number": "NV-150",
+    "count": 2
+   },
+   {
+    "number": "NV-151",
+    "count": 4
+   },
+   {
+    "number": "NV-153",
+    "count": 2
+   },
+   {
+    "number": "NV-155",
+    "count": 1
+   },
+   {
+    "number": "NV-158",
+    "count": 1
+   }
+  ],
+  "partner": "NV-128",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_wgp2011_to_2": {
+  "cards": [
+   {
+    "number": "AU-128",
+    "count": 4
+   },
+   {
+    "number": "AU-123",
+    "count": 2
+   },
+   {
+    "number": "AU-127",
+    "count": 4
+   },
+   {
+    "number": "AU-133",
+    "count": 2
+   },
+   {
+    "number": "AU-134",
+    "count": 1
+   },
+   {
+    "number": "AU-136",
+    "count": 2
+   },
+   {
+    "number": "AU-145",
+    "count": 3
+   },
+   {
+    "number": "AU-148",
+    "count": 3
+   },
+   {
+    "number": "AU-150",
+    "count": 4
+   },
+   {
+    "number": "AU-152",
+    "count": 2
+   },
+   {
+    "number": "AU-189",
+    "count": 2
+   },
+   {
+    "number": "PR-172",
+    "count": 1
+   },
+   {
+    "number": "AU-108",
+    "count": 2
+   },
+   {
+    "number": "AU-166",
+    "count": 3
+   },
+   {
+    "number": "AU-167",
+    "count": 2
+   },
+   {
+    "number": "AU-171",
+    "count": 3
+   },
+   {
+    "number": "AU-215",
+    "count": 2
+   },
+   {
+    "number": "AU-118",
+    "count": 2
+   },
+   {
+    "number": "AU-179",
+    "count": 3
+   },
+   {
+    "number": "AU-218",
+    "count": 3
+   },
+   {
+    "number": "AU-154",
+    "count": 2
+   },
+   {
+    "number": "AU-161",
+    "count": 1
+   },
+   {
+    "number": "AU-162",
+    "count": 3
+   },
+   {
+    "number": "AU-164",
+    "count": 2
+   },
+   {
+    "number": "AU-165",
+    "count": 1
+   },
+   {
+    "number": "AU-194",
+    "count": 1
+   }
+  ],
+  "partner": "AU-128",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_wgp2011_yo_4": {
+  "cards": [
+   {
+    "number": "AU-128",
+    "count": 4
+   },
+   {
+    "number": "AU-123",
+    "count": 2
+   },
+   {
+    "number": "AU-127",
+    "count": 4
+   },
+   {
+    "number": "AU-133",
+    "count": 4
+   },
+   {
+    "number": "AU-134",
+    "count": 3
+   },
+   {
+    "number": "AU-137",
+    "count": 2
+   },
+   {
+    "number": "AU-145",
+    "count": 3
+   },
+   {
+    "number": "AU-148",
+    "count": 2
+   },
+   {
+    "number": "AU-150",
+    "count": 4
+   },
+   {
+    "number": "AU-152",
+    "count": 1
+   },
+   {
+    "number": "AU-189",
+    "count": 1
+   },
+   {
+    "number": "AU-166",
+    "count": 3
+   },
+   {
+    "number": "AU-167",
+    "count": 2
+   },
+   {
+    "number": "AU-171",
+    "count": 2
+   },
+   {
+    "number": "AU-215",
+    "count": 2
+   },
+   {
+    "number": "AU-118",
+    "count": 2
+   },
+   {
+    "number": "AU-177",
+    "count": 1
+   },
+   {
+    "number": "AU-179",
+    "count": 4
+   },
+   {
+    "number": "AU-199",
+    "count": 2
+   },
+   {
+    "number": "AU-218",
+    "count": 2
+   },
+   {
+    "number": "AU-154",
+    "count": 3
+   },
+   {
+    "number": "AU-161",
+    "count": 2
+   },
+   {
+    "number": "AU-162",
+    "count": 2
+   },
+   {
+    "number": "AU-164",
+    "count": 2
+   },
+   {
+    "number": "AU-165",
+    "count": 1
+   }
+  ],
+  "partner": "AU-128",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_wgp2014_osaka_7": {
+  "cards": [
+   {
+    "number": "SO-055",
+    "count": 4
+   },
+   {
+    "number": "SO-042",
+    "count": 4
+   },
+   {
+    "number": "SO-067",
+    "count": 2
+   },
+   {
+    "number": "SO-068",
+    "count": 4
+   },
+   {
+    "number": "SO-070",
+    "count": 2
+   },
+   {
+    "number": "SO-072",
+    "count": 1
+   },
+   {
+    "number": "SO-074",
+    "count": 2
+   },
+   {
+    "number": "SO-078",
+    "count": 4
+   },
+   {
+    "number": "SO-080",
+    "count": 2
+   },
+   {
+    "number": "SO-095",
+    "count": 4
+   },
+   {
+    "number": "SO-097",
+    "count": 3
+   },
+   {
+    "number": "SO-030",
+    "count": 1
+   },
+   {
+    "number": "SO-126",
+    "count": 2
+   },
+   {
+    "number": "SO-127",
+    "count": 2
+   },
+   {
+    "number": "SO-134",
+    "count": 1
+   },
+   {
+    "number": "SO-139",
+    "count": 3
+   },
+   {
+    "number": "SO-144",
+    "count": 2
+   },
+   {
+    "number": "SO-PR005",
+    "count": 3
+   },
+   {
+    "number": "SO-152",
+    "count": 4
+   },
+   {
+    "number": "SO-102",
+    "count": 3
+   },
+   {
+    "number": "SO-103",
+    "count": 1
+   },
+   {
+    "number": "SO-105",
+    "count": 3
+   },
+   {
+    "number": "SO-110",
+    "count": 1
+   },
+   {
+    "number": "SO-120",
+    "count": 2
+   }
+  ],
+  "partner": "SO-055",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_wgp2015_hakata_6": {
+  "cards": [
+   {
+    "number": "ETM-041",
+    "count": 4
+   },
+   {
+    "number": "ETM-015",
+    "count": 4
+   },
+   {
+    "number": "ETM-024",
+    "count": 4
+   },
+   {
+    "number": "ETM-039",
+    "count": 4
+   },
+   {
+    "number": "ETM-047",
+    "count": 4
+   },
+   {
+    "number": "ETM-051",
+    "count": 4
+   },
+   {
+    "number": "ETM-054",
+    "count": 4
+   },
+   {
+    "number": "ETM-089",
+    "count": 4
+   },
+   {
+    "number": "ETM-091",
+    "count": 1
+   },
+   {
+    "number": "ETM-093",
+    "count": 1
+   },
+   {
+    "number": "ETM-095",
+    "count": 3
+   },
+   {
+    "number": "ETM-099",
+    "count": 1
+   },
+   {
+    "number": "ETM-101",
+    "count": 2
+   },
+   {
+    "number": "ETM-104",
+    "count": 1
+   },
+   {
+    "number": "ETM-105",
+    "count": 2
+   },
+   {
+    "number": "ETM-T12",
+    "count": 1
+   },
+   {
+    "number": "ETM-114",
+    "count": 3
+   },
+   {
+    "number": "ETM-117",
+    "count": 3
+   },
+   {
+    "number": "ETM-063",
+    "count": 2
+   },
+   {
+    "number": "ETM-067",
+    "count": 2
+   },
+   {
+    "number": "ETM-075",
+    "count": 1
+   },
+   {
+    "number": "ETM-076",
+    "count": 1
+   },
+   {
+    "number": "ETM-079",
+    "count": 1
+   },
+   {
+    "number": "ETM-084",
+    "count": 3
+   }
+  ],
+  "partner": "ETM-041",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_wgp2015_osaka_12": {
+  "cards": [
+   {
+    "number": "YZ-201",
+    "count": 4
+   },
+   {
+    "number": "YZ-002",
+    "count": 2
+   },
+   {
+    "number": "YZ-159",
+    "count": 2
+   },
+   {
+    "number": "YZ-208",
+    "count": 2
+   },
+   {
+    "number": "YZ-209",
+    "count": 3
+   },
+   {
+    "number": "YZ-211",
+    "count": 3
+   },
+   {
+    "number": "YZ-216",
+    "count": 3
+   },
+   {
+    "number": "YZ-218",
+    "count": 3
+   },
+   {
+    "number": "YZ-227",
+    "count": 4
+   },
+   {
+    "number": "YZ-231",
+    "count": 3
+   },
+   {
+    "number": "YZ-238",
+    "count": 1
+   },
+   {
+    "number": "YZ-PR012",
+    "count": 2
+   },
+   {
+    "number": "YZ-037",
+    "count": 3
+   },
+   {
+    "number": "YZ-142",
+    "count": 2
+   },
+   {
+    "number": "YZ-193",
+    "count": 1
+   },
+   {
+    "number": "YZ-274",
+    "count": 3
+   },
+   {
+    "number": "YZ-277",
+    "count": 1
+   },
+   {
+    "number": "YZ-283",
+    "count": 2
+   },
+   {
+    "number": "YZ-287",
+    "count": 1
+   },
+   {
+    "number": "YZ-T12",
+    "count": 1
+   },
+   {
+    "number": "YZ-150",
+    "count": 4
+   },
+   {
+    "number": "YZ-244",
+    "count": 2
+   },
+   {
+    "number": "YZ-248",
+    "count": 2
+   },
+   {
+    "number": "YZ-249",
+    "count": 3
+   },
+   {
+    "number": "YZ-254",
+    "count": 2
+   },
+   {
+    "number": "YZ-261",
+    "count": 1
+   }
+  ],
+  "partner": "YZ-201",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_wpg2010_ha_2": {
+  "cards": [
+   {
+    "number": "SW-040",
+    "count": 4
+   },
+   {
+    "number": "SW-002",
+    "count": 4
+   },
+   {
+    "number": "SW-006",
+    "count": 2
+   },
+   {
+    "number": "SW-011",
+    "count": 4
+   },
+   {
+    "number": "SW-025",
+    "count": 3
+   },
+   {
+    "number": "SW-028",
+    "count": 2
+   },
+   {
+    "number": "SW-029",
+    "count": 3
+   },
+   {
+    "number": "SW-030",
+    "count": 4
+   },
+   {
+    "number": "SW-035",
+    "count": 2
+   },
+   {
+    "number": "SW-038",
+    "count": 2
+   },
+   {
+    "number": "SW-043",
+    "count": 3
+   },
+   {
+    "number": "SW-075",
+    "count": 4
+   },
+   {
+    "number": "SW-081",
+    "count": 1
+   },
+   {
+    "number": "SW-083",
+    "count": 2
+   },
+   {
+    "number": "SW-087",
+    "count": 1
+   },
+   {
+    "number": "SW-089",
+    "count": 1
+   },
+   {
+    "number": "SW-091",
+    "count": 1
+   },
+   {
+    "number": "SW-092",
+    "count": 4
+   },
+   {
+    "number": "SW-097",
+    "count": 2
+   },
+   {
+    "number": "SW-100",
+    "count": 1
+   },
+   {
+    "number": "SW-063",
+    "count": 2
+   },
+   {
+    "number": "SW-065",
+    "count": 2
+   },
+   {
+    "number": "SW-067",
+    "count": 2
+   },
+   {
+    "number": "SW-074",
+    "count": 4
+   }
+  ],
+  "partner": "SW-040",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_wpg2010_ka_ocr2": {
+  "cards": [
+   {
+    "number": "VA-T01",
+    "count": 4
+   },
+   {
+    "number": "VA-004",
+    "count": 3
+   },
+   {
+    "number": "VA-014",
+    "count": 1
+   },
+   {
+    "number": "VA-048",
+    "count": 3
+   },
+   {
+    "number": "VA-050",
+    "count": 3
+   },
+   {
+    "number": "VA-072",
+    "count": 2
+   },
+   {
+    "number": "VA-079",
+    "count": 2
+   },
+   {
+    "number": "VA-081",
+    "count": 4
+   },
+   {
+    "number": "VA-T02",
+    "count": 1
+   },
+   {
+    "number": "VA-T03",
+    "count": 4
+   },
+   {
+    "number": "VA-T08",
+    "count": 3
+   },
+   {
+    "number": "VA-032",
+    "count": 1
+   },
+   {
+    "number": "VA-063",
+    "count": 1
+   },
+   {
+    "number": "VA-066",
+    "count": 4
+   },
+   {
+    "number": "VA-T09",
+    "count": 3
+   },
+   {
+    "number": "VA-T11",
+    "count": 2
+   },
+   {
+    "number": "VA-T14",
+    "count": 1
+   },
+   {
+    "number": "VA-T15",
+    "count": 4
+   },
+   {
+    "number": "VA-T17",
+    "count": 4
+   },
+   {
+    "number": "VA-062",
+    "count": 3
+   },
+   {
+    "number": "VA-089",
+    "count": 2
+   },
+   {
+    "number": "VA-T18",
+    "count": 4
+   },
+   {
+    "number": "VA-T20",
+    "count": 1
+   }
+  ],
+  "partner": "VA-T01",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_wpg2010_ok_4": {
+  "cards": [
+   {
+    "number": "IT-031",
+    "count": 4
+   },
+   {
+    "number": "IT-001",
+    "count": 1
+   },
+   {
+    "number": "IT-003",
+    "count": 2
+   },
+   {
+    "number": "IT-005",
+    "count": 2
+   },
+   {
+    "number": "IT-009",
+    "count": 4
+   },
+   {
+    "number": "IT-012",
+    "count": 2
+   },
+   {
+    "number": "IT-023",
+    "count": 4
+   },
+   {
+    "number": "IT-027",
+    "count": 4
+   },
+   {
+    "number": "IT-048",
+    "count": 2
+   },
+   {
+    "number": "IT-051",
+    "count": 2
+   },
+   {
+    "number": "IT-065",
+    "count": 2
+   },
+   {
+    "number": "IT-066",
+    "count": 3
+   },
+   {
+    "number": "IT-067",
+    "count": 3
+   },
+   {
+    "number": "IT-074",
+    "count": 4
+   },
+   {
+    "number": "IT-083",
+    "count": 4
+   },
+   {
+    "number": "IT-090",
+    "count": 1
+   },
+   {
+    "number": "IT-093",
+    "count": 3
+   },
+   {
+    "number": "IT-096",
+    "count": 3
+   },
+   {
+    "number": "IT-076",
+    "count": 2
+   },
+   {
+    "number": "IT-077",
+    "count": 3
+   },
+   {
+    "number": "IT-078",
+    "count": 1
+   },
+   {
+    "number": "IT-079",
+    "count": 1
+   },
+   {
+    "number": "IT-082",
+    "count": 3
+   }
+  ],
+  "partner": "IT-031",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_wpg2010_oo_2": {
+  "cards": [
+   {
+    "number": "AP-002",
+    "count": 4
+   },
+   {
+    "number": "AP-020",
+    "count": 1
+   },
+   {
+    "number": "AP-053",
+    "count": 2
+   },
+   {
+    "number": "AP-076",
+    "count": 2
+   },
+   {
+    "number": "AP-077",
+    "count": 3
+   },
+   {
+    "number": "AP-085",
+    "count": 3
+   },
+   {
+    "number": "AP-086",
+    "count": 4
+   },
+   {
+    "number": "AP-087",
+    "count": 4
+   },
+   {
+    "number": "AP-088",
+    "count": 4
+   },
+   {
+    "number": "AP-105",
+    "count": 3
+   },
+   {
+    "number": "PR-009",
+    "count": 3
+   },
+   {
+    "number": "PR-032",
+    "count": 2
+   },
+   {
+    "number": "AP-066",
+    "count": 4
+   },
+   {
+    "number": "AP-070",
+    "count": 3
+   },
+   {
+    "number": "AP-030",
+    "count": 3
+   },
+   {
+    "number": "AP-036",
+    "count": 3
+   },
+   {
+    "number": "AP-037",
+    "count": 2
+   },
+   {
+    "number": "AP-092",
+    "count": 4
+   },
+   {
+    "number": "AP-098",
+    "count": 2
+   },
+   {
+    "number": "AP-100",
+    "count": 4
+   }
+  ],
+  "partner": "AP-002",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_wpg2010_sa_3": {
+  "cards": [
+   {
+    "number": "BT-050",
+    "count": 4
+   },
+   {
+    "number": "BT-001",
+    "count": 3
+   },
+   {
+    "number": "BT-006",
+    "count": 4
+   },
+   {
+    "number": "BT-039",
+    "count": 3
+   },
+   {
+    "number": "BT-044",
+    "count": 3
+   },
+   {
+    "number": "BT-S01",
+    "count": 3
+   },
+   {
+    "number": "BT-S03",
+    "count": 3
+   },
+   {
+    "number": "BT-S12",
+    "count": 3
+   },
+   {
+    "number": "BT-069",
+    "count": 2
+   },
+   {
+    "number": "BT-073",
+    "count": 3
+   },
+   {
+    "number": "BT-076",
+    "count": 4
+   },
+   {
+    "number": "BT-080",
+    "count": 1
+   },
+   {
+    "number": "BT-081",
+    "count": 2
+   },
+   {
+    "number": "BT-S08",
+    "count": 3
+   },
+   {
+    "number": "BT-S18",
+    "count": 3
+   },
+   {
+    "number": "BT-082",
+    "count": 4
+   },
+   {
+    "number": "BT-085",
+    "count": 2
+   },
+   {
+    "number": "BT-059",
+    "count": 4
+   },
+   {
+    "number": "BT-061",
+    "count": 4
+   },
+   {
+    "number": "PR-091",
+    "count": 2
+   }
+  ],
+  "partner": "BT-050",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_wpg2010_se_2": {
+  "cards": [
+   {
+    "number": "NV-006",
+    "count": 4
+   },
+   {
+    "number": "PR-063",
+    "count": 2
+   },
+   {
+    "number": "NV-001",
+    "count": 4
+   },
+   {
+    "number": "NV-011",
+    "count": 1
+   },
+   {
+    "number": "NV-017",
+    "count": 3
+   },
+   {
+    "number": "NV-018",
+    "count": 4
+   },
+   {
+    "number": "NV-021",
+    "count": 4
+   },
+   {
+    "number": "NV-056",
+    "count": 1
+   },
+   {
+    "number": "NV-064",
+    "count": 2
+   },
+   {
+    "number": "NV-103",
+    "count": 2
+   },
+   {
+    "number": "NV-110",
+    "count": 3
+   },
+   {
+    "number": "NV-112",
+    "count": 2
+   },
+   {
+    "number": "NV-108",
+    "count": 3
+   },
+   {
+    "number": "NV-117",
+    "count": 2
+   },
+   {
+    "number": "NV-T03",
+    "count": 3
+   },
+   {
+    "number": "NV-T05",
+    "count": 3
+   },
+   {
+    "number": "NV-048",
+    "count": 2
+   },
+   {
+    "number": "NV-050",
+    "count": 2
+   },
+   {
+    "number": "NV-109",
+    "count": 3
+   },
+   {
+    "number": "NV-033",
+    "count": 1
+   },
+   {
+    "number": "NV-035",
+    "count": 1
+   },
+   {
+    "number": "NV-105",
+    "count": 4
+   },
+   {
+    "number": "NV-113",
+    "count": 4
+   }
+  ],
+  "partner": "NV-006",
+  "note": "partner row re-read (auto), checked visually"
+ },
+ "recipe_wpg2010_zenkoku_3": {
+  "cards": [
+   {
+    "number": "VA-T01",
+    "count": 4
+   },
+   {
+    "number": "VA-004",
+    "count": 4
+   },
+   {
+    "number": "VA-020",
+    "count": 1
+   },
+   {
+    "number": "VA-048",
+    "count": 3
+   },
+   {
+    "number": "VA-050",
+    "count": 4
+   },
+   {
+    "number": "VA-076",
+    "count": 3
+   },
+   {
+    "number": "VA-079",
+    "count": 2
+   },
+   {
+    "number": "VA-T03",
+    "count": 4
+   },
+   {
+    "number": "VA-T07",
+    "count": 4
+   },
+   {
+    "number": "VA-T08",
+    "count": 4
+   },
+   {
+    "number": "VA-032",
+    "count": 2
+   },
+   {
+    "number": "VA-066",
+    "count": 2
+   },
+   {
+    "number": "VA-095",
+    "count": 2
+   },
+   {
+    "number": "VA-096",
+    "count": 1
+   },
+   {
+    "number": "VA-T11",
+    "count": 1
+   },
+   {
+    "number": "VA-T14",
+    "count": 1
+   },
+   {
+    "number": "VA-099",
+    "count": 2
+   },
+   {
+    "number": "VA-T15",
+    "count": 4
+   },
+   {
+    "number": "VA-T17",
+    "count": 2
+   },
+   {
+    "number": "VA-062",
+    "count": 2
+   },
+   {
+    "number": "VA-092",
+    "count": 3
+   },
+   {
+    "number": "VA-T18",
+    "count": 4
+   },
+   {
+    "number": "VA-T20",
+    "count": 1
+   }
+  ],
+  "partner": "VA-T01",
+  "note": "partner row re-read (auto), checked visually"
  }
 }

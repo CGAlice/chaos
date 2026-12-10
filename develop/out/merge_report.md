@@ -1,7 +1,7 @@
 # デッキレシピ統合レポート
 
 - 統合前: 2917件 / 検証OK 1119件
-- 統合後: 2844件 / 検証OK 2493件 / 要確認 551件
+- 統合後: 2843件 / 検証OK 2567件 / 要確認 376件
 
 | 処理 | 件数 |
 |---|---|
@@ -11,200 +11,74 @@
 | both_invalid | 433 |
 | dropped_old_ocr_fragment | 249 |
 | added | 176 |
+| manual_fixed | 172 |
 | conflict_html_kept | 132 |
 | kept_old_valid | 96 |
 | unmatched_invalid | 7 |
-| manual_fixed | 3 |
+| manual_verified | 5 |
+| manual_dropped | 1 |
 
 ## 要確認リスト
 
 | id | 理由 | 合計 | 問題 | 画像 |
 |---|---|---|---|---|
-| 2019_hamamatsu_ocr4 | new_deck_invalid | 57 | total_not_60,unknown_card | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-2019_hamamatsu.png) |
-| 2019_kyoto_ocr4 | new_deck_invalid | 58 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-2019_kyoto.png) |
-| 2019_nagoya_ocr10 | new_deck_invalid | 52 | total_not_60,unknown_card | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-2019_nagoya.png) |
-| 2019_osaka_ocr10 | new_deck_invalid | 56 | total_not_60,unknown_card | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-2019_osaka.png) |
-| 2019_osaka_b_6 | both_invalid | 45 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-2019_osaka_b.png) |
-| 2019_tokyo_b_ocr6 | new_deck_invalid | 52 | total_not_60,unknown_card | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-2019_tokyo_b.png) |
-| 2019_tokyo_b_ocr7 | new_deck_invalid | 38 | total_not_60,unknown_card | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-2019_tokyo_b.png) |
-| 2019_tokyo_b_ocr8 | new_deck_invalid | 59 | total_not_60,unknown_card | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-2019_tokyo_b.png) |
-| 2019_tokyo_b_ocr9 | new_deck_invalid | 52 | total_not_60,unknown_card | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-2019_tokyo_b.png) |
-| arp_01_1 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-arp_01.png) |
-| arp_03_1 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-arp_03.png) |
-| arp_09_1 | both_invalid | 60 | unknown_card | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-arp_09.png) |
-| bcf2018_hakata_ocr12 | new_deck_invalid | 58 | total_not_60,unknown_card | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-bcf2018_hakata.png) |
-| bcf2018_nagoya_1 | both_invalid | 56 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-bcf2018_nagoya.png) |
-| bcf2018_nagoya_5 | both_invalid | 56 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-bcf2018_nagoya.png) |
-| bcf2018_nagoya_ocr12 | new_deck_invalid | 29 | total_not_60,unknown_card | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-bcf2018_nagoya.png) |
-| bcf2018_osaka_3 | both_invalid | 55 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-bcf2018_osaka.png) |
-| bcf2018_osaka_ocr12 | new_deck_invalid | 60 | unknown_card | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-bcf2018_osaka.png) |
-| bcf2018_sapporo_3 | both_invalid | 55 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-bcf2018_sapporo.png) |
-| bcf2018_sapporo_ocr12 | new_deck_invalid | 48 | total_not_60,bad_count | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-bcf2018_sapporo.png) |
-| bcf2018_sendai_3 | both_invalid | 60 | dup_entry | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-bcf2018_sendai.png) |
-| bcf2018_sendai_5 | both_invalid | 56 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-bcf2018_sendai.png) |
-| bcf2018_tokyo_5 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-bcf2018_tokyo.png) |
-| bcf2018_tokyo_ocr12 | new_deck_invalid | 51 | total_not_60,unknown_card | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-bcf2018_tokyo.png) |
-| bcf2019_hakata_ocr8 | new_deck_invalid | 59 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-bcf2019_hakata.png) |
-| bcf2019_hakata_ocr9 | new_deck_invalid | 52 | total_not_60,unknown_card | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-bcf2019_hakata.png) |
-| bcf2019_nagoya_ocr9 | new_deck_invalid | 52 | total_not_60,unknown_card | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-bcf2019_nagoya.png) |
-| bcf2019_osaka_ocr9 | new_deck_invalid | 52 | total_not_60,unknown_card | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-bcf2019_osaka.png) |
-| bcf2019_sapporo_ocr9 | new_deck_invalid | 52 | total_not_60,unknown_card | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-bcf2019_sapporo.png) |
-| bcf2019_senda_3 | both_invalid | 51 | total_not_60,unknown_card | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-bcf2019_senda.png) |
-| bcf2019_senda_9 | both_invalid | 60 | unknown_card | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-bcf2019_senda.png) |
-| bcf2019_sendai_ocr9 | new_deck_invalid | 58 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-bcf2019_sendai.png) |
-| bcf2019_tokyo_9 | both_invalid | 51 | total_not_60,unknown_card | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-bcf2019_tokyo.png) |
-| chaosfes2016_20 | both_invalid | 60 | unknown_card | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-chaosfes2016.png) |
-| chaosfes2016_ocr22 | new_deck_invalid | 60 | unknown_card | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-chaosfes2016.png) |
-| chara1-oct-2017_2 | both_invalid | 53 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-chara1-oct-2017.png) |
-| chara_expo_2015_3 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-chara_expo_2015.png) |
-| godo04_1 | both_invalid | 60 | dup_entry | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-godo04.png) |
-| is_eb_01_1 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-is_eb_01.png) |
-| is_eb_03_1 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-is_eb_03.png) |
-| is_eb_05_1 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-is_eb_05.png) |
 | list_newcomer_1 | no_ocr_match | 48 | total_not_60,no_partner,unknown_card,bad_count,dup_entry | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-list_newcomer.png) |
 | list_newcomer_2 | no_ocr_match | 48 | total_not_60,no_partner,unknown_card,bad_count,dup_entry | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-list_newcomer.png) |
 | list_newcomer_3 | no_ocr_match | 55 | total_not_60,no_partner,unknown_card,bad_count,dup_entry | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-list_newcomer.png) |
 | list_newcomer_4 | no_ocr_match | 54 | total_not_60,no_partner,bad_count,dup_entry | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-list_newcomer.png) |
 | list_newcomer_5 | no_ocr_match | 50 | total_not_60,no_partner,unknown_card,bad_count,dup_entry | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-list_newcomer.png) |
 | list_newcomer_6 | no_ocr_match | 64 | total_not_60,no_partner,unknown_card,dup_entry | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-list_newcomer.png) |
-| los04_1 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-los04.png) |
-| nico_recipe49_1 | both_invalid | 48 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-nico_recipe49.png) |
-| ns_02_1 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-ns_02.png) |
-| ol04_1 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-ol04.png) |
-| re01_1 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-re01.png) |
-| re04_1 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-re04.png) |
-| recipe_2016_ocr4 | new_deck_invalid | 54 | total_not_60,unknown_card | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_2016.png) |
-| recipe_2017_2 | both_invalid | 36 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_2017.png) |
-| recipe_2018_ocr4 | new_deck_invalid | 52 | total_not_60,unknown_card | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_2018.png) |
-| recipe_2019_1 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_2019.png) |
-| recipe_2019_ocr3 | new_deck_invalid | 51 | total_not_60,unknown_card | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_2019.png) |
-| recipe_5th_osaka_12 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_5th_osaka.png) |
-| recipe_5th_osaka_ocr22 | new_deck_invalid | 42 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_5th_osaka.png) |
-| recipe_5th_tokyo_13 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_5th_tokyo.png) |
-| recipe_5th_tokyo_ocr29 | new_deck_invalid | 23 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_5th_tokyo.png) |
-| recipe_5th_tokyo_ocr30 | new_deck_invalid | 29 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_5th_tokyo.png) |
-| recipe_ab_01_1 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_ab_01.png) |
-| recipe_ab_04_1 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_ab_04.png) |
-| recipe_ab_05_1 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_ab_05.png) |
-| recipe_ab_06_1 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_ab_06.png) |
-| recipe_ab_07_1 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_ab_07.png) |
-| recipe_and_01_1 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_and_01.png) |
-| recipe_and_04_1 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_and_04.png) |
-| recipe_and_06_1 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_and_06.png) |
-| recipe_and_07_1 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_and_07.png) |
-| recipe_and_08_1 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_and_08.png) |
-| recipe_aoki_08_1 | both_invalid | 58 | total_not_60,dup_entry | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_aoki_08.png) |
-| recipe_aria02_1 | both_invalid | 60 | dup_entry | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_aria02.png) |
-| recipe_au200_01_1 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_au200_01.png) |
-| recipe_au200_05_1 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_au200_05.png) |
-| recipe_au200_06_1 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_au200_06.png) |
-| recipe_bcf2009_ha_2 | both_invalid | 60 | dup_entry | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2009_ha.png) |
-| recipe_bcf2009_ha_3 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2009_ha.png) |
-| recipe_bcf2009_na_2 | both_invalid | 60 | dup_entry | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2009_na.png) |
-| recipe_bcf2009_na_3 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2009_na.png) |
-| recipe_bcf2009_oo_2 | both_invalid | 60 | dup_entry | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2009_oo.png) |
-| recipe_bcf2009_oo_3 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2009_oo.png) |
-| recipe_bcf2009_sa_1 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2009_sa.png) |
-| recipe_bcf2009_se_3 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2009_se.png) |
-| recipe_bcf2009_to_2 | both_invalid | 60 | dup_entry | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2009_to.png) |
-| recipe_bcf2009_to_3 | both_invalid | 60 | dup_entry | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2009_to.png) |
-| recipe_bcf2009_zenkoku_3 | both_invalid | 60 | dup_entry | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2009_zenkoku.png) |
-| recipe_bcf2010_ha_3 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2010_ha.png) |
 | recipe_bcf2010_ha_6 | both_invalid | 58 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2010_ha.png) |
-| recipe_bcf2010_ka_1 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2010_ka.png) |
-| recipe_bcf2010_ku_1 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2010_ku.png) |
-| recipe_bcf2010_kyo_1 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2010_kyo.png) |
-| recipe_bcf2010_na_1 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2010_na.png) |
 | recipe_bcf2010_nag_2 | both_invalid | 59 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2010_nag.png) |
-| recipe_bcf2010_ok_3 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2010_ok.png) |
 | recipe_bcf2010_ok_4 | both_invalid | 54 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2010_ok.png) |
-| recipe_bcf2010_ok_5 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2010_ok.png) |
 | recipe_bcf2010_oo_2 | both_invalid | 50 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2010_oo.png) |
 | recipe_bcf2010_oo_6 | both_invalid | 54 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2010_oo.png) |
-| recipe_bcf2010_sa_1 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2010_sa.png) |
 | recipe_bcf2010_sa_4 | both_invalid | 54 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2010_sa.png) |
-| recipe_bcf2010_sa_5 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2010_sa.png) |
 | recipe_bcf2010_sa_6 | both_invalid | 54 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2010_sa.png) |
 | recipe_bcf2010_se_1 | both_invalid | 59 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2010_se.png) |
 | recipe_bcf2010_se_3 | both_invalid | 58 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2010_se.png) |
 | recipe_bcf2010_se_4 | both_invalid | 59 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2010_se.png) |
-| recipe_bcf2010_se_5 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2010_se.png) |
 | recipe_bcf2010_se_6 | both_invalid | 57 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2010_se.png) |
-| recipe_bcf2010_sz_1 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2010_sz.png) |
-| recipe_bcf2010_to_5 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2010_to.png) |
-| recipe_bcf2010_to_6 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2010_to.png) |
-| recipe_bcf2010_yo_4 | both_invalid | 60 | unknown_card | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2010_yo.png) |
 | recipe_bcf2010_yo_5 | both_invalid | 53 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2010_yo.png) |
 | recipe_bcf2010_zenkoku_1 | both_invalid | 59 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2010_zenkoku.png) |
-| recipe_bcf2010_zenkoku_2 | both_invalid | 56 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2010_zenkoku.png) |
 | recipe_bcf2011_asa_1 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2011_asa.png) |
 | recipe_bcf2011_hac_1 | both_invalid | 54 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2011_hac.png) |
-| recipe_bcf2011_hak_4 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2011_hak.png) |
 | recipe_bcf2011_hak_6 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2011_hak.png) |
-| recipe_bcf2011_kan_1 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2011_kan.png) |
 | recipe_bcf2011_kuma_1 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2011_kuma.png) |
-| recipe_bcf2011_ma_1 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2011_ma.png) |
 | recipe_bcf2011_nag_1 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2011_nag.png) |
 | recipe_bcf2011_nag_2 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2011_nag.png) |
 | recipe_bcf2011_nag_6 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2011_nag.png) |
-| recipe_bcf2011_oka_1 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2011_oka.png) |
 | recipe_bcf2011_oka_6 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2011_oka.png) |
 | recipe_bcf2011_oosa_3 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2011_oosa.png) |
 | recipe_bcf2011_oosa_7 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2011_oosa.png) |
-| recipe_bcf2011_sapp_1 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2011_sapp.png) |
-| recipe_bcf2011_sapp_2 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2011_sapp.png) |
 | recipe_bcf2011_sapp_3 | both_invalid | 59 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2011_sapp.png) |
 | recipe_bcf2011_sapp_6 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2011_sapp.png) |
 | recipe_bcf2011_sapp_7 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2011_sapp.png) |
-| recipe_bcf2011_sen_1 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2011_sen.png) |
 | recipe_bcf2011_sen_6 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2011_sen.png) |
-| recipe_bcf2011_to_1 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2011_to.png) |
 | recipe_bcf2011_to_6 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2011_to.png) |
 | recipe_bcf2011_yoko_1 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2011_yoko.png) |
 | recipe_bcf2011_yoko_6 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2011_yoko.png) |
-| recipe_bcf2011_zenkokun_4 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2011_zenkokun.png) |
-| recipe_bcf2011_zenkokun_5 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2011_zenkokun.png) |
-| recipe_bcf2011_zenkokun_8 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2011_zenkokun.png) |
-| recipe_bcf2011_zenkokun_9 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2011_zenkokun.png) |
-| recipe_bcf2011_zenkokun_10 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2011_zenkokun.png) |
 | recipe_bcf2011_zenkokun_15 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2011_zenkokun.png) |
 | recipe_bcf2011_zenkokun_16 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2011_zenkokun.png) |
-| recipe_bcf2011_zenkokus_1 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2011_zenkokus.png) |
 | recipe_bcf2011_zenkokus_3 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2011_zenkokus.png) |
 | recipe_bcf2011_zenkokus_6 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2011_zenkokus.png) |
-| recipe_bcf2011_zenkokus_7 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2011_zenkokus.png) |
 | recipe_bcf2011_zenkokus_8 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2011_zenkokus.png) |
 | recipe_bcf2011_zenkokus_ocr9 | new_deck_invalid | 21 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2011_zenkokus.png) |
-| recipe_bcf2012_hak_1 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2012_hak.png) |
 | recipe_bcf2012_hak_5 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2012_hak.png) |
-| recipe_bcf2012_hak_9 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2012_hak.png) |
-| recipe_bcf2012_hiro_1 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2012_hiro.png) |
-| recipe_bcf2012_hiro_3 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2012_hiro.png) |
 | recipe_bcf2012_hiro_5 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2012_hiro.png) |
 | recipe_bcf2012_kuma_1 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2012_kuma.png) |
-| recipe_bcf2012_nag_1 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2012_nag.png) |
 | recipe_bcf2012_nag_6 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2012_nag.png) |
-| recipe_bcf2012_nag_10 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2012_nag.png) |
 | recipe_bcf2012_nag_ocr11 | new_deck_invalid | 15 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2012_nag.png) |
 | recipe_bcf2012_oki_1 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2012_oki.png) |
 | recipe_bcf2012_osa_3 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2012_osa.png) |
 | recipe_bcf2012_osa_4 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2012_osa.png) |
-| recipe_bcf2012_osa_5 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2012_osa.png) |
 | recipe_bcf2012_osa_7 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2012_osa.png) |
-| recipe_bcf2012_osa_8 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2012_osa.png) |
-| recipe_bcf2012_osa_9 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2012_osa.png) |
 | recipe_bcf2012_osa_ocr12 | new_deck_invalid | 15 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2012_osa.png) |
-| recipe_bcf2012_sapp_1 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2012_sapp.png) |
-| recipe_bcf2012_sapp_5 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2012_sapp.png) |
 | recipe_bcf2012_sapp_6 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2012_sapp.png) |
-| recipe_bcf2012_sapp_7 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2012_sapp.png) |
 | recipe_bcf2012_sen_5 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2012_sen.png) |
-| recipe_bcf2012_sen_8 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2012_sen.png) |
-| recipe_bcf2012_sen_9 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2012_sen.png) |
 | recipe_bcf2012_tokyo_9 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2012_tokyo.png) |
 | recipe_bcf2012_tokyo_10 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2012_tokyo.png) |
 | recipe_bcf2012_tokyo_13 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2012_tokyo.png) |
-| recipe_bcf2012_yoko_1 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2012_yoko.png) |
 | recipe_bcf2012_yoko_7 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2012_yoko.png) |
 | recipe_bcf2013_hi_8 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2013_hi.png) |
 | recipe_bcf2013_sapp_8 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2013_sapp.png) |
@@ -222,7 +96,6 @@
 | recipe_bcf2014_sapp_ocr13 | new_deck_invalid | 24 | total_not_60,unknown_card | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2014_sapp.png) |
 | recipe_bcf2014_sapp_ocr14 | new_deck_invalid | 50 | total_not_60,unknown_card | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2014_sapp.png) |
 | recipe_bcf2014_sen_4 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2014_sen.png) |
-| recipe_bcf2014_sen_10 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2014_sen.png) |
 | recipe_bcf2014_sen_ocr12 | new_deck_invalid | 26 | total_not_60,unknown_card | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2014_sen.png) |
 | recipe_bcf2014_sen_ocr13 | new_deck_invalid | 56 | total_not_60,unknown_card | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2014_sen.png) |
 | recipe_bcf2014_sen_ocr14 | new_deck_invalid | 27 | total_not_60,unknown_card | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2014_sen.png) |
@@ -277,7 +150,6 @@
 | recipe_bcf2017_nagoya_2 | both_invalid | 56 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2017_nagoya.png) |
 | recipe_bcf2017_nagoya_3 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2017_nagoya.png) |
 | recipe_bcf2017_nagoya_ocr12 | new_deck_invalid | 31 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2017_nagoya.png) |
-| recipe_bcf2017_osaka_7 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2017_osaka.png) |
 | recipe_bcf2017_osaka_ocr13 | new_deck_invalid | 60 | unknown_card | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2017_osaka.png) |
 | recipe_bcf2017_sapporo_3 | both_invalid | 55 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2017_sapporo.png) |
 | recipe_bcf2017_sendai_10 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_bcf2017_sendai.png) |
@@ -293,14 +165,9 @@
 | recipe_carnival_na_3 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_carnival_na.png) |
 | recipe_carnival_na_4 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_carnival_na.png) |
 | recipe_carnival_oo_1 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_carnival_oo.png) |
-| recipe_carnival_oo_3 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_carnival_oo.png) |
 | recipe_carnival_oo_4 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_carnival_oo.png) |
-| recipe_carnival_sa_2 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_carnival_sa.png) |
-| recipe_carnival_sa_3 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_carnival_sa.png) |
-| recipe_carnival_sa_5 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_carnival_sa.png) |
 | recipe_carnival_se_4 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_carnival_se.png) |
 | recipe_carnival_to_1 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_carnival_to.png) |
-| recipe_carnival_to_2 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_carnival_to.png) |
 | recipe_cha1_oreyome_2 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_cha1_oreyome.png) |
 | recipe_character1_2016_2 | both_invalid | 60 | dup_entry | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_character1_2016.png) |
 | recipe_character1_2016_ocr4 | new_deck_invalid | 50 | total_not_60,unknown_card | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_character1_2016.png) |
@@ -366,14 +233,10 @@
 | recipe_mkois_07_1 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_mkois_07.png) |
 | recipe_mkois_08_1 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_mkois_08.png) |
 | recipe_mlte_12_1 | no_ocr_match | 17 | total_not_60,dup_entry | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_mlte_12.png) |
-| recipe_murap_2 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_murap.png) |
 | recipe_murap_3 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_murap.png) |
 | recipe_murap16_1 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_murap16.png) |
 | recipe_murap2_1 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_murap2.png) |
 | recipe_murap4_1 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_murap4.png) |
-| recipe_murap4_2 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_murap4.png) |
-| recipe_murap6_1 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_murap6.png) |
-| recipe_murap7_1 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_murap7.png) |
 | recipe_murap9_2 | both_invalid | 57 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_murap9.png) |
 | recipe_murap9_ocr3 | new_deck_invalid | 56 | total_not_60,bad_count | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_murap9.png) |
 | recipe_natsumachi_04_1 | both_invalid | 60 |  | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_natsumachi_04.png) |
@@ -387,48 +250,22 @@
 | recipe_oreyome2015_ocr12 | new_deck_invalid | 25 | total_not_60,unknown_card | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_oreyome2015.png) |
 | recipe_oreyome_chaosfes15_ocr9 | new_deck_invalid | 45 | total_not_60,unknown_card | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_oreyome_chaosfes15.png) |
 | recipe_oreyome_character1_5 | both_invalid | 51 | total_not_60,bad_count | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_oreyome_character1.png) |
-| recipe_scf2010_oo_1 | both_invalid | 56 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_scf2010_oo.png) |
 | recipe_scf2010_to_2 | both_invalid | 59 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_scf2010_to.png) |
-| recipe_scf2011_ha_2 | both_invalid | 56 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_scf2011_ha.png) |
-| recipe_scf2011_ha_3 | both_invalid | 56 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_scf2011_ha.png) |
-| recipe_scf2011_na_1 | both_invalid | 56 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_scf2011_na.png) |
 | recipe_scf2011_na_2 | both_invalid | 25 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_scf2011_na.png) |
 | recipe_shirokuro2013_1 | both_invalid | 56 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_shirokuro2013.png) |
-| recipe_shirokuro2013_3 | both_invalid | 56 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_shirokuro2013.png) |
-| recipe_ss_trio_3 | both_invalid | 56 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_ss_trio.png) |
-| recipe_tag_1 | both_invalid | 56 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_tag.png) |
 | recipe_wcf2011_ha_1 | both_invalid | 54 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wcf2011_ha.png) |
-| recipe_wcf2011_ha_4 | both_invalid | 56 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wcf2011_ha.png) |
-| recipe_wcf2011_oo_2 | both_invalid | 56 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wcf2011_oo.png) |
 | recipe_wcf2011_to_ocr5 | new_deck_invalid | 28 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wcf2011_to.png) |
 | recipe_wcf2011_to_ocr6 | new_deck_invalid | 60 | unknown_card | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wcf2011_to.png) |
-| recipe_wgp2009_ha_1 | both_invalid | 56 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2009_ha.png) |
-| recipe_wgp2009_na_4 | both_invalid | 56 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2009_na.png) |
 | recipe_wgp2009_ok_1 | both_invalid | 60 | unknown_card | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2009_ok.png) |
 | recipe_wgp2009_ok_5 | both_invalid | 59 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2009_ok.png) |
 | recipe_wgp2009_oo_4 | both_invalid | 58 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2009_oo.png) |
 | recipe_wgp2009_sa_1 | both_invalid | 53 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2009_sa.png) |
-| recipe_wgp2009_sa_2 | both_invalid | 56 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2009_sa.png) |
-| recipe_wgp2009_sa_3 | both_invalid | 56 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2009_sa.png) |
 | recipe_wgp2009_sa_4 | both_invalid | 58 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2009_sa.png) |
 | recipe_wgp2009_yo_1 | both_invalid | 60 | bad_count,dup_entry | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2009_yo.png) |
 | recipe_wgp2009_yo_4 | both_invalid | 56 | total_not_60,bad_count | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2009_yo.png) |
 | recipe_wgp2009_zenkoku_2 | both_invalid | 46 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2009_zenkoku.png) |
-| recipe_wgp2011_ha_3 | both_invalid | 56 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2011_ha.png) |
-| recipe_wgp2011_ha_5 | both_invalid | 56 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2011_ha.png) |
-| recipe_wgp2011_na_2 | both_invalid | 56 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2011_na.png) |
-| recipe_wgp2011_na_10 | both_invalid | 56 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2011_na.png) |
-| recipe_wgp2011_oka_3 | both_invalid | 56 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2011_oka.png) |
-| recipe_wgp2011_oka_4 | both_invalid | 56 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2011_oka.png) |
-| recipe_wgp2011_sa_1 | both_invalid | 56 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2011_sa.png) |
-| recipe_wgp2011_sa_5 | both_invalid | 56 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2011_sa.png) |
 | recipe_wgp2011_se_1 | both_invalid | 63 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2011_se.png) |
-| recipe_wgp2011_se_4 | both_invalid | 56 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2011_se.png) |
-| recipe_wgp2011_se_5 | both_invalid | 56 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2011_se.png) |
-| recipe_wgp2011_to_1 | both_invalid | 56 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2011_to.png) |
-| recipe_wgp2011_to_2 | both_invalid | 56 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2011_to.png) |
 | recipe_wgp2011_to_4 | both_invalid | 56 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2011_to.png) |
-| recipe_wgp2011_yo_4 | both_invalid | 56 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2011_yo.png) |
 | recipe_wgp2011_yo_5 | both_invalid | 56 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2011_yo.png) |
 | recipe_wgp2011_zenkoku_2 | both_invalid | 54 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2011_zenkoku.png) |
 | recipe_wgp2011_zenkoku_3 | both_invalid | 58 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2011_zenkoku.png) |
@@ -477,7 +314,6 @@
 | recipe_wgp2014_oka_9 | both_invalid | 53 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2014_oka.png) |
 | recipe_wgp2014_oka_ocr16 | new_deck_invalid | 2 | total_not_60,unknown_card,bad_count | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2014_oka.png) |
 | recipe_wgp2014_osaka_2 | both_invalid | 60 | dup_entry | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2014_osaka.png) |
-| recipe_wgp2014_osaka_7 | both_invalid | 56 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2014_osaka.png) |
 | recipe_wgp2014_osaka_ocr15 | new_deck_invalid | 28 | total_not_60,unknown_card | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2014_osaka.png) |
 | recipe_wgp2014_sapporo_3 | both_invalid | 60 | unknown_card | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2014_sapporo.png) |
 | recipe_wgp2014_sapporo_ocr16 | new_deck_invalid | 28 | total_not_60,unknown_card,bad_count | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2014_sapporo.png) |
@@ -485,7 +321,6 @@
 | recipe_wgp2014_sen_ocr14 | new_deck_invalid | 24 | total_not_60,unknown_card | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2014_sen.png) |
 | recipe_wgp2014_tokyo_4 | both_invalid | 57 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2014_tokyo.png) |
 | recipe_wgp2014_tokyo_20 | both_invalid | 25 | total_not_60,unknown_card | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2014_tokyo.png) |
-| recipe_wgp2015_hakata_6 | both_invalid | 56 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2015_hakata.png) |
 | recipe_wgp2015_hakata_ocr14 | new_deck_invalid | 60 | unknown_card | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2015_hakata.png) |
 | recipe_wgp2015_kanazawa_11 | both_invalid | 55 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2015_kanazawa.png) |
 | recipe_wgp2015_kanazawa_ocr14 | new_deck_invalid | 60 | unknown_card | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2015_kanazawa.png) |
@@ -494,7 +329,6 @@
 | recipe_wgp2015_nagoya_ocr15 | new_deck_invalid | 57 | total_not_60,unknown_card | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2015_nagoya.png) |
 | recipe_wgp2015_okayama_14 | both_invalid | 60 | unknown_card | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2015_okayama.png) |
 | recipe_wgp2015_osaka_2 | both_invalid | 60 | unknown_card | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2015_osaka.png) |
-| recipe_wgp2015_osaka_12 | both_invalid | 56 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2015_osaka.png) |
 | recipe_wgp2015_osaka_14 | both_invalid | 60 | unknown_card | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2015_osaka.png) |
 | recipe_wgp2015_sapporo_6 | both_invalid | 60 | dup_entry | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2015_sapporo.png) |
 | recipe_wgp2015_sapporo_ocr14 | new_deck_invalid | 59 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2015_sapporo.png) |
@@ -516,20 +350,13 @@
 | recipe_wgp2016_tokyo_10 | both_invalid | 54 | total_not_60,unknown_card | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2016_tokyo.png) |
 | recipe_wgp2016_tokyo_15 | both_invalid | 57 | total_not_60,bad_count | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2016_tokyo.png) |
 | recipe_wgp2016_tokyo_ocr20 | new_deck_invalid | 55 | total_not_60,unknown_card | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wgp2016_tokyo.png) |
-| recipe_wpg2010_ha_2 | both_invalid | 56 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wpg2010_ha.png) |
-| recipe_wpg2010_ka_ocr2 | new_deck_invalid | 56 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wpg2010_ka.png) |
 | recipe_wpg2010_na_4 | both_invalid | 56 | total_not_60,bad_count | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wpg2010_na.png) |
 | recipe_wpg2010_na_ocr6 | new_deck_invalid | 56 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wpg2010_na.png) |
 | recipe_wpg2010_ok_3 | both_invalid | 59 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wpg2010_ok.png) |
-| recipe_wpg2010_ok_4 | both_invalid | 56 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wpg2010_ok.png) |
-| recipe_wpg2010_oo_2 | both_invalid | 56 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wpg2010_oo.png) |
 | recipe_wpg2010_oo_4 | both_invalid | 51 | total_not_60,no_partner | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wpg2010_oo.png) |
-| recipe_wpg2010_sa_3 | both_invalid | 56 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wpg2010_sa.png) |
-| recipe_wpg2010_se_2 | both_invalid | 56 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wpg2010_se.png) |
 | recipe_wpg2010_se_4 | both_invalid | 56 | total_not_60,bad_count | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wpg2010_se.png) |
 | recipe_wpg2010_tokyo_2 | both_invalid | 53 | total_not_60,no_partner | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wpg2010_tokyo.png) |
 | recipe_wpg2010_yo_ocr6 | new_deck_invalid | 57 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wpg2010_yo.png) |
-| recipe_wpg2010_zenkoku_3 | both_invalid | 56 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-recipe_wpg2010_zenkoku.png) |
 | wgp2017_hakata_4 | both_invalid | 32 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2017_hakata.png) |
 | wgp2017_hakata_13 | both_invalid | 60 | unknown_card | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2017_hakata.png) |
 | wgp2017_hamamatsu_4 | both_invalid | 56 | total_not_60 | [img](https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/-recipe-wgp2017_hamamatsu.png) |
