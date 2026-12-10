@@ -1,0 +1,375 @@
+"""デッキレシピ画像 (shots/recipe/*.png) からカード番号と枚数を読み取る（Tesseract 版 v2）。
+
+旧 ocr_recipes.py との違い:
+  - 文字だけを残す前処理（暗い画素だけ残す二値化 + 表の罫線の除去）で、色付き背景や罫線に引きずられない
+  - 行ごとに「左端のカード番号」と「右端の枚数列にある1〜4の数字」を位置で組み合わせる
+  - card_map.json による番号補正（O/0, I/1 などの誤認）と、合計60枚などの検証を必ず通す
+
+使い方:
+  python3 develop/ocr_recipes_v2.py page FILE.png        # 1画像を読んで結果を表示
+  python3 develop/ocr_recipes_v2.py run [--only STEM...]  # 全画像を読んで develop/out/recipes_ocr_v2.json に保存
+"""
+
+import json
+import os
+import re
+import subprocess
+import sys
+import tempfile
+from concurrent.futures import ProcessPoolExecutor
+
+import numpy as np
+from PIL import Image
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from validate_recipes import load_card_map, validate  # noqa: E402
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+RECIPE_DIR = os.path.join(ROOT, "shots", "recipe")
+OUT_JSON = os.path.join(ROOT, "develop", "out", "recipes_ocr_v2.json")
+
+SCALE = 2
+DARK = 120            # これより暗い画素を文字とみなす
+HLINE = 120           # この長さ以上の横の連続は罫線として消す（元画像px）
+VLINE = 40            # この長さ以上の縦の連続は罫線として消す（元画像px）
+CHUNK = 1600          # Tesseract に渡す縦の分割幅（元画像px）
+OVERLAP = 60
+
+CARD_MAP = load_card_map()
+CARD_SET = set(CARD_MAP)
+
+
+# ---------------------------------------------------------------------------
+# 前処理
+# ---------------------------------------------------------------------------
+
+def _runs(mask: np.ndarray, axis: int, length: int) -> np.ndarray:
+    """mask の中で axis 方向に length 以上続く部分を True にして返す。"""
+    m = mask if axis == 1 else mask.T
+    out = np.zeros_like(m)
+    for i, row in enumerate(m):
+        if not row.any():
+            continue
+        d = np.diff(np.concatenate(([0], row.view(np.int8), [0])))
+        starts, ends = np.where(d == 1)[0], np.where(d == -1)[0]
+        for s, e in zip(starts, ends):
+            if e - s >= length:
+                out[i, s:e] = True
+    return out if axis == 1 else out.T
+
+
+def preprocess(path: str) -> np.ndarray:
+    g = np.array(Image.open(path).convert("L"))
+    ink = g < DARK
+    lines = _runs(ink, 1, HLINE) | _runs(ink, 0, VLINE)
+    return ink & ~lines
+
+
+# ---------------------------------------------------------------------------
+# OCR
+# ---------------------------------------------------------------------------
+
+def tesseract_words(ink: np.ndarray, y_off: int) -> list[dict]:
+    img = Image.fromarray(np.where(ink, 0, 255).astype("uint8"))
+    img = img.resize((img.width * SCALE, img.height * SCALE), Image.LANCZOS)
+    with tempfile.NamedTemporaryFile(suffix=".png") as tmp:
+        img.save(tmp.name)
+        tsv = subprocess.run(
+            ["tesseract", tmp.name, "-", "--psm", "4", "-l", "eng", "tsv"],
+            capture_output=True, text=True, check=False,
+        ).stdout
+    words = []
+    for line in tsv.splitlines()[1:]:
+        p = line.split("\t")
+        if len(p) < 12 or not p[11].strip():
+            continue
+        words.append({
+            "text": p[11].strip(),
+            "x": int(p[6]) // SCALE, "y": int(p[7]) // SCALE + y_off,
+            "w": int(p[8]) // SCALE, "h": int(p[9]) // SCALE,
+        })
+    return words
+
+
+def page_words(ink: np.ndarray) -> list[dict]:
+    h = ink.shape[0]
+    words, y = [], 0
+    while y < h:
+        y1 = min(h, y + CHUNK)
+        for w in tesseract_words(ink[y:y1], y):
+            # 重なり部分は上側チャンクを優先
+            if y > 0 and w["y"] < y + OVERLAP // 2:
+                continue
+            if y1 < h and w["y"] >= y1 - OVERLAP // 2:
+                continue
+            words.append(w)
+        y = y1 - OVERLAP if y1 < h else h
+    return words
+
+
+# ---------------------------------------------------------------------------
+# カード番号の正規化
+# ---------------------------------------------------------------------------
+
+_CONFUSE = {"O": "0", "0": "O", "I": "1", "1": "I", "L": "1", "Z": "2", "2": "Z",
+            "S": "5", "5": "S", "B": "8", "8": "B", "D": "0", "Q": "0", "G": "6", "6": "G"}
+_PREFIXES = {k.split("-")[0] for k in CARD_MAP if "-" in k}
+_BY_SHAPE: dict[str, list[str]] = {}
+for _k in CARD_MAP:
+    _BY_SHAPE.setdefault(re.sub(r"[^0-9]", "", _k.split("-", 1)[-1]), []).append(_k)
+
+
+def _variants(s: str, depth: int = 2):
+    out = {s}
+    frontier = {s}
+    for _ in range(depth):
+        nxt = set()
+        for v in frontier:
+            for i, ch in enumerate(v):
+                if ch in _CONFUSE:
+                    nxt.add(v[:i] + _CONFUSE[ch] + v[i + 1:])
+        nxt -= out
+        out |= nxt
+        frontier = nxt
+    return out
+
+
+def _fix_prefix(pre: str) -> list[str]:
+    cands = [pre] if pre in _PREFIXES else []
+    cands += [v for v in _variants(pre) if v in _PREFIXES and v != pre]
+    # S/F の / が F・I・A などに化けるケース (SFF, SIF, SI, SF, SA)
+    if pre[0] == "S" and len(pre) <= 3 and "S/F" not in cands:
+        cands.append("S/F")
+    return cands or [pre]
+
+
+def normalize_cardno(raw: str) -> str | None:
+    """OCR 結果をカード番号に正規化する。番号らしくなければ None。"""
+    s = raw.upper().strip("()[]|.,:;'\"!")
+    s = re.sub(r"\(.*$", "", s)
+    if s in CARD_SET:
+        return s
+    if "-" not in s or not re.search(r"\d", s):
+        return None
+    pre, rest = s.split("-", 1)
+    if not (1 <= len(pre) <= 6) or not (1 <= len(rest) <= 8) or not re.match(r"^[A-Z0-9/]+$", pre + rest):
+        return None
+    for p in _fix_prefix(pre):
+        for r in sorted(_variants(rest), key=lambda v: sum(a != b for a, b in zip(v, rest))):
+            if f"{p}-{r}" in CARD_SET:
+                return f"{p}-{r}"
+    # 末尾のゴミ1文字 (BPR001L など)
+    if len(rest) > 2 and rest[-1].isalpha():
+        return normalize_cardno(f"{pre}-{rest[:-1]}") or f"{pre}-{rest}"
+    return f"{pre}-{rest}"
+
+
+# ---------------------------------------------------------------------------
+# 行の組み立てとデッキ分割
+# ---------------------------------------------------------------------------
+
+def group_lines(words: list[dict]) -> list[list[dict]]:
+    words = sorted(words, key=lambda w: (w["y"] + w["h"] / 2, w["x"]))
+    lines, cur, cy = [], [], None
+    for w in words:
+        c = w["y"] + w["h"] / 2
+        if cur and abs(c - cy) > 7:
+            lines.append(sorted(cur, key=lambda v: v["x"]))
+            cur = []
+        cur.append(w)
+        cy = c if len(cur) == 1 else (cy * (len(cur) - 1) + c) / len(cur)
+    if cur:
+        lines.append(sorted(cur, key=lambda v: v["x"]))
+    return lines
+
+
+def extract_rows(words: list[dict]) -> list[dict]:
+    rows = []
+    for line in group_lines(words):
+        num = None
+        for w in line[:2]:  # 番号は行の先頭付近
+            num = normalize_cardno(w["text"])
+            if num:
+                num_x = w["x"]
+                break
+        if not num:
+            continue
+        last = line[-1]
+        t = last["text"].translate(str.maketrans("lI|", "111")).strip(".,")
+        cnt = int(t) if t.isdigit() and len(t) == 1 else None
+        rows.append({
+            "number": num, "count": cnt, "y": line[0]["y"], "x": num_x,
+            "count_x": last["x"], "partner_mark": any("(" in w["text"] for w in line[:3]),
+        })
+    return rows
+
+
+def split_decks(rows: list[dict]) -> list[list[dict]]:
+    if not rows:
+        return []
+    gaps = [b["y"] - a["y"] for a, b in zip(rows, rows[1:])]
+    pitch = float(np.median([g for g in gaps if g > 0] or [25]))
+    decks, cur = [], [rows[0]]
+    for prev, r in zip(rows, rows[1:]):
+        # 見出し行1〜2本分の隙間は同じデッキ、それ以上離れたら別デッキ
+        if r["y"] - prev["y"] > pitch * 4.5 or abs(r["x"] - prev["x"]) > 80:
+            decks.append(cur)
+            cur = []
+        cur.append(r)
+    decks.append(cur)
+    return [d for d in decks if len(d) >= 8]
+
+
+def fix_counts(deck: list[dict]) -> None:
+    """枚数列の位置から外れた数字（カード名の一部など）は枚数として扱わない。"""
+    xs = [r["count_x"] for r in deck if r["count"]]
+    if not xs:
+        return
+    col = float(np.median(xs))
+    for r in deck:
+        if r["count"] and abs(r["count_x"] - col) > 40:
+            r["count"] = None
+
+
+def _strip_words(ink: np.ndarray, y0: int, y1: int, x0: int, x1: int, whitelist: str) -> list[dict]:
+    """ink の矩形を切り出して Tesseract で読み、ページ座標の単語リストを返す。"""
+    crop = ink[y0:y1, max(0, x0):x1]
+    img = Image.fromarray(np.where(crop, 0, 255).astype("uint8"))
+    img = img.resize((img.width * 3, img.height * 3), Image.LANCZOS)
+    with tempfile.NamedTemporaryFile(suffix=".png") as tmp:
+        img.save(tmp.name)
+        tsv = subprocess.run(
+            ["tesseract", tmp.name, "-", "--psm", "6", "-l", "eng",
+             "-c", f"tessedit_char_whitelist={whitelist}", "tsv"],
+            capture_output=True, text=True, check=False,
+        ).stdout
+    out = []
+    for line in tsv.splitlines()[1:]:
+        p = line.split("\t")
+        if len(p) < 12 or not p[11].strip():
+            continue
+        out.append({"text": p[11].strip(), "x": int(p[6]) // 3 + max(0, x0),
+                    "y": int(p[7]) // 3 + y0, "h": int(p[9]) // 3})
+    return out
+
+
+CARDNO_CHARS = "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789-/()"
+
+
+def reread_deck(ink: np.ndarray, deck: list[dict], count_col: float | None) -> list[dict]:
+    """番号列と枚数列だけを切り出して読み直す（色付き背景・カード名に邪魔されない）。"""
+    y0 = max(0, min(r["y"] for r in deck) - 40)
+    y1 = min(ink.shape[0], max(r["y"] for r in deck) + 40)
+    nx0 = int(np.median([r["x"] for r in deck])) - 8
+    # 番号列の右端: 番号の文字幅のおおよその最大値
+    nx1 = nx0 + 190
+    nums = []
+    for w in _strip_words(ink, y0, y1, nx0, nx1, CARDNO_CHARS):
+        n = normalize_cardno(w["text"])
+        if n:
+            nums.append({"number": n, "yc": w["y"] + w["h"] / 2, "paren": "(" in w["text"]})
+    # 同じ行が複数単語に分かれた場合は先頭だけ
+    dedup = []
+    for n in nums:
+        if dedup and abs(n["yc"] - dedup[-1]["yc"]) < 8:
+            continue
+        dedup.append(n)
+    counts = []
+    if count_col is not None:
+        cw = _strip_words(ink, y0, y1, int(count_col) - 25, int(count_col) + 40, "0123456789")
+        counts = [(w["y"] + w["h"] / 2, int(w["text"])) for w in cw if w["text"].isdigit() and len(w["text"]) == 1]
+    rows = []
+    for n in dedup:
+        near = [c for yc, c in counts if abs(yc - n["yc"]) < 9]
+        rows.append({"number": n["number"], "count": near[0] if near else 0, "paren": n["paren"]})
+    return rows
+
+
+def _fix_by_deck_context(rows: list[dict]) -> None:
+    """card_map に無い番号を、同じデッキで使われている接頭辞で補正する (/-205 → S/F-205 など)。"""
+    prefixes = {r["number"].split("-")[0] for r in rows if r["number"] in CARD_SET}
+    for r in rows:
+        if r["number"] in CARD_SET or "-" not in r["number"]:
+            continue
+        pre, rest = r["number"].split("-", 1)
+        for p in sorted(prefixes):
+            if (not pre.strip("/") or p.endswith(pre) or p.startswith(pre)) and f"{p}-{rest}" in CARD_SET:
+                r["number"] = f"{p}-{rest}"
+                break
+
+
+def _deck_record(rows: list[dict]) -> dict:
+    _fix_by_deck_context(rows)
+    cards = [{"number": r["number"], "count": r["count"] or 0} for r in rows]
+    partner = next((r["number"] for r in rows if CARD_MAP.get(r["number"], {}).get("type") == "partner"), None)
+    if not partner:
+        partner = next((r["number"] for r in rows if r.get("paren")), None) or (rows[0]["number"] if rows else None)
+    return {"cards": cards, "partner": partner, "total": sum(c["count"] for c in cards)}
+
+
+def read_image(path: str) -> list[dict]:
+    ink = preprocess(path)
+    rows = extract_rows(page_words(ink))
+    # 枚数列の位置: 1桁の数字が最も多く集まる x
+    xs = [r["count_x"] for r in rows if r["count"] and 1 <= r["count"] <= 4]
+    count_col = float(np.median(xs)) if xs else None
+    out = []
+    for deck in split_decks(rows):
+        fix_counts(deck)
+        first = _deck_record([dict(r, paren=r["partner_mark"]) for r in deck])
+        if not validate(first, CARD_MAP):
+            first["pass"] = 1
+            out.append(first)
+            continue
+        dxs = [r["count_x"] for r in deck if r["count"]]
+        col = float(np.median(dxs)) if len(dxs) >= 5 else count_col
+        second = _deck_record(reread_deck(ink, deck, col))
+        second["pass"] = 2
+        # 検証NGの数が少ない方を採用
+        out.append(second if len(validate(second, CARD_MAP)) <= len(validate(first, CARD_MAP)) else first)
+    return out
+
+
+# ---------------------------------------------------------------------------
+# 実行
+# ---------------------------------------------------------------------------
+
+def _work(fname: str):
+    try:
+        return fname, read_image(os.path.join(RECIPE_DIR, fname)), None
+    except Exception as e:  # noqa: BLE001
+        return fname, [], repr(e)
+
+
+def cmd_page(path: str):
+    for i, d in enumerate(read_image(path), 1):
+        r = {"partner": d["partner"], "cards": d["cards"]}
+        print(f"--- deck {i}: total={d['total']} partner={d['partner']} issues={validate(r, CARD_MAP)}")
+        print("  " + " ".join(f"{c['number']}x{c['count']}" for c in d["cards"]))
+
+
+def cmd_run(only: list[str]):
+    files = sorted(f for f in os.listdir(RECIPE_DIR) if f.endswith(".png"))
+    if only:
+        files = [f for f in files if any(o in f for o in only)]
+    results = {}
+    with ProcessPoolExecutor() as ex:
+        for i, (fname, decks, err) in enumerate(ex.map(_work, files), 1):
+            results[fname] = {"decks": decks, "error": err}
+            ok = sum(not validate(d, CARD_MAP) for d in decks)
+            print(f"[{i}/{len(files)}] {fname}: decks={len(decks)} ok={ok}{' ERR ' + err if err else ''}", flush=True)
+    os.makedirs(os.path.dirname(OUT_JSON), exist_ok=True)
+    with open(OUT_JSON, "w", encoding="utf-8") as f:
+        json.dump(results, f, ensure_ascii=False, indent=1)
+    print(f"保存: {OUT_JSON}")
+
+
+if __name__ == "__main__":
+    if len(sys.argv) >= 3 and sys.argv[1] == "page":
+        cmd_page(sys.argv[2])
+    elif len(sys.argv) >= 2 and sys.argv[1] == "run":
+        only = sys.argv[3:] if len(sys.argv) > 2 and sys.argv[2] == "--only" else []
+        cmd_run(only)
+    else:
+        print(__doc__)
+        sys.exit(1)

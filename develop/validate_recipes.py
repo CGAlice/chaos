@@ -46,6 +46,16 @@ def validate(recipe: dict, card_map: dict) -> list[str]:
     return issues
 
 
+def warnings_of(recipe: dict, card_map: dict) -> list[str]:
+    """参考情報: カード種別が全部わかる場合だけ、メイン50枚/エクストラ10枚の内訳を確認する。"""
+    cards = recipe.get("cards", [])
+    types = [card_map.get(c["number"], {}).get("type") for c in cards]
+    if not cards or any(t is None for t in types):
+        return []
+    ex = sum(c["count"] for c, t in zip(cards, types) if t == "extra")
+    return [] if ex == 10 else ["split_not_50_10"]
+
+
 def method_of(recipe: dict) -> str:
     if recipe.get("method"):
         return recipe["method"]
