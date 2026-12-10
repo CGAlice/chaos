@@ -16,6 +16,8 @@ import re
 import subprocess
 import sys
 import tempfile
+
+os.environ.setdefault("OMP_THREAD_LIMIT", "1")  # 並列実行時のスレッド取り合いを防ぐ
 from concurrent.futures import ProcessPoolExecutor
 
 import numpy as np
@@ -76,7 +78,7 @@ def tesseract_words(ink: np.ndarray, y_off: int) -> list[dict]:
         img.save(tmp.name)
         tsv = subprocess.run(
             ["tesseract", tmp.name, "-", "--psm", "4", "-l", "eng", "tsv"],
-            capture_output=True, text=True, check=False,
+            capture_output=True, text=True, check=False, timeout=180,
         ).stdout
     words = []
     for line in tsv.splitlines()[1:]:
@@ -241,7 +243,7 @@ def _strip_words(ink: np.ndarray, y0: int, y1: int, x0: int, x1: int, whitelist:
         tsv = subprocess.run(
             ["tesseract", tmp.name, "-", "--psm", "6", "-l", "eng",
              "-c", f"tessedit_char_whitelist={whitelist}", "tsv"],
-            capture_output=True, text=True, check=False,
+            capture_output=True, text=True, check=False, timeout=180,
         ).stdout
     out = []
     for line in tsv.splitlines()[1:]:
@@ -281,7 +283,12 @@ def reread_deck(ink: np.ndarray, deck: list[dict], count_col: float | None) -> l
     rows = []
     for n in dedup:
         near = [c for yc, c in counts if abs(yc - n["yc"]) < 9]
-        rows.append({"number": n["number"], "count": near[0] if near else 0, "paren": n["paren"]})
+        rows.append({"number": n["number"], "count": near[0] if near else 0, "paren": n["paren"], "yc": n["yc"]})
+    # 2段目で読めなかった行は1段目の結果で補う
+    for r in deck:
+        if not any(abs(x["yc"] - (r["y"] + 8)) < 14 for x in rows):
+            rows.append({"number": r["number"], "count": r["count"] or 0, "paren": r["partner_mark"], "yc": r["y"] + 8})
+    rows.sort(key=lambda x: x["yc"])
     return rows
 
 
