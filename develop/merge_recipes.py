@@ -25,6 +25,7 @@ RECIPES = os.path.join(ROOT, "chaos-sim", "recipes.json")
 OCR = os.path.join(ROOT, "develop", "out", "recipes_ocr_v2.json")
 OUT = os.path.join(ROOT, "develop", "out", "recipes_merged.json")
 REPORT = os.path.join(ROOT, "develop", "out", "merge_report.md")
+MANUAL = os.path.join(ROOT, "develop", "review", "manual.json")
 RAW = "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/"
 
 
@@ -116,6 +117,29 @@ def main(apply: bool):
             stats["added"] += 1
             out.append(r)
 
+    # 目視確認の結果（最優先）: {id: {"cards": [...], "partner": "..."} | {"drop": true, "note": "..."}}
+    manual = json.load(open(MANUAL, encoding="utf-8")) if os.path.exists(MANUAL) else {}
+    if manual:
+        kept = []
+        for r in out:
+            m = manual.get(r["id"])
+            if m and m.get("drop"):
+                stats["manual_dropped"] += 1
+                continue
+            if m and m.get("cards"):
+                r = dict(r, cards=m["cards"], total=sum(c["count"] for c in m["cards"]),
+                         partner=m.get("partner") or r.get("partner") or m["cards"][0]["number"], method="manual")
+                r.pop("needs_review", None)
+                if m.get("note"):
+                    r["note"] = m["note"]
+                stats["manual_fixed"] += 1
+            elif m and m.get("verified"):
+                r.pop("needs_review", None)
+                r["note"] = m.get("note", "目視確認済み")
+                stats["manual_verified"] += 1
+            kept.append(r)
+        out = kept
+
     for r in out:
         r["issues"] = validate(r, card_map)
         r["warnings"] = warnings_of(r, card_map)
@@ -129,6 +153,8 @@ def main(apply: bool):
         else: r.pop("flags", None)
         if r.get("needs_review"):
             review.append(r)
+        if r.get("method") == "manual" and r["issues"]:
+            r["note"] = (r.get("note", "") + " 元の表どおり（60枚でない等）").strip()
 
     ok = sum(r["validated"] for r in out)
     lines = [

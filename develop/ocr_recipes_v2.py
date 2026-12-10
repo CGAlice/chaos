@@ -420,7 +420,15 @@ def read_image(path: str) -> list[dict]:
         second = _deck_record(reread_deck(ink, deck, col, gray))
         second["pass"] = 2
         # 検証NGの数が少ない方を採用
-        out.append(second if len(validate(second, CARD_MAP)) <= len(validate(first, CARD_MAP)) else first)
+        best = second if len(validate(second, CARD_MAP)) <= len(validate(first, CARD_MAP)) else first
+        # 目視確認用の切り出し位置（元画像の座標）
+        best["region"] = {
+            "y0": max(0, min(r["y"] for r in deck) - 45),
+            "y1": min(ink.shape[0], max(r["y"] for r in deck) + 40),
+            "nx0": int(np.median([r["x"] for r in deck])) - 10,
+            "count_col": int(col) if col is not None else None,
+        }
+        out.append(best)
     return out
 
 
