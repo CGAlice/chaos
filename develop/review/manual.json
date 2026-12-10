@@ -49387,5 +49387,4701 @@
   ],
   "partner": "SK-026",
   "note": "source table totals 56"
+ },
+ "recipe_wpg2010_ok_3": {
+  "cards": [
+   {
+    "number": "BT-050",
+    "count": 4
+   },
+   {
+    "number": "BT-001",
+    "count": 4
+   },
+   {
+    "number": "BT-006",
+    "count": 3
+   },
+   {
+    "number": "BT-025",
+    "count": 2
+   },
+   {
+    "number": "BT-036",
+    "count": 1
+   },
+   {
+    "number": "BT-039",
+    "count": 4
+   },
+   {
+    "number": "BT-044",
+    "count": 3
+   },
+   {
+    "number": "BT-046",
+    "count": 2
+   },
+   {
+    "number": "BT-049",
+    "count": 2
+   },
+   {
+    "number": "BT-S03",
+    "count": 4
+   },
+   {
+    "number": "BT-S12",
+    "count": 4
+   },
+   {
+    "number": "BT-073",
+    "count": 3
+   },
+   {
+    "number": "BT-076",
+    "count": 4
+   },
+   {
+    "number": "BT-080",
+    "count": 1
+   },
+   {
+    "number": "BT-081",
+    "count": 2
+   },
+   {
+    "number": "BT-082",
+    "count": 4
+   },
+   {
+    "number": "BT-084",
+    "count": 3
+   },
+   {
+    "number": "BT-059",
+    "count": 3
+   },
+   {
+    "number": "BT-061",
+    "count": 4
+   },
+   {
+    "number": "BT-062",
+    "count": 1
+   },
+   {
+    "number": "BT-067",
+    "count": 1
+   }
+  ],
+  "partner": "BT-050",
+  "note": "source table totals 59"
+ },
+ "recipe_wpg2010_oo_4": {
+  "cards": [
+   {
+    "number": "IT-029",
+    "count": 4
+   },
+   {
+    "number": "IT-003",
+    "count": 3
+   },
+   {
+    "number": "IT-011",
+    "count": 3
+   },
+   {
+    "number": "IT-012",
+    "count": 3
+   },
+   {
+    "number": "IT-021",
+    "count": 4
+   },
+   {
+    "number": "IT-028",
+    "count": 4
+   },
+   {
+    "number": "IT-039",
+    "count": 1
+   },
+   {
+    "number": "IT-048",
+    "count": 3
+   },
+   {
+    "number": "IT-053",
+    "count": 3
+   },
+   {
+    "number": "IT-058",
+    "count": 3
+   },
+   {
+    "number": "IT-067",
+    "count": 3
+   },
+   {
+    "number": "IT-074",
+    "count": 3
+   },
+   {
+    "number": "IT-083",
+    "count": 2
+   },
+   {
+    "number": "IT-090",
+    "count": 1
+   },
+   {
+    "number": "IT-092",
+    "count": 1
+   },
+   {
+    "number": "IT-093",
+    "count": 3
+   },
+   {
+    "number": "IT-094",
+    "count": 1
+   },
+   {
+    "number": "IT-T06",
+    "count": 2
+   },
+   {
+    "number": "IT-095",
+    "count": 3
+   },
+   {
+    "number": "IT-076",
+    "count": 3
+   },
+   {
+    "number": "IT-078",
+    "count": 1
+   },
+   {
+    "number": "IT-079",
+    "count": 4
+   },
+   {
+    "number": "IT-080",
+    "count": 1
+   },
+   {
+    "number": "IT-082",
+    "count": 1
+   }
+  ],
+  "partner": "IT-029"
+ },
+ "recipe_wpg2010_se_4": {
+  "cards": [
+   {
+    "number": "IT-043",
+    "count": 4
+   },
+   {
+    "number": "IT-006",
+    "count": 2
+   },
+   {
+    "number": "IT-021",
+    "count": 4
+   },
+   {
+    "number": "IT-028",
+    "count": 4
+   },
+   {
+    "number": "IT-038",
+    "count": 2
+   },
+   {
+    "number": "IT-041",
+    "count": 3
+   },
+   {
+    "number": "IT-048",
+    "count": 3
+   },
+   {
+    "number": "IT-067",
+    "count": 3
+   },
+   {
+    "number": "IT-074",
+    "count": 4
+   },
+   {
+    "number": "IT-083",
+    "count": 4
+   },
+   {
+    "number": "IT-090",
+    "count": 1
+   },
+   {
+    "number": "IT-091",
+    "count": 1
+   },
+   {
+    "number": "IT-092",
+    "count": 2
+   },
+   {
+    "number": "IT-093",
+    "count": 4
+   },
+   {
+    "number": "IT-094",
+    "count": 2
+   },
+   {
+    "number": "IT-T06",
+    "count": 1
+   },
+   {
+    "number": "IT-098",
+    "count": 2
+   },
+   {
+    "number": "IT-100",
+    "count": 4
+   },
+   {
+    "number": "IT-078",
+    "count": 4
+   },
+   {
+    "number": "IT-079",
+    "count": 4
+   },
+   {
+    "number": "IT-080",
+    "count": 1
+   },
+   {
+    "number": "IT-082",
+    "count": 1
+   }
+  ],
+  "partner": "IT-043"
+ },
+ "recipe_wpg2010_tokyo_2": {
+  "cards": [
+   {
+    "number": "IT-029",
+    "count": 4
+   },
+   {
+    "number": "IT-005",
+    "count": 2
+   },
+   {
+    "number": "IT-014",
+    "count": 1
+   },
+   {
+    "number": "IT-021",
+    "count": 4
+   },
+   {
+    "number": "IT-028",
+    "count": 4
+   },
+   {
+    "number": "IT-038",
+    "count": 1
+   },
+   {
+    "number": "IT-039",
+    "count": 3
+   },
+   {
+    "number": "IT-048",
+    "count": 3
+   },
+   {
+    "number": "IT-051",
+    "count": 2
+   },
+   {
+    "number": "IT-053",
+    "count": 1
+   },
+   {
+    "number": "IT-058",
+    "count": 1
+   },
+   {
+    "number": "IT-067",
+    "count": 3
+   },
+   {
+    "number": "IT-074",
+    "count": 2
+   },
+   {
+    "number": "PR-077",
+    "count": 1
+   },
+   {
+    "number": "IT-083",
+    "count": 2
+   },
+   {
+    "number": "IT-087",
+    "count": 1
+   },
+   {
+    "number": "IT-090",
+    "count": 1
+   },
+   {
+    "number": "IT-091",
+    "count": 2
+   },
+   {
+    "number": "IT-092",
+    "count": 1
+   },
+   {
+    "number": "IT-093",
+    "count": 3
+   },
+   {
+    "number": "IT-094",
+    "count": 2
+   },
+   {
+    "number": "IT-T06",
+    "count": 1
+   },
+   {
+    "number": "IT-095",
+    "count": 3
+   },
+   {
+    "number": "IT-099",
+    "count": 2
+   },
+   {
+    "number": "IT-078",
+    "count": 4
+   },
+   {
+    "number": "IT-079",
+    "count": 4
+   },
+   {
+    "number": "IT-082",
+    "count": 2
+   }
+  ],
+  "partner": "IT-029"
+ },
+ "recipe_wpg2010_yo_ocr6": {
+  "cards": [
+   {
+    "number": "SK-169",
+    "count": 4
+   },
+   {
+    "number": "SK-041",
+    "count": 4
+   },
+   {
+    "number": "SK-046",
+    "count": 3
+   },
+   {
+    "number": "SK-127",
+    "count": 4
+   },
+   {
+    "number": "SK-133",
+    "count": 4
+   },
+   {
+    "number": "SK-171",
+    "count": 4
+   },
+   {
+    "number": "SK-172",
+    "count": 4
+   },
+   {
+    "number": "SK-174",
+    "count": 4
+   },
+   {
+    "number": "SK-087",
+    "count": 2
+   },
+   {
+    "number": "SK-145",
+    "count": 3
+   },
+   {
+    "number": "SK-192",
+    "count": 4
+   },
+   {
+    "number": "SK-195",
+    "count": 2
+   },
+   {
+    "number": "SK-098",
+    "count": 4
+   },
+   {
+    "number": "SK-198",
+    "count": 4
+   },
+   {
+    "number": "SK-077",
+    "count": 1
+   },
+   {
+    "number": "SK-188",
+    "count": 4
+   },
+   {
+    "number": "SK-189",
+    "count": 2
+   }
+  ],
+  "partner": "SK-169",
+  "note": "source table totals 57"
+ },
+ "wgp2017_hakata_13": {
+  "cards": [
+   {
+    "number": "TPSP-UD003",
+    "count": 4
+   },
+   {
+    "number": "TP-126",
+    "count": 4
+   },
+   {
+    "number": "TP-204",
+    "count": 4
+   },
+   {
+    "number": "TP-205",
+    "count": 3
+   },
+   {
+    "number": "TPSP-UD001",
+    "count": 4
+   },
+   {
+    "number": "TPSP-UD002",
+    "count": 4
+   },
+   {
+    "number": "TPSP-UD004",
+    "count": 4
+   },
+   {
+    "number": "花風-003",
+    "count": 3
+   },
+   {
+    "number": "花風-PR001",
+    "count": 1
+   },
+   {
+    "number": "TP-271",
+    "count": 1
+   },
+   {
+    "number": "TPSP-023",
+    "count": 3
+   },
+   {
+    "number": "TPSP-024",
+    "count": 1
+   },
+   {
+    "number": "花風-028",
+    "count": 2
+   },
+   {
+    "number": "花風-030",
+    "count": 2
+   },
+   {
+    "number": "花風-032",
+    "count": 2
+   },
+   {
+    "number": "花風-034",
+    "count": 3
+   },
+   {
+    "number": "紅魔-048",
+    "count": 1
+   },
+   {
+    "number": "TPSP-019",
+    "count": 4
+   },
+   {
+    "number": "TPSP-034",
+    "count": 2
+   },
+   {
+    "number": "TPSP-035",
+    "count": 2
+   },
+   {
+    "number": "TPSP-036",
+    "count": 1
+   },
+   {
+    "number": "花風-037",
+    "count": 2
+   },
+   {
+    "number": "花風-042",
+    "count": 1
+   },
+   {
+    "number": "花風-045",
+    "count": 2
+   }
+  ],
+  "partner": "TPSP-UD003"
+ },
+ "wgp2017_hamamatsu_4": {
+  "cards": [
+   {
+    "number": "YZ-301",
+    "count": 4
+   },
+   {
+    "number": "YZ-013",
+    "count": 3
+   },
+   {
+    "number": "YZ-208",
+    "count": 1
+   },
+   {
+    "number": "YZ-231",
+    "count": 2
+   },
+   {
+    "number": "YZ-312",
+    "count": 4
+   },
+   {
+    "number": "YZ-326",
+    "count": 2
+   },
+   {
+    "number": "YZ-329",
+    "count": 1
+   },
+   {
+    "number": "YZ-332",
+    "count": 2
+   },
+   {
+    "number": "YZ-340",
+    "count": 4
+   },
+   {
+    "number": "YZ-PR017",
+    "count": 2
+   },
+   {
+    "number": "YZ-PR018",
+    "count": 4
+   },
+   {
+    "number": "YZ-037",
+    "count": 2
+   },
+   {
+    "number": "YZ-139",
+    "count": 1
+   },
+   {
+    "number": "YZ-140",
+    "count": 1
+   },
+   {
+    "number": "YZ-190",
+    "count": 1
+   },
+   {
+    "number": "YZ-279",
+    "count": 2
+   },
+   {
+    "number": "YZ-283",
+    "count": 3
+   },
+   {
+    "number": "YZ-387",
+    "count": 2
+   },
+   {
+    "number": "YZ-390",
+    "count": 2
+   },
+   {
+    "number": "YZ-394",
+    "count": 3
+   },
+   {
+    "number": "YZ-395",
+    "count": 2
+   },
+   {
+    "number": "YZ-399",
+    "count": 2
+   },
+   {
+    "number": "YZ-026",
+    "count": 1
+   },
+   {
+    "number": "YZ-351",
+    "count": 1
+   },
+   {
+    "number": "YZ-352",
+    "count": 2
+   },
+   {
+    "number": "YZ-353",
+    "count": 1
+   },
+   {
+    "number": "YZ-358",
+    "count": 1
+   },
+   {
+    "number": "YZ-366",
+    "count": 1
+   },
+   {
+    "number": "YZ-371",
+    "count": 1
+   },
+   {
+    "number": "YZ-373",
+    "count": 1
+   },
+   {
+    "number": "YZ-385",
+    "count": 1
+   }
+  ],
+  "partner": "YZ-301"
+ },
+ "wgp2017_hamamatsu_6": {
+  "cards": [
+   {
+    "number": "GU-001",
+    "count": 4
+   },
+   {
+    "number": "GU-028",
+    "count": 2
+   },
+   {
+    "number": "GU-037",
+    "count": 2
+   },
+   {
+    "number": "GU-107",
+    "count": 3
+   },
+   {
+    "number": "GU-110",
+    "count": 3
+   },
+   {
+    "number": "GU-125",
+    "count": 4
+   },
+   {
+    "number": "GU-135",
+    "count": 1
+   },
+   {
+    "number": "GU-136",
+    "count": 1
+   },
+   {
+    "number": "GU-∞001",
+    "count": 4
+   },
+   {
+    "number": "GU-PR014",
+    "count": 2
+   },
+   {
+    "number": "GU-082",
+    "count": 3
+   },
+   {
+    "number": "GU-087",
+    "count": 2
+   },
+   {
+    "number": "GU-175",
+    "count": 2
+   },
+   {
+    "number": "GU-176",
+    "count": 2
+   },
+   {
+    "number": "GU-178",
+    "count": 1
+   },
+   {
+    "number": "GU-∞002",
+    "count": 3
+   },
+   {
+    "number": "GU-PR031",
+    "count": 2
+   },
+   {
+    "number": "GU-PR034",
+    "count": 3
+   },
+   {
+    "number": "GU-PR035",
+    "count": 2
+   },
+   {
+    "number": "GU-192",
+    "count": 2
+   },
+   {
+    "number": "GU-PR029",
+    "count": 2
+   },
+   {
+    "number": "GU-149",
+    "count": 1
+   },
+   {
+    "number": "GU-156",
+    "count": 2
+   },
+   {
+    "number": "GU-161",
+    "count": 1
+   },
+   {
+    "number": "GU-168",
+    "count": 2
+   },
+   {
+    "number": "GU-171",
+    "count": 1
+   },
+   {
+    "number": "GU-173",
+    "count": 1
+   },
+   {
+    "number": "GU-PR013",
+    "count": 1
+   },
+   {
+    "number": "GU-PR015",
+    "count": 1
+   }
+  ],
+  "partner": "GU-001"
+ },
+ "wgp2017_nagoya_3": {
+  "cards": [
+   {
+    "number": "YZ-301",
+    "count": 4
+   },
+   {
+    "number": "YZ-013",
+    "count": 3
+   },
+   {
+    "number": "YZ-017",
+    "count": 3
+   },
+   {
+    "number": "YZ-208",
+    "count": 1
+   },
+   {
+    "number": "YZ-312",
+    "count": 3
+   },
+   {
+    "number": "YZ-321",
+    "count": 3
+   },
+   {
+    "number": "YZ-322",
+    "count": 2
+   },
+   {
+    "number": "YZ-326",
+    "count": 2
+   },
+   {
+    "number": "YZ-329",
+    "count": 1
+   },
+   {
+    "number": "YZ-332",
+    "count": 2
+   },
+   {
+    "number": "YZ-340",
+    "count": 4
+   },
+   {
+    "number": "YZ-PR018",
+    "count": 4
+   },
+   {
+    "number": "YZ-037",
+    "count": 2
+   },
+   {
+    "number": "YZ-140",
+    "count": 1
+   },
+   {
+    "number": "YZ-279",
+    "count": 1
+   },
+   {
+    "number": "YZ-283",
+    "count": 4
+   },
+   {
+    "number": "YZ-387",
+    "count": 2
+   },
+   {
+    "number": "YZ-390",
+    "count": 2
+   },
+   {
+    "number": "YZ-394",
+    "count": 3
+   },
+   {
+    "number": "YZ-399",
+    "count": 3
+   },
+   {
+    "number": "YZ-026",
+    "count": 1
+   },
+   {
+    "number": "YZ-351",
+    "count": 1
+   },
+   {
+    "number": "YZ-352",
+    "count": 3
+   },
+   {
+    "number": "YZ-353",
+    "count": 1
+   },
+   {
+    "number": "YZ-358",
+    "count": 1
+   },
+   {
+    "number": "YZ-360",
+    "count": 1
+   },
+   {
+    "number": "YZ-373",
+    "count": 1
+   },
+   {
+    "number": "YZ-385",
+    "count": 1
+   }
+  ],
+  "partner": "YZ-301"
+ },
+ "wgp2017_nagoya_9": {
+  "cards": [
+   {
+    "number": "YS-003",
+    "count": 4
+   },
+   {
+    "number": "YS-004",
+    "count": 3
+   },
+   {
+    "number": "YS-009",
+    "count": 3
+   },
+   {
+    "number": "YS-011",
+    "count": 4
+   },
+   {
+    "number": "YS-014",
+    "count": 3
+   },
+   {
+    "number": "YS-015",
+    "count": 3
+   },
+   {
+    "number": "YS-021",
+    "count": 2
+   },
+   {
+    "number": "YS-022",
+    "count": 3
+   },
+   {
+    "number": "YS-025",
+    "count": 3
+   },
+   {
+    "number": "YS-031",
+    "count": 2
+   },
+   {
+    "number": "YS-046",
+    "count": 2
+   },
+   {
+    "number": "YS-047",
+    "count": 3
+   },
+   {
+    "number": "YS-048",
+    "count": 2
+   },
+   {
+    "number": "YS-049",
+    "count": 4
+   },
+   {
+    "number": "YS-050",
+    "count": 1
+   },
+   {
+    "number": "YS-066",
+    "count": 2
+   },
+   {
+    "number": "YS-069",
+    "count": 4
+   },
+   {
+    "number": "YS-072",
+    "count": 2
+   },
+   {
+    "number": "YS-032",
+    "count": 2
+   },
+   {
+    "number": "YS-033",
+    "count": 1
+   },
+   {
+    "number": "YS-034",
+    "count": 1
+   },
+   {
+    "number": "YS-035",
+    "count": 1
+   },
+   {
+    "number": "YS-043",
+    "count": 1
+   },
+   {
+    "number": "YS-044",
+    "count": 1
+   },
+   {
+    "number": "YS-045",
+    "count": 3
+   }
+  ],
+  "partner": "YS-003"
+ },
+ "wgp2017_okayama_3": {
+  "cards": [
+   {
+    "number": "YZ-301",
+    "count": 4
+   },
+   {
+    "number": "YZ-013",
+    "count": 4
+   },
+   {
+    "number": "YZ-208",
+    "count": 1
+   },
+   {
+    "number": "YZ-231",
+    "count": 3
+   },
+   {
+    "number": "YZ-309",
+    "count": 3
+   },
+   {
+    "number": "YZ-312",
+    "count": 3
+   },
+   {
+    "number": "YZ-322",
+    "count": 1
+   },
+   {
+    "number": "YZ-326",
+    "count": 1
+   },
+   {
+    "number": "YZ-329",
+    "count": 2
+   },
+   {
+    "number": "YZ-333",
+    "count": 1
+   },
+   {
+    "number": "YZ-340",
+    "count": 4
+   },
+   {
+    "number": "YZ-PR018",
+    "count": 4
+   },
+   {
+    "number": "YZ-037",
+    "count": 3
+   },
+   {
+    "number": "YZ-086",
+    "count": 1
+   },
+   {
+    "number": "YZ-090",
+    "count": 2
+   },
+   {
+    "number": "YZ-283",
+    "count": 3
+   },
+   {
+    "number": "YZ-387",
+    "count": 2
+   },
+   {
+    "number": "YZ-390",
+    "count": 2
+   },
+   {
+    "number": "YZ-394",
+    "count": 2
+   },
+   {
+    "number": "YZ-395",
+    "count": 2
+   },
+   {
+    "number": "YZ-399",
+    "count": 2
+   },
+   {
+    "number": "YZ-026",
+    "count": 1
+   },
+   {
+    "number": "YZ-351",
+    "count": 1
+   },
+   {
+    "number": "YZ-352",
+    "count": 3
+   },
+   {
+    "number": "YZ-353",
+    "count": 1
+   },
+   {
+    "number": "YZ-358",
+    "count": 1
+   },
+   {
+    "number": "YZ-371",
+    "count": 1
+   },
+   {
+    "number": "YZ-373",
+    "count": 1
+   },
+   {
+    "number": "YZ-385",
+    "count": 1
+   }
+  ],
+  "partner": "YZ-301"
+ },
+ "wgp2017_nagoya_6": {
+  "cards": [
+   {
+    "number": "KF-091",
+    "count": 4
+   },
+   {
+    "number": "KF-001",
+    "count": 4
+   },
+   {
+    "number": "KF-002",
+    "count": 4
+   },
+   {
+    "number": "KF-006",
+    "count": 2
+   },
+   {
+    "number": "KF-030",
+    "count": 4
+   },
+   {
+    "number": "KF-071",
+    "count": 2
+   },
+   {
+    "number": "KF-076",
+    "count": 2
+   },
+   {
+    "number": "KF-111",
+    "count": 4
+   },
+   {
+    "number": "KF-112",
+    "count": 4
+   },
+   {
+    "number": "KF-117",
+    "count": 3
+   },
+   {
+    "number": "KF-119",
+    "count": 1
+   },
+   {
+    "number": "KF-124",
+    "count": 3
+   },
+   {
+    "number": "KF-131",
+    "count": 1
+   },
+   {
+    "number": "KF-132",
+    "count": 2
+   },
+   {
+    "number": "KF-133",
+    "count": 1
+   },
+   {
+    "number": "KF-134",
+    "count": 3
+   },
+   {
+    "number": "KF-139",
+    "count": 1
+   },
+   {
+    "number": "KF-145",
+    "count": 3
+   },
+   {
+    "number": "KF-154",
+    "count": 2
+   },
+   {
+    "number": "KF-155",
+    "count": 2
+   },
+   {
+    "number": "KF-081",
+    "count": 1
+   },
+   {
+    "number": "KF-088",
+    "count": 1
+   },
+   {
+    "number": "KF-089",
+    "count": 1
+   },
+   {
+    "number": "KF-090",
+    "count": 1
+   },
+   {
+    "number": "KF-092",
+    "count": 1
+   },
+   {
+    "number": "KF-103",
+    "count": 1
+   },
+   {
+    "number": "KF-109",
+    "count": 1
+   },
+   {
+    "number": "KF-144",
+    "count": 1
+   }
+  ],
+  "partner": "KF-091",
+  "note": "source lists KF-071 and KF-155 twice (chara and extra rows); merged"
+ },
+ "wgp2017_okayama_4": {
+  "cards": [
+   {
+    "number": "NGL-013",
+    "count": 4
+   },
+   {
+    "number": "NGL-001",
+    "count": 4
+   },
+   {
+    "number": "NGL-008",
+    "count": 4
+   },
+   {
+    "number": "NGL-028",
+    "count": 2
+   },
+   {
+    "number": "NGL-033",
+    "count": 1
+   },
+   {
+    "number": "NGL-039",
+    "count": 2
+   },
+   {
+    "number": "NGL-065",
+    "count": 1
+   },
+   {
+    "number": "NGL-068",
+    "count": 26
+   },
+   {
+    "number": "NGL-084",
+    "count": 2
+   },
+   {
+    "number": "NGL-093",
+    "count": 4
+   },
+   {
+    "number": "NGL-040",
+    "count": 1
+   },
+   {
+    "number": "NGL-041",
+    "count": 1
+   },
+   {
+    "number": "NGL-042",
+    "count": 1
+   },
+   {
+    "number": "NGL-046",
+    "count": 1
+   },
+   {
+    "number": "NGL-057",
+    "count": 1
+   },
+   {
+    "number": "NGL-060",
+    "count": 1
+   },
+   {
+    "number": "NGL-061",
+    "count": 1
+   },
+   {
+    "number": "NGL-062",
+    "count": 1
+   },
+   {
+    "number": "NGL-063",
+    "count": 1
+   },
+   {
+    "number": "NGL-064",
+    "count": 1
+   }
+  ],
+  "partner": "NGL-013",
+  "note": "NGL-068 has no copy limit (source count shown)"
+ },
+ "wgp2017_osaka_3": {
+  "cards": [
+   {
+    "number": "NGL-013",
+    "count": 4
+   },
+   {
+    "number": "NGL-001",
+    "count": 4
+   },
+   {
+    "number": "NGL-008",
+    "count": 4
+   },
+   {
+    "number": "NGL-010",
+    "count": 3
+   },
+   {
+    "number": "NGL-028",
+    "count": 2
+   },
+   {
+    "number": "NGL-039",
+    "count": 4
+   },
+   {
+    "number": "NGL-068",
+    "count": 22
+   },
+   {
+    "number": "NGL-074",
+    "count": 1
+   },
+   {
+    "number": "NGL-084",
+    "count": 2
+   },
+   {
+    "number": "NGL-093",
+    "count": 4
+   },
+   {
+    "number": "NGL-040",
+    "count": 1
+   },
+   {
+    "number": "NGL-041",
+    "count": 1
+   },
+   {
+    "number": "NGL-042",
+    "count": 1
+   },
+   {
+    "number": "NGL-047",
+    "count": 1
+   },
+   {
+    "number": "NGL-057",
+    "count": 1
+   },
+   {
+    "number": "NGL-060",
+    "count": 1
+   },
+   {
+    "number": "NGL-061",
+    "count": 1
+   },
+   {
+    "number": "NGL-062",
+    "count": 1
+   },
+   {
+    "number": "NGL-063",
+    "count": 1
+   },
+   {
+    "number": "NGL-064",
+    "count": 1
+   }
+  ],
+  "partner": "NGL-013",
+  "note": "NGL-068 has no copy limit (source count shown)"
+ },
+ "wgp2017_osaka_7": {
+  "cards": [
+   {
+    "number": "NGL-013",
+    "count": 4
+   },
+   {
+    "number": "NGL-001",
+    "count": 4
+   },
+   {
+    "number": "NGL-008",
+    "count": 4
+   },
+   {
+    "number": "NGL-018",
+    "count": 3
+   },
+   {
+    "number": "NGL-024",
+    "count": 3
+   },
+   {
+    "number": "NGL-030",
+    "count": 2
+   },
+   {
+    "number": "NGL-038",
+    "count": 2
+   },
+   {
+    "number": "NGL-039",
+    "count": 3
+   },
+   {
+    "number": "NGL-065",
+    "count": 3
+   },
+   {
+    "number": "NGL-066",
+    "count": 2
+   },
+   {
+    "number": "NGL-068",
+    "count": 11
+   },
+   {
+    "number": "NGL-071",
+    "count": 3
+   },
+   {
+    "number": "NGL-072",
+    "count": 2
+   },
+   {
+    "number": "NGL-081",
+    "count": 2
+   },
+   {
+    "number": "NGL-084",
+    "count": 2
+   },
+   {
+    "number": "NGL-040",
+    "count": 1
+   },
+   {
+    "number": "NGL-042",
+    "count": 1
+   },
+   {
+    "number": "NGL-046",
+    "count": 1
+   },
+   {
+    "number": "NGL-051",
+    "count": 1
+   },
+   {
+    "number": "NGL-057",
+    "count": 1
+   },
+   {
+    "number": "NGL-060",
+    "count": 1
+   },
+   {
+    "number": "NGL-061",
+    "count": 1
+   },
+   {
+    "number": "NGL-062",
+    "count": 1
+   },
+   {
+    "number": "NGL-063",
+    "count": 1
+   },
+   {
+    "number": "NGL-064",
+    "count": 1
+   }
+  ],
+  "partner": "NGL-013",
+  "note": "NGL-068 has no copy limit (source count shown)"
+ },
+ "wgp2017_osaka_9": {
+  "cards": [
+   {
+    "number": "YZ-301",
+    "count": 4
+   },
+   {
+    "number": "YZ-012",
+    "count": 1
+   },
+   {
+    "number": "YZ-013",
+    "count": 1
+   },
+   {
+    "number": "YZ-208",
+    "count": 3
+   },
+   {
+    "number": "YZ-218",
+    "count": 2
+   },
+   {
+    "number": "YZ-219",
+    "count": 1
+   },
+   {
+    "number": "YZ-231",
+    "count": 4
+   },
+   {
+    "number": "YZ-312",
+    "count": 4
+   },
+   {
+    "number": "YZ-322",
+    "count": 1
+   },
+   {
+    "number": "YZ-333",
+    "count": 1
+   },
+   {
+    "number": "YZ-340",
+    "count": 4
+   },
+   {
+    "number": "YZ-PR018",
+    "count": 4
+   },
+   {
+    "number": "YZ-037",
+    "count": 2
+   },
+   {
+    "number": "YZ-086",
+    "count": 1
+   },
+   {
+    "number": "YZ-140",
+    "count": 1
+   },
+   {
+    "number": "YZ-190",
+    "count": 1
+   },
+   {
+    "number": "YZ-279",
+    "count": 2
+   },
+   {
+    "number": "YZ-283",
+    "count": 3
+   },
+   {
+    "number": "YZ-387",
+    "count": 2
+   },
+   {
+    "number": "YZ-390",
+    "count": 2
+   },
+   {
+    "number": "YZ-391",
+    "count": 2
+   },
+   {
+    "number": "YZ-292",
+    "count": 4
+   },
+   {
+    "number": "YZ-258",
+    "count": 1
+   },
+   {
+    "number": "YZ-351",
+    "count": 1
+   },
+   {
+    "number": "YZ-352",
+    "count": 3
+   },
+   {
+    "number": "YZ-353",
+    "count": 1
+   },
+   {
+    "number": "YZ-358",
+    "count": 1
+   },
+   {
+    "number": "YZ-371",
+    "count": 1
+   },
+   {
+    "number": "YZ-373",
+    "count": 1
+   },
+   {
+    "number": "YZ-385",
+    "count": 1
+   }
+  ],
+  "partner": "YZ-301"
+ },
+ "wgp2017_osaka_18": {
+  "cards": [
+   {
+    "number": "TPSP-UD003",
+    "count": 4
+   },
+   {
+    "number": "TPSP-006",
+    "count": 2
+   },
+   {
+    "number": "TPSP-UD001",
+    "count": 4
+   },
+   {
+    "number": "TPSP-UD002",
+    "count": 4
+   },
+   {
+    "number": "永夜-T06",
+    "count": 2
+   },
+   {
+    "number": "花風-012",
+    "count": 4
+   },
+   {
+    "number": "花風-PR005",
+    "count": 4
+   },
+   {
+    "number": "紅魔-011",
+    "count": 2
+   },
+   {
+    "number": "妖々-PR006",
+    "count": 2
+   },
+   {
+    "number": "TP-189",
+    "count": 3
+   },
+   {
+    "number": "TPSP-024",
+    "count": 1
+   },
+   {
+    "number": "TPSP-UDPR001",
+    "count": 4
+   },
+   {
+    "number": "花風-030",
+    "count": 1
+   },
+   {
+    "number": "花風-032",
+    "count": 1
+   },
+   {
+    "number": "花風-034",
+    "count": 3
+   },
+   {
+    "number": "紅魔-T17",
+    "count": 3
+   },
+   {
+    "number": "TPSP-019",
+    "count": 3
+   },
+   {
+    "number": "TPSP-UD006",
+    "count": 3
+   },
+   {
+    "number": "TP-PR005",
+    "count": 1
+   },
+   {
+    "number": "TPSP-028",
+    "count": 1
+   },
+   {
+    "number": "TPSP-034",
+    "count": 2
+   },
+   {
+    "number": "TPSP-036",
+    "count": 1
+   },
+   {
+    "number": "花風-042",
+    "count": 1
+   },
+   {
+    "number": "花風-043",
+    "count": 2
+   },
+   {
+    "number": "妖々-081",
+    "count": 2
+   }
+  ],
+  "partner": "TPSP-UD003"
+ },
+ "wgp2017_osaka_25": {
+  "cards": [
+   {
+    "number": "GU-001",
+    "count": 4
+   },
+   {
+    "number": "GU-020",
+    "count": 3
+   },
+   {
+    "number": "GU-037",
+    "count": 3
+   },
+   {
+    "number": "GU-107",
+    "count": 3
+   },
+   {
+    "number": "GU-110",
+    "count": 2
+   },
+   {
+    "number": "GU-121",
+    "count": 4
+   },
+   {
+    "number": "GU-122",
+    "count": 3
+   },
+   {
+    "number": "GU-125",
+    "count": 4
+   },
+   {
+    "number": "GU-∞001",
+    "count": 4
+   },
+   {
+    "number": "GU-PR014",
+    "count": 4
+   },
+   {
+    "number": "GU-082",
+    "count": 2
+   },
+   {
+    "number": "GU-085",
+    "count": 2
+   },
+   {
+    "number": "GU-087",
+    "count": 1
+   },
+   {
+    "number": "GU-175",
+    "count": 2
+   },
+   {
+    "number": "GU-181",
+    "count": 1
+   },
+   {
+    "number": "GU-187",
+    "count": 2
+   },
+   {
+    "number": "GU-∞002",
+    "count": 3
+   },
+   {
+    "number": "GU-PR035",
+    "count": 3
+   },
+   {
+    "number": "GU-053",
+    "count": 1
+   },
+   {
+    "number": "GU-149",
+    "count": 1
+   },
+   {
+    "number": "GU-159",
+    "count": 2
+   },
+   {
+    "number": "GU-172",
+    "count": 4
+   },
+   {
+    "number": "GU-173",
+    "count": 1
+   },
+   {
+    "number": "GU-PR013",
+    "count": 1
+   }
+  ],
+  "partner": "GU-001"
+ },
+ "wgp2017_osaka_26": {
+  "cards": [
+   {
+    "number": "BW-005",
+    "count": 4
+   },
+   {
+    "number": "BW-002",
+    "count": 4
+   },
+   {
+    "number": "BW-010",
+    "count": 4
+   },
+   {
+    "number": "BW-015",
+    "count": 2
+   },
+   {
+    "number": "BW-031",
+    "count": 2
+   },
+   {
+    "number": "BW-038",
+    "count": 3
+   },
+   {
+    "number": "BW-048",
+    "count": 2
+   },
+   {
+    "number": "BW-PR005",
+    "count": 4
+   },
+   {
+    "number": "BW-067",
+    "count": 2
+   },
+   {
+    "number": "BW-070",
+    "count": 2
+   },
+   {
+    "number": "BW-071",
+    "count": 2
+   },
+   {
+    "number": "BW-073",
+    "count": 3
+   },
+   {
+    "number": "BW-078",
+    "count": 3
+   },
+   {
+    "number": "BW-084",
+    "count": 1
+   },
+   {
+    "number": "BW-PR002",
+    "count": 3
+   },
+   {
+    "number": "BW-087",
+    "count": 9
+   },
+   {
+    "number": "BW-050",
+    "count": 4
+   },
+   {
+    "number": "BW-052",
+    "count": 1
+   },
+   {
+    "number": "BW-059",
+    "count": 3
+   },
+   {
+    "number": "BW-066",
+    "count": 1
+   },
+   {
+    "number": "BW-PR003",
+    "count": 1
+   }
+  ],
+  "partner": "BW-005",
+  "note": "BW-087 x9 as printed (no copy limit)"
+ },
+ "wgp2017_osaka_ocr28": {
+  "cards": [
+   {
+    "number": "KF-001",
+    "count": 4
+   },
+   {
+    "number": "KF-002",
+    "count": 3
+   },
+   {
+    "number": "KF-030",
+    "count": 4
+   },
+   {
+    "number": "KF-034",
+    "count": 2
+   },
+   {
+    "number": "KF-068",
+    "count": 4
+   },
+   {
+    "number": "KF-076",
+    "count": 2
+   },
+   {
+    "number": "KF-083",
+    "count": 4
+   },
+   {
+    "number": "KF-084",
+    "count": 4
+   },
+   {
+    "number": "KF-085",
+    "count": 4
+   },
+   {
+    "number": "KF-086",
+    "count": 4
+   },
+   {
+    "number": "KF-111",
+    "count": 3
+   },
+   {
+    "number": "KF-112",
+    "count": 4
+   },
+   {
+    "number": "KF-122",
+    "count": 3
+   },
+   {
+    "number": "KF-128",
+    "count": 3
+   },
+   {
+    "number": "KF-134",
+    "count": 2
+   },
+   {
+    "number": "KF-139",
+    "count": 1
+   },
+   {
+    "number": "KF-087",
+    "count": 2
+   },
+   {
+    "number": "KF-102",
+    "count": 4
+   },
+   {
+    "number": "KF-130",
+    "count": 1
+   },
+   {
+    "number": "KF-145",
+    "count": 2
+   }
+  ],
+  "partner": "KF-001",
+  "note": "source lists KF-122 twice (2 chara + 1 extra); merged"
+ },
+ "wgp2017_sapporo_5": {
+  "cards": [
+   {
+    "number": "RA-005",
+    "count": 4
+   },
+   {
+    "number": "RA-003",
+    "count": 4
+   },
+   {
+    "number": "RA-004",
+    "count": 2
+   },
+   {
+    "number": "RA-006",
+    "count": 3
+   },
+   {
+    "number": "RA-014",
+    "count": 4
+   },
+   {
+    "number": "RA-019",
+    "count": 1
+   },
+   {
+    "number": "RA-025",
+    "count": 4
+   },
+   {
+    "number": "RA-031",
+    "count": 1
+   },
+   {
+    "number": "RA-035",
+    "count": 3
+   },
+   {
+    "number": "RA-044",
+    "count": 2
+   },
+   {
+    "number": "RA-065",
+    "count": 6
+   },
+   {
+    "number": "RA-067",
+    "count": 1
+   },
+   {
+    "number": "RA-068",
+    "count": 1
+   },
+   {
+    "number": "RA-069",
+    "count": 2
+   },
+   {
+    "number": "RA-070",
+    "count": 2
+   },
+   {
+    "number": "RA-072",
+    "count": 2
+   },
+   {
+    "number": "RA-077",
+    "count": 1
+   },
+   {
+    "number": "RA-085",
+    "count": 2
+   },
+   {
+    "number": "RA-086",
+    "count": 1
+   },
+   {
+    "number": "RA-098",
+    "count": 4
+   },
+   {
+    "number": "RA-047",
+    "count": 3
+   },
+   {
+    "number": "RA-048",
+    "count": 2
+   },
+   {
+    "number": "RA-053",
+    "count": 2
+   },
+   {
+    "number": "RA-064",
+    "count": 3
+   }
+  ],
+  "partner": "RA-005",
+  "note": "RA-065 x6 as printed (no copy limit)"
+ },
+ "wgp2017_takamatsu_3": {
+  "cards": [
+   {
+    "number": "NGL-013",
+    "count": 4
+   },
+   {
+    "number": "NGL-001",
+    "count": 4
+   },
+   {
+    "number": "NGL-008",
+    "count": 3
+   },
+   {
+    "number": "NGL-028",
+    "count": 1
+   },
+   {
+    "number": "NGL-031",
+    "count": 1
+   },
+   {
+    "number": "NGL-034",
+    "count": 1
+   },
+   {
+    "number": "NGL-039",
+    "count": 1
+   },
+   {
+    "number": "NGL-068",
+    "count": 30
+   },
+   {
+    "number": "NGL-071",
+    "count": 1
+   },
+   {
+    "number": "NGL-075",
+    "count": 1
+   },
+   {
+    "number": "NGL-093",
+    "count": 3
+   },
+   {
+    "number": "NGL-040",
+    "count": 1
+   },
+   {
+    "number": "NGL-042",
+    "count": 1
+   },
+   {
+    "number": "NGL-047",
+    "count": 1
+   },
+   {
+    "number": "NGL-057",
+    "count": 1
+   },
+   {
+    "number": "NGL-058",
+    "count": 1
+   },
+   {
+    "number": "NGL-059",
+    "count": 1
+   },
+   {
+    "number": "NGL-060",
+    "count": 1
+   },
+   {
+    "number": "NGL-063",
+    "count": 2
+   },
+   {
+    "number": "NGL-064",
+    "count": 1
+   }
+  ],
+  "partner": "NGL-013",
+  "note": "NGL-068 has no copy limit (source count shown)"
+ },
+ "wgp2017_tokyo_ocr29": {
+  "cards": [
+   {
+    "number": "花風-PR007",
+    "count": 4
+   },
+   {
+    "number": "TPSP-014",
+    "count": 3
+   },
+   {
+    "number": "TPSP-UD001",
+    "count": 2
+   },
+   {
+    "number": "TPSP-UD002",
+    "count": 4
+   },
+   {
+    "number": "TPSP-UD004",
+    "count": 2
+   },
+   {
+    "number": "花風-PR001",
+    "count": 2
+   },
+   {
+    "number": "花風-PR006",
+    "count": 4
+   },
+   {
+    "number": "妖々-T08",
+    "count": 4
+   },
+   {
+    "number": "TP-178",
+    "count": 1
+   },
+   {
+    "number": "TP-189",
+    "count": 2
+   },
+   {
+    "number": "TP-233",
+    "count": 1
+   },
+   {
+    "number": "TP-236",
+    "count": 1
+   },
+   {
+    "number": "TPSP-024",
+    "count": 2
+   },
+   {
+    "number": "TPSP-UDPR001",
+    "count": 3
+   },
+   {
+    "number": "花風-034",
+    "count": 2
+   },
+   {
+    "number": "妖々-T14",
+    "count": 2
+   },
+   {
+    "number": "TPSP-019",
+    "count": 4
+   },
+   {
+    "number": "TPSP-UD006",
+    "count": 4
+   },
+   {
+    "number": "花風-024",
+    "count": 3
+   },
+   {
+    "number": "TPSP-028",
+    "count": 1
+   },
+   {
+    "number": "TPSP-033",
+    "count": 2
+   },
+   {
+    "number": "TPSP-034",
+    "count": 2
+   },
+   {
+    "number": "花風-042",
+    "count": 1
+   },
+   {
+    "number": "花風-043",
+    "count": 2
+   },
+   {
+    "number": "妖々-081",
+    "count": 2
+   }
+  ],
+  "partner": "花風-PR007"
+ },
+ "wgp2017_yamagata_3": {
+  "cards": [
+   {
+    "number": "NGL-013",
+    "count": 4
+   },
+   {
+    "number": "NGL-001",
+    "count": 4
+   },
+   {
+    "number": "NGL-007",
+    "count": 4
+   },
+   {
+    "number": "NGL-034",
+    "count": 2
+   },
+   {
+    "number": "NGL-036",
+    "count": 3
+   },
+   {
+    "number": "NGL-039",
+    "count": 3
+   },
+   {
+    "number": "NGL-065",
+    "count": 2
+   },
+   {
+    "number": "NGL-068",
+    "count": 22
+   },
+   {
+    "number": "NGL-084",
+    "count": 2
+   },
+   {
+    "number": "NGL-090",
+    "count": 4
+   },
+   {
+    "number": "NGL-040",
+    "count": 1
+   },
+   {
+    "number": "NGL-042",
+    "count": 1
+   },
+   {
+    "number": "NGL-047",
+    "count": 1
+   },
+   {
+    "number": "NGL-057",
+    "count": 1
+   },
+   {
+    "number": "NGL-060",
+    "count": 1
+   },
+   {
+    "number": "NGL-061",
+    "count": 1
+   },
+   {
+    "number": "NGL-062",
+    "count": 1
+   },
+   {
+    "number": "NGL-063",
+    "count": 2
+   },
+   {
+    "number": "NGL-064",
+    "count": 1
+   }
+  ],
+  "partner": "NGL-013",
+  "note": "NGL-068 has no copy limit (source count shown)"
+ },
+ "wgp2018_hakata_13": {
+  "cards": [
+   {
+    "number": "TPSP-UD005",
+    "count": 4
+   },
+   {
+    "number": "TPSP-UD001",
+    "count": 3
+   },
+   {
+    "number": "TPSP-UD002",
+    "count": 4
+   },
+   {
+    "number": "TPSP-UD004",
+    "count": 2
+   },
+   {
+    "number": "花風-PR006",
+    "count": 3
+   },
+   {
+    "number": "妖々-T08",
+    "count": 4
+   },
+   {
+    "number": "TP-179",
+    "count": 1
+   },
+   {
+    "number": "TP-182",
+    "count": 1
+   },
+   {
+    "number": "TP-189",
+    "count": 2
+   },
+   {
+    "number": "TP-193",
+    "count": 2
+   },
+   {
+    "number": "TP-233",
+    "count": 1
+   },
+   {
+    "number": "TP-236",
+    "count": 1
+   },
+   {
+    "number": "TP-273",
+    "count": 1
+   },
+   {
+    "number": "TPSP-024",
+    "count": 2
+   },
+   {
+    "number": "TPSP-UDPR001",
+    "count": 3
+   },
+   {
+    "number": "花風-030",
+    "count": 1
+   },
+   {
+    "number": "花風-034",
+    "count": 2
+   },
+   {
+    "number": "紅魔-T17",
+    "count": 1
+   },
+   {
+    "number": "TPSP-UD006",
+    "count": 3
+   },
+   {
+    "number": "紅魔-032",
+    "count": 3
+   },
+   {
+    "number": "妖々-047",
+    "count": 2
+   },
+   {
+    "number": "妖々-049",
+    "count": 4
+   },
+   {
+    "number": "TPSP-028",
+    "count": 1
+   },
+   {
+    "number": "TPSP-034",
+    "count": 2
+   },
+   {
+    "number": "TPSP-036",
+    "count": 1
+   },
+   {
+    "number": "永夜-083",
+    "count": 1
+   },
+   {
+    "number": "花風-042",
+    "count": 1
+   },
+   {
+    "number": "花風-043",
+    "count": 2
+   },
+   {
+    "number": "妖々-081",
+    "count": 2
+   }
+  ],
+  "partner": "TPSP-UD005"
+ },
+ "wgp2018_kanazawa_13": {
+  "cards": [
+   {
+    "number": "花風-PR007",
+    "count": 4
+   },
+   {
+    "number": "TP-PR006",
+    "count": 4
+   },
+   {
+    "number": "TPSP-UD001",
+    "count": 4
+   },
+   {
+    "number": "TPSP-UD002",
+    "count": 4
+   },
+   {
+    "number": "TPSP-UD004",
+    "count": 2
+   },
+   {
+    "number": "花風-PR006",
+    "count": 3
+   },
+   {
+    "number": "妖々-T08",
+    "count": 4
+   },
+   {
+    "number": "TP-190",
+    "count": 1
+   },
+   {
+    "number": "TP-273",
+    "count": 1
+   },
+   {
+    "number": "TPSP-024",
+    "count": 3
+   },
+   {
+    "number": "TPSP-UDPR001",
+    "count": 4
+   },
+   {
+    "number": "花風-034",
+    "count": 3
+   },
+   {
+    "number": "妖々-T14",
+    "count": 2
+   },
+   {
+    "number": "TPSP-019",
+    "count": 4
+   },
+   {
+    "number": "TPSP-UD006",
+    "count": 4
+   },
+   {
+    "number": "花風-024",
+    "count": 3
+   },
+   {
+    "number": "TPSP-034",
+    "count": 4
+   },
+   {
+    "number": "TPSP-036",
+    "count": 1
+   },
+   {
+    "number": "花風-042",
+    "count": 1
+   },
+   {
+    "number": "花風-043",
+    "count": 2
+   },
+   {
+    "number": "妖々-081",
+    "count": 2
+   }
+  ],
+  "partner": "花風-PR007"
+ },
+ "wgp2018_nagoya_12": {
+  "cards": [
+   {
+    "number": "TPSP-UD005",
+    "count": 4
+   },
+   {
+    "number": "TPSP-005",
+    "count": 4
+   },
+   {
+    "number": "TPSP-UD001",
+    "count": 4
+   },
+   {
+    "number": "TPSP-UD004",
+    "count": 3
+   },
+   {
+    "number": "永夜-009",
+    "count": 3
+   },
+   {
+    "number": "妖々-T08",
+    "count": 3
+   },
+   {
+    "number": "TP-179",
+    "count": 1
+   },
+   {
+    "number": "TP-182",
+    "count": 1
+   },
+   {
+    "number": "TP-233",
+    "count": 1
+   },
+   {
+    "number": "TP-273",
+    "count": 1
+   },
+   {
+    "number": "TPSP-023",
+    "count": 1
+   },
+   {
+    "number": "TPSP-024",
+    "count": 2
+   },
+   {
+    "number": "TPSP-UDPR001",
+    "count": 4
+   },
+   {
+    "number": "花風-034",
+    "count": 3
+   },
+   {
+    "number": "妖々-T14",
+    "count": 1
+   },
+   {
+    "number": "TP-240",
+    "count": 2
+   },
+   {
+    "number": "TPSP-UD006",
+    "count": 4
+   },
+   {
+    "number": "永夜-059",
+    "count": 3
+   },
+   {
+    "number": "花風-024",
+    "count": 3
+   },
+   {
+    "number": "妖々-049",
+    "count": 2
+   },
+   {
+    "number": "TP-PR005",
+    "count": 1
+   },
+   {
+    "number": "TPSP-034",
+    "count": 2
+   },
+   {
+    "number": "TPSP-036",
+    "count": 1
+   },
+   {
+    "number": "永夜-083",
+    "count": 1
+   },
+   {
+    "number": "花風-042",
+    "count": 1
+   },
+   {
+    "number": "花風-043",
+    "count": 2
+   },
+   {
+    "number": "妖々-081",
+    "count": 2
+   }
+  ],
+  "partner": "TPSP-UD005"
+ },
+ "wgp2018_nagoya_13": {
+  "cards": [
+   {
+    "number": "GU-222",
+    "count": 8
+   },
+   {
+    "number": "GU-206",
+    "count": 4
+   },
+   {
+    "number": "GU-214",
+    "count": 4
+   },
+   {
+    "number": "GU-218",
+    "count": 4
+   },
+   {
+    "number": "GU-228",
+    "count": 4
+   },
+   {
+    "number": "GU-230",
+    "count": 3
+   },
+   {
+    "number": "GU-235",
+    "count": 2
+   },
+   {
+    "number": "GU-237",
+    "count": 2
+   },
+   {
+    "number": "GU-088",
+    "count": 1
+   },
+   {
+    "number": "GU-188",
+    "count": 3
+   },
+   {
+    "number": "GU-270",
+    "count": 2
+   },
+   {
+    "number": "GU-272",
+    "count": 2
+   },
+   {
+    "number": "GU-278",
+    "count": 3
+   },
+   {
+    "number": "GU-BPR002",
+    "count": 4
+   },
+   {
+    "number": "GU-292",
+    "count": 4
+   },
+   {
+    "number": "GU-146",
+    "count": 1
+   },
+   {
+    "number": "GU-157",
+    "count": 1
+   },
+   {
+    "number": "GU-171",
+    "count": 1
+   },
+   {
+    "number": "GU-173",
+    "count": 1
+   },
+   {
+    "number": "GU-248",
+    "count": 1
+   },
+   {
+    "number": "GU-255",
+    "count": 1
+   },
+   {
+    "number": "GU-264",
+    "count": 1
+   },
+   {
+    "number": "GU-267",
+    "count": 1
+   },
+   {
+    "number": "GU-268",
+    "count": 1
+   },
+   {
+    "number": "GU-PR013",
+    "count": 1
+   }
+  ],
+  "partner": "GU-222",
+  "note": "source lists GU-222 as partner x4 and again in chara x4; merged as printed (60 total)"
+ },
+ "wgp2018_okayama_4": {
+  "cards": [
+   {
+    "number": "YZ-306",
+    "count": 4
+   },
+   {
+    "number": "YZ-304",
+    "count": 4
+   },
+   {
+    "number": "YZ-312",
+    "count": 3
+   },
+   {
+    "number": "YZ-326",
+    "count": 3
+   },
+   {
+    "number": "YZ-340",
+    "count": 4
+   },
+   {
+    "number": "YZ-348",
+    "count": 3
+   },
+   {
+    "number": "YZ-PR012",
+    "count": 3
+   },
+   {
+    "number": "YZ-PR018",
+    "count": 3
+   },
+   {
+    "number": "YZ-090",
+    "count": 3
+   },
+   {
+    "number": "YZ-193",
+    "count": 2
+   },
+   {
+    "number": "YZ-279",
+    "count": 3
+   },
+   {
+    "number": "YZ-390",
+    "count": 2
+   },
+   {
+    "number": "YZ-391",
+    "count": 3
+   },
+   {
+    "number": "YZ-395",
+    "count": 3
+   },
+   {
+    "number": "YZ-100",
+    "count": 3
+   },
+   {
+    "number": "YZ-PR021",
+    "count": 4
+   },
+   {
+    "number": "YZ-351",
+    "count": 1
+   },
+   {
+    "number": "YZ-354",
+    "count": 1
+   },
+   {
+    "number": "YZ-358",
+    "count": 1
+   },
+   {
+    "number": "YZ-366",
+    "count": 1
+   },
+   {
+    "number": "YZ-374",
+    "count": 1
+   },
+   {
+    "number": "YZ-376",
+    "count": 2
+   },
+   {
+    "number": "YZ-384",
+    "count": 2
+   },
+   {
+    "number": "YZ-385",
+    "count": 1
+   }
+  ],
+  "partner": "YZ-306"
+ },
+ "wgp2018_okayama_12": {
+  "cards": [
+   {
+    "number": "TPSP-UD015",
+    "count": 4
+   },
+   {
+    "number": "TP-PR006",
+    "count": 1
+   },
+   {
+    "number": "TPSP-UD004",
+    "count": 2
+   },
+   {
+    "number": "TPSP-UD007",
+    "count": 3
+   },
+   {
+    "number": "TPSP-UD011",
+    "count": 4
+   },
+   {
+    "number": "TPSP-UD012",
+    "count": 4
+   },
+   {
+    "number": "TPSP-UD016",
+    "count": 4
+   },
+   {
+    "number": "TPSP-UD019",
+    "count": 3
+   },
+   {
+    "number": "妖々-042",
+    "count": 1
+   },
+   {
+    "number": "TP-233",
+    "count": 1
+   },
+   {
+    "number": "TPSP-022",
+    "count": 1
+   },
+   {
+    "number": "TPSP-024",
+    "count": 1
+   },
+   {
+    "number": "TPSP-027",
+    "count": 1
+   },
+   {
+    "number": "TPSP-UD008",
+    "count": 2
+   },
+   {
+    "number": "TPSP-UD017",
+    "count": 2
+   },
+   {
+    "number": "TPSP-UD020",
+    "count": 4
+   },
+   {
+    "number": "TPSP-UD021",
+    "count": 2
+   },
+   {
+    "number": "TPSP-UDPR001",
+    "count": 2
+   },
+   {
+    "number": "TPSP-019",
+    "count": 1
+   },
+   {
+    "number": "TPSP-UD006",
+    "count": 3
+   },
+   {
+    "number": "TPSP-UD013",
+    "count": 3
+   },
+   {
+    "number": "花風-024",
+    "count": 1
+   },
+   {
+    "number": "TPSP-036",
+    "count": 1
+   },
+   {
+    "number": "TPSP-UD010",
+    "count": 1
+   },
+   {
+    "number": "TPSP-UD014",
+    "count": 1
+   },
+   {
+    "number": "TPSP-UD018",
+    "count": 1
+   },
+   {
+    "number": "TPSP-UD022",
+    "count": 2
+   },
+   {
+    "number": "花風-043",
+    "count": 1
+   },
+   {
+    "number": "妖々-075",
+    "count": 1
+   },
+   {
+    "number": "妖々-081",
+    "count": 2
+   }
+  ],
+  "partner": "TPSP-UD015"
+ },
+ "wgp2018_osaka_ocr17": {
+  "cards": [
+   {
+    "number": "TPSP-UD003",
+    "count": 4
+   },
+   {
+    "number": "TP-126",
+    "count": 3
+   },
+   {
+    "number": "TP-204",
+    "count": 4
+   },
+   {
+    "number": "TP-205",
+    "count": 3
+   },
+   {
+    "number": "TP-PR006",
+    "count": 4
+   },
+   {
+    "number": "TPSP-UD001",
+    "count": 4
+   },
+   {
+    "number": "TPSP-UD002",
+    "count": 4
+   },
+   {
+    "number": "花風-003",
+    "count": 3
+   },
+   {
+    "number": "TP-189",
+    "count": 3
+   },
+   {
+    "number": "TP-193",
+    "count": 1
+   },
+   {
+    "number": "TPSP-024",
+    "count": 2
+   },
+   {
+    "number": "TPSP-UDPR001",
+    "count": 3
+   },
+   {
+    "number": "永夜-065",
+    "count": 1
+   },
+   {
+    "number": "花風-032",
+    "count": 2
+   },
+   {
+    "number": "花風-034",
+    "count": 3
+   },
+   {
+    "number": "紅魔-T17",
+    "count": 2
+   },
+   {
+    "number": "TPSP-UD006",
+    "count": 4
+   },
+   {
+    "number": "TP-PR005",
+    "count": 1
+   },
+   {
+    "number": "TPSP-034",
+    "count": 2
+   },
+   {
+    "number": "TPSP-035",
+    "count": 3
+   },
+   {
+    "number": "TPSP-036",
+    "count": 1
+   },
+   {
+    "number": "花風-037",
+    "count": 1
+   },
+   {
+    "number": "花風-045",
+    "count": 2
+   }
+  ],
+  "partner": "TPSP-UD003"
+ },
+ "wgp2018_osaka_5": {
+  "cards": [
+   {
+    "number": "LOS-304",
+    "count": 4
+   },
+   {
+    "number": "LOS-199",
+    "count": 2
+   },
+   {
+    "number": "LOS-205",
+    "count": 4
+   },
+   {
+    "number": "LOS-208",
+    "count": 2
+   },
+   {
+    "number": "LOS-215",
+    "count": 3
+   },
+   {
+    "number": "LOS-248",
+    "count": 3
+   },
+   {
+    "number": "LOS-252",
+    "count": 1
+   },
+   {
+    "number": "LOS-297",
+    "count": 4
+   },
+   {
+    "number": "LOS-299",
+    "count": 4
+   },
+   {
+    "number": "LOS-300",
+    "count": 4
+   },
+   {
+    "number": "LOS-232",
+    "count": 4
+   },
+   {
+    "number": "LOS-233",
+    "count": 2
+   },
+   {
+    "number": "LOS-284",
+    "count": 4
+   },
+   {
+    "number": "LOS-285",
+    "count": 3
+   },
+   {
+    "number": "LOS-290",
+    "count": 2
+   },
+   {
+    "number": "LOS-195",
+    "count": 4
+   },
+   {
+    "number": "LOS-190",
+    "count": 1
+   },
+   {
+    "number": "LOS-225",
+    "count": 1
+   },
+   {
+    "number": "LOS-264",
+    "count": 1
+   },
+   {
+    "number": "LOS-265",
+    "count": 1
+   },
+   {
+    "number": "LOS-316",
+    "count": 1
+   },
+   {
+    "number": "LOS-317",
+    "count": 3
+   },
+   {
+    "number": "LOS-323",
+    "count": 1
+   },
+   {
+    "number": "LOS-324",
+    "count": 1
+   }
+  ],
+  "partner": "LOS-304"
+ },
+ "wgp2018_sapporo_13": {
+  "cards": [
+   {
+    "number": "花風-PR007",
+    "count": 4
+   },
+   {
+    "number": "TP-PR006",
+    "count": 3
+   },
+   {
+    "number": "TPSP-UD001",
+    "count": 3
+   },
+   {
+    "number": "TPSP-UD002",
+    "count": 4
+   },
+   {
+    "number": "TPSP-UD004",
+    "count": 2
+   },
+   {
+    "number": "花風-PR006",
+    "count": 4
+   },
+   {
+    "number": "妖々-T08",
+    "count": 3
+   },
+   {
+    "number": "TP-179",
+    "count": 2
+   },
+   {
+    "number": "TP-189",
+    "count": 2
+   },
+   {
+    "number": "TP-233",
+    "count": 1
+   },
+   {
+    "number": "TPSP-024",
+    "count": 2
+   },
+   {
+    "number": "TPSP-UDPR001",
+    "count": 3
+   },
+   {
+    "number": "花風-034",
+    "count": 3
+   },
+   {
+    "number": "妖々-059",
+    "count": 1
+   },
+   {
+    "number": "妖々-T14",
+    "count": 2
+   },
+   {
+    "number": "TPSP-019",
+    "count": 4
+   },
+   {
+    "number": "TPSP-UD006",
+    "count": 4
+   },
+   {
+    "number": "花風-024",
+    "count": 3
+   },
+   {
+    "number": "TPSP-034",
+    "count": 3
+   },
+   {
+    "number": "TPSP-036",
+    "count": 1
+   },
+   {
+    "number": "永夜-083",
+    "count": 1
+   },
+   {
+    "number": "花風-042",
+    "count": 1
+   },
+   {
+    "number": "花風-043",
+    "count": 2
+   },
+   {
+    "number": "妖々-081",
+    "count": 2
+   }
+  ],
+  "partner": "花風-PR007"
+ },
+ "wgp2018_sendai_ocr10": {
+  "cards": [
+   {
+    "number": "TPSP-002",
+    "count": 4
+   },
+   {
+    "number": "TP-PR006",
+    "count": 3
+   },
+   {
+    "number": "TPSP-UD004",
+    "count": 3
+   },
+   {
+    "number": "TPSP-UD007",
+    "count": 4
+   },
+   {
+    "number": "TPSP-UD012",
+    "count": 3
+   },
+   {
+    "number": "TPSP-UD015",
+    "count": 4
+   },
+   {
+    "number": "TPSP-UD016",
+    "count": 2
+   },
+   {
+    "number": "TPSP-UD019",
+    "count": 2
+   },
+   {
+    "number": "花風-011",
+    "count": 1
+   },
+   {
+    "number": "花風-PR001",
+    "count": 1
+   },
+   {
+    "number": "妖々-010",
+    "count": 3
+   },
+   {
+    "number": "TPSP-UD008",
+    "count": 3
+   },
+   {
+    "number": "TPSP-UD017",
+    "count": 3
+   },
+   {
+    "number": "TPSP-UD020",
+    "count": 4
+   },
+   {
+    "number": "花風-032",
+    "count": 2
+   },
+   {
+    "number": "TPSP-UD006",
+    "count": 2
+   },
+   {
+    "number": "TPSP-UD009",
+    "count": 2
+   },
+   {
+    "number": "TPSP-UD013",
+    "count": 3
+   },
+   {
+    "number": "永夜-054",
+    "count": 1
+   },
+   {
+    "number": "TPSP-036",
+    "count": 1
+   },
+   {
+    "number": "TPSP-UD010",
+    "count": 1
+   },
+   {
+    "number": "TPSP-UD014",
+    "count": 1
+   },
+   {
+    "number": "TPSP-UD018",
+    "count": 1
+   },
+   {
+    "number": "TPSP-UD022",
+    "count": 2
+   },
+   {
+    "number": "花風-048",
+    "count": 1
+   },
+   {
+    "number": "紅魔-056",
+    "count": 1
+   },
+   {
+    "number": "妖々-081",
+    "count": 2
+   }
+  ],
+  "partner": "TPSP-002"
+ },
+ "wgp2018_tokyo_12": {
+  "cards": [
+   {
+    "number": "花風-PR007",
+    "count": 4
+   },
+   {
+    "number": "TP-PR006",
+    "count": 4
+   },
+   {
+    "number": "TPSP-UD001",
+    "count": 4
+   },
+   {
+    "number": "TPSP-UD002",
+    "count": 4
+   },
+   {
+    "number": "TPSP-UD004",
+    "count": 2
+   },
+   {
+    "number": "花風-PR006",
+    "count": 3
+   },
+   {
+    "number": "妖々-T08",
+    "count": 4
+   },
+   {
+    "number": "TP-179",
+    "count": 2
+   },
+   {
+    "number": "TP-190",
+    "count": 1
+   },
+   {
+    "number": "TPSP-024",
+    "count": 4
+   },
+   {
+    "number": "TPSP-UDPR001",
+    "count": 4
+   },
+   {
+    "number": "花風-034",
+    "count": 3
+   },
+   {
+    "number": "TPSP-019",
+    "count": 4
+   },
+   {
+    "number": "TPSP-UD006",
+    "count": 4
+   },
+   {
+    "number": "花風-024",
+    "count": 3
+   },
+   {
+    "number": "TPSP-028",
+    "count": 1
+   },
+   {
+    "number": "TPSP-034",
+    "count": 3
+   },
+   {
+    "number": "TPSP-036",
+    "count": 1
+   },
+   {
+    "number": "花風-042",
+    "count": 1
+   },
+   {
+    "number": "花風-043",
+    "count": 2
+   },
+   {
+    "number": "妖々-081",
+    "count": 2
+   }
+  ],
+  "partner": "花風-PR007"
+ },
+ "wgp2018_tokyo_13": {
+  "cards": [
+   {
+    "number": "RA-005",
+    "count": 4
+   },
+   {
+    "number": "RA-003",
+    "count": 4
+   },
+   {
+    "number": "RA-006",
+    "count": 4
+   },
+   {
+    "number": "RA-014",
+    "count": 4
+   },
+   {
+    "number": "RA-025",
+    "count": 4
+   },
+   {
+    "number": "RA-027",
+    "count": 3
+   },
+   {
+    "number": "RA-028",
+    "count": 2
+   },
+   {
+    "number": "RA-038",
+    "count": 2
+   },
+   {
+    "number": "RA-065",
+    "count": 5
+   },
+   {
+    "number": "RA-066",
+    "count": 2
+   },
+   {
+    "number": "RA-067",
+    "count": 2
+   },
+   {
+    "number": "RA-072",
+    "count": 3
+   },
+   {
+    "number": "RA-081",
+    "count": 3
+   },
+   {
+    "number": "RA-082",
+    "count": 1
+   },
+   {
+    "number": "RA-086",
+    "count": 2
+   },
+   {
+    "number": "RA-088",
+    "count": 3
+   },
+   {
+    "number": "RA-097",
+    "count": 2
+   },
+   {
+    "number": "RA-047",
+    "count": 2
+   },
+   {
+    "number": "RA-048",
+    "count": 4
+   },
+   {
+    "number": "RA-053",
+    "count": 1
+   },
+   {
+    "number": "RA-064",
+    "count": 3
+   }
+  ],
+  "partner": "RA-005",
+  "note": "RA-065 x5 as printed (no copy limit)"
+ },
+ "wgp2019_nagoya_2": {
+  "cards": [
+   {
+    "number": "TPSP-UD015",
+    "count": 4
+   },
+   {
+    "number": "TP-PR006",
+    "count": 3
+   },
+   {
+    "number": "CS-PR005",
+    "count": 2
+   },
+   {
+    "number": "TPSP-015",
+    "count": 2
+   },
+   {
+    "number": "TPSP-UD007",
+    "count": 4
+   },
+   {
+    "number": "TPSP-UD016",
+    "count": 4
+   },
+   {
+    "number": "TPSP-UD019",
+    "count": 2
+   },
+   {
+    "number": "永夜-007",
+    "count": 1
+   },
+   {
+    "number": "花風-014",
+    "count": 1
+   },
+   {
+    "number": "妖々-042",
+    "count": 3
+   },
+   {
+    "number": "妖々-043",
+    "count": 3
+   },
+   {
+    "number": "TP-233",
+    "count": 1
+   },
+   {
+    "number": "TP-273",
+    "count": 1
+   },
+   {
+    "number": "TPSP-023",
+    "count": 2
+   },
+   {
+    "number": "TPSP-UD008",
+    "count": 3
+   },
+   {
+    "number": "TPSP-UD017",
+    "count": 1
+   },
+   {
+    "number": "TPSP-UD020",
+    "count": 4
+   },
+   {
+    "number": "TPSP-UD021",
+    "count": 1
+   },
+   {
+    "number": "TPSP-UDPR001",
+    "count": 3
+   },
+   {
+    "number": "TPSP-019",
+    "count": 1
+   },
+   {
+    "number": "TPSP-UD006",
+    "count": 3
+   },
+   {
+    "number": "TPSP-UD009",
+    "count": 1
+   },
+   {
+    "number": "TPSP-036",
+    "count": 1
+   },
+   {
+    "number": "TPSP-UD010",
+    "count": 1
+   },
+   {
+    "number": "TPSP-UD014",
+    "count": 1
+   },
+   {
+    "number": "TPSP-UD018",
+    "count": 1
+   },
+   {
+    "number": "TPSP-UD022",
+    "count": 2
+   },
+   {
+    "number": "花風-043",
+    "count": 1
+   },
+   {
+    "number": "紅魔-056",
+    "count": 1
+   },
+   {
+    "number": "妖々-081",
+    "count": 2
+   }
+  ],
+  "partner": "TPSP-UD015"
+ },
+ "wgp2019_osaka_1": {
+  "cards": [
+   {
+    "number": "TPSP-UD015",
+    "count": 4
+   },
+   {
+    "number": "TP-PR006",
+    "count": 3
+   },
+   {
+    "number": "CS-PR005",
+    "count": 2
+   },
+   {
+    "number": "TPSP-015",
+    "count": 2
+   },
+   {
+    "number": "TPSP-UD007",
+    "count": 4
+   },
+   {
+    "number": "TPSP-UD016",
+    "count": 4
+   },
+   {
+    "number": "TPSP-UD019",
+    "count": 2
+   },
+   {
+    "number": "永夜-007",
+    "count": 1
+   },
+   {
+    "number": "花風-014",
+    "count": 1
+   },
+   {
+    "number": "妖々-042",
+    "count": 3
+   },
+   {
+    "number": "妖々-043",
+    "count": 3
+   },
+   {
+    "number": "TP-233",
+    "count": 1
+   },
+   {
+    "number": "TP-273",
+    "count": 1
+   },
+   {
+    "number": "TPSP-023",
+    "count": 2
+   },
+   {
+    "number": "TPSP-UD008",
+    "count": 3
+   },
+   {
+    "number": "TPSP-UD017",
+    "count": 1
+   },
+   {
+    "number": "TPSP-UD020",
+    "count": 4
+   },
+   {
+    "number": "TPSP-UD021",
+    "count": 1
+   },
+   {
+    "number": "TPSP-UDPR001",
+    "count": 3
+   },
+   {
+    "number": "TPSP-019",
+    "count": 1
+   },
+   {
+    "number": "TPSP-UD006",
+    "count": 3
+   },
+   {
+    "number": "TPSP-UD009",
+    "count": 1
+   },
+   {
+    "number": "TPSP-036",
+    "count": 1
+   },
+   {
+    "number": "TPSP-UD010",
+    "count": 1
+   },
+   {
+    "number": "TPSP-UD014",
+    "count": 1
+   },
+   {
+    "number": "TPSP-UD018",
+    "count": 1
+   },
+   {
+    "number": "TPSP-UD022",
+    "count": 2
+   },
+   {
+    "number": "花風-043",
+    "count": 1
+   },
+   {
+    "number": "紅魔-056",
+    "count": 1
+   },
+   {
+    "number": "妖々-081",
+    "count": 2
+   }
+  ],
+  "partner": "TPSP-UD015",
+  "note": "identical list to wgp2019_nagoya_2 in source"
+ },
+ "wgp2019_osaka_7": {
+  "cards": [
+   {
+    "number": "TPSP-UD005",
+    "count": 4
+   },
+   {
+    "number": "CS-PR005",
+    "count": 2
+   },
+   {
+    "number": "TPSP-015",
+    "count": 1
+   },
+   {
+    "number": "TPSP-UD007",
+    "count": 3
+   },
+   {
+    "number": "TPSP-UD011",
+    "count": 2
+   },
+   {
+    "number": "TPSP-UD012",
+    "count": 4
+   },
+   {
+    "number": "TPSP-UD015",
+    "count": 3
+   },
+   {
+    "number": "TPSP-UD019",
+    "count": 2
+   },
+   {
+    "number": "妖々-043",
+    "count": 2
+   },
+   {
+    "number": "TP-233",
+    "count": 1
+   },
+   {
+    "number": "TPSP-UD008",
+    "count": 3
+   },
+   {
+    "number": "TPSP-UD017",
+    "count": 3
+   },
+   {
+    "number": "TPSP-UD020",
+    "count": 4
+   },
+   {
+    "number": "TPSP-UDPR001",
+    "count": 1
+   },
+   {
+    "number": "妖々-T14",
+    "count": 1
+   },
+   {
+    "number": "TP-240",
+    "count": 2
+   },
+   {
+    "number": "TPSP-UD006",
+    "count": 3
+   },
+   {
+    "number": "TPSP-UD009",
+    "count": 2
+   },
+   {
+    "number": "TPSP-UD013",
+    "count": 3
+   },
+   {
+    "number": "花風-024",
+    "count": 1
+   },
+   {
+    "number": "妖々-049",
+    "count": 3
+   },
+   {
+    "number": "TPSP-036",
+    "count": 1
+   },
+   {
+    "number": "TPSP-UD010",
+    "count": 1
+   },
+   {
+    "number": "TPSP-UD014",
+    "count": 1
+   },
+   {
+    "number": "TPSP-UD018",
+    "count": 1
+   },
+   {
+    "number": "TPSP-UD022",
+    "count": 2
+   },
+   {
+    "number": "永夜-088",
+    "count": 1
+   },
+   {
+    "number": "妖々-075",
+    "count": 1
+   },
+   {
+    "number": "妖々-081",
+    "count": 2
+   }
+  ],
+  "partner": "TPSP-UD005"
+ },
+ "wgp2019_sapporo_1": {
+  "cards": [
+   {
+    "number": "KS-105",
+    "count": 4
+   },
+   {
+    "number": "CS-PR005",
+    "count": 4
+   },
+   {
+    "number": "KS-030",
+    "count": 3
+   },
+   {
+    "number": "KS-035",
+    "count": 3
+   },
+   {
+    "number": "KS-112",
+    "count": 3
+   },
+   {
+    "number": "KS-124",
+    "count": 2
+   },
+   {
+    "number": "KS-125",
+    "count": 3
+   },
+   {
+    "number": "KS-133",
+    "count": 3
+   },
+   {
+    "number": "KS-PR015",
+    "count": 4
+   },
+   {
+    "number": "KS-170",
+    "count": 1
+   },
+   {
+    "number": "KS-171",
+    "count": 4
+   },
+   {
+    "number": "KS-172",
+    "count": 1
+   },
+   {
+    "number": "KS-177",
+    "count": 2
+   },
+   {
+    "number": "KS-183",
+    "count": 2
+   },
+   {
+    "number": "KS-PR014",
+    "count": 4
+   },
+   {
+    "number": "KS-PR016",
+    "count": 4
+   },
+   {
+    "number": "KS-190",
+    "count": 3
+   },
+   {
+    "number": "KS-045",
+    "count": 1
+   },
+   {
+    "number": "KS-148",
+    "count": 1
+   },
+   {
+    "number": "KS-149",
+    "count": 1
+   },
+   {
+    "number": "KS-151",
+    "count": 1
+   },
+   {
+    "number": "KS-153",
+    "count": 1
+   },
+   {
+    "number": "KS-159",
+    "count": 1
+   },
+   {
+    "number": "KS-166",
+    "count": 1
+   },
+   {
+    "number": "KS-167",
+    "count": 1
+   },
+   {
+    "number": "KS-DS001",
+    "count": 1
+   }
+  ],
+  "partner": "KS-105",
+  "note": "source table totals 59"
+ },
+ "wgp2019_sapporo_3": {
+  "cards": [
+   {
+    "number": "TPSP-UD015",
+    "count": 4
+   },
+   {
+    "number": "TP-022",
+    "count": 2
+   },
+   {
+    "number": "TP-PR006",
+    "count": 4
+   },
+   {
+    "number": "TPSP-015",
+    "count": 2
+   },
+   {
+    "number": "TPSP-UD007",
+    "count": 4
+   },
+   {
+    "number": "TPSP-UD016",
+    "count": 4
+   },
+   {
+    "number": "TPSP-UD019",
+    "count": 2
+   },
+   {
+    "number": "妖々-042",
+    "count": 2
+   },
+   {
+    "number": "妖々-043",
+    "count": 4
+   },
+   {
+    "number": "TP-190",
+    "count": 4
+   },
+   {
+    "number": "TP-235",
+    "count": 2
+   },
+   {
+    "number": "TPSP-UD008",
+    "count": 3
+   },
+   {
+    "number": "TPSP-UD017",
+    "count": 2
+   },
+   {
+    "number": "TPSP-UD020",
+    "count": 4
+   },
+   {
+    "number": "TPSP-UD021",
+    "count": 2
+   },
+   {
+    "number": "TP-201",
+    "count": 1
+   },
+   {
+    "number": "TPSP-UD006",
+    "count": 4
+   },
+   {
+    "number": "TPSP-036",
+    "count": 1
+   },
+   {
+    "number": "TPSP-UD010",
+    "count": 1
+   },
+   {
+    "number": "TPSP-UD014",
+    "count": 1
+   },
+   {
+    "number": "TPSP-UD018",
+    "count": 1
+   },
+   {
+    "number": "TPSP-UD022",
+    "count": 2
+   },
+   {
+    "number": "花風-043",
+    "count": 1
+   },
+   {
+    "number": "紅魔-056",
+    "count": 1
+   },
+   {
+    "number": "妖々-081",
+    "count": 2
+   }
+  ],
+  "partner": "TPSP-UD015"
+ },
+ "wgp2019_sapporo_5": {
+  "cards": [
+   {
+    "number": "TPSP-UD015",
+    "count": 4
+   },
+   {
+    "number": "TP-022",
+    "count": 2
+   },
+   {
+    "number": "TP-PR006",
+    "count": 4
+   },
+   {
+    "number": "TPSP-015",
+    "count": 2
+   },
+   {
+    "number": "TPSP-UD007",
+    "count": 4
+   },
+   {
+    "number": "TPSP-UD016",
+    "count": 4
+   },
+   {
+    "number": "TPSP-UD019",
+    "count": 2
+   },
+   {
+    "number": "妖々-042",
+    "count": 2
+   },
+   {
+    "number": "妖々-043",
+    "count": 4
+   },
+   {
+    "number": "TP-190",
+    "count": 4
+   },
+   {
+    "number": "TP-235",
+    "count": 2
+   },
+   {
+    "number": "TPSP-UD008",
+    "count": 3
+   },
+   {
+    "number": "TPSP-UD017",
+    "count": 2
+   },
+   {
+    "number": "TPSP-UD020",
+    "count": 4
+   },
+   {
+    "number": "TPSP-UD021",
+    "count": 2
+   },
+   {
+    "number": "TP-201",
+    "count": 1
+   },
+   {
+    "number": "TPSP-UD006",
+    "count": 4
+   },
+   {
+    "number": "TPSP-036",
+    "count": 1
+   },
+   {
+    "number": "TPSP-UD010",
+    "count": 1
+   },
+   {
+    "number": "TPSP-UD014",
+    "count": 1
+   },
+   {
+    "number": "TPSP-UD018",
+    "count": 1
+   },
+   {
+    "number": "TPSP-UD022",
+    "count": 2
+   },
+   {
+    "number": "花風-043",
+    "count": 1
+   },
+   {
+    "number": "紅魔-056",
+    "count": 1
+   },
+   {
+    "number": "妖々-081",
+    "count": 2
+   }
+  ],
+  "partner": "TPSP-UD015"
+ },
+ "wgp2019_sapporo_7": {
+  "cards": [
+   {
+    "number": "TPSP-UD015",
+    "count": 4
+   },
+   {
+    "number": "TP-022",
+    "count": 2
+   },
+   {
+    "number": "TP-PR006",
+    "count": 4
+   },
+   {
+    "number": "TPSP-015",
+    "count": 2
+   },
+   {
+    "number": "TPSP-UD007",
+    "count": 4
+   },
+   {
+    "number": "TPSP-UD016",
+    "count": 4
+   },
+   {
+    "number": "TPSP-UD019",
+    "count": 2
+   },
+   {
+    "number": "妖々-042",
+    "count": 2
+   },
+   {
+    "number": "妖々-043",
+    "count": 4
+   },
+   {
+    "number": "TP-190",
+    "count": 4
+   },
+   {
+    "number": "TP-235",
+    "count": 2
+   },
+   {
+    "number": "TPSP-UD008",
+    "count": 3
+   },
+   {
+    "number": "TPSP-UD017",
+    "count": 2
+   },
+   {
+    "number": "TPSP-UD020",
+    "count": 4
+   },
+   {
+    "number": "TPSP-UD021",
+    "count": 2
+   },
+   {
+    "number": "TP-201",
+    "count": 1
+   },
+   {
+    "number": "TPSP-UD006",
+    "count": 4
+   },
+   {
+    "number": "TPSP-036",
+    "count": 1
+   },
+   {
+    "number": "TPSP-UD010",
+    "count": 1
+   },
+   {
+    "number": "TPSP-UD014",
+    "count": 1
+   },
+   {
+    "number": "TPSP-UD018",
+    "count": 1
+   },
+   {
+    "number": "TPSP-UD022",
+    "count": 2
+   },
+   {
+    "number": "花風-043",
+    "count": 1
+   },
+   {
+    "number": "紅魔-056",
+    "count": 1
+   },
+   {
+    "number": "妖々-081",
+    "count": 2
+   }
+  ],
+  "partner": "TPSP-UD015"
+ },
+ "wgp2019_sendai_1": {
+  "cards": [
+   {
+    "number": "TPSP-UD015",
+    "count": 4
+   },
+   {
+    "number": "TP-022",
+    "count": 2
+   },
+   {
+    "number": "TP-PR006",
+    "count": 4
+   },
+   {
+    "number": "TPSP-015",
+    "count": 2
+   },
+   {
+    "number": "TPSP-UD007",
+    "count": 4
+   },
+   {
+    "number": "TPSP-UD016",
+    "count": 4
+   },
+   {
+    "number": "TPSP-UD019",
+    "count": 2
+   },
+   {
+    "number": "妖々-042",
+    "count": 2
+   },
+   {
+    "number": "妖々-043",
+    "count": 4
+   },
+   {
+    "number": "TP-190",
+    "count": 4
+   },
+   {
+    "number": "TP-235",
+    "count": 2
+   },
+   {
+    "number": "TPSP-UD008",
+    "count": 3
+   },
+   {
+    "number": "TPSP-UD017",
+    "count": 2
+   },
+   {
+    "number": "TPSP-UD020",
+    "count": 4
+   },
+   {
+    "number": "TPSP-UD021",
+    "count": 2
+   },
+   {
+    "number": "TP-201",
+    "count": 1
+   },
+   {
+    "number": "TPSP-UD006",
+    "count": 4
+   },
+   {
+    "number": "TPSP-036",
+    "count": 1
+   },
+   {
+    "number": "TPSP-UD010",
+    "count": 1
+   },
+   {
+    "number": "TPSP-UD014",
+    "count": 1
+   },
+   {
+    "number": "TPSP-UD018",
+    "count": 1
+   },
+   {
+    "number": "TPSP-UD022",
+    "count": 2
+   },
+   {
+    "number": "花風-043",
+    "count": 1
+   },
+   {
+    "number": "紅魔-056",
+    "count": 1
+   },
+   {
+    "number": "妖々-081",
+    "count": 2
+   }
+  ],
+  "partner": "TPSP-UD015"
+ },
+ "wgp2019_sendai_5": {
+  "cards": [
+   {
+    "number": "TPSP-UD015",
+    "count": 4
+   },
+   {
+    "number": "TP-022",
+    "count": 2
+   },
+   {
+    "number": "TP-PR006",
+    "count": 4
+   },
+   {
+    "number": "TPSP-015",
+    "count": 2
+   },
+   {
+    "number": "TPSP-UD007",
+    "count": 4
+   },
+   {
+    "number": "TPSP-UD016",
+    "count": 4
+   },
+   {
+    "number": "TPSP-UD019",
+    "count": 2
+   },
+   {
+    "number": "妖々-042",
+    "count": 2
+   },
+   {
+    "number": "妖々-043",
+    "count": 4
+   },
+   {
+    "number": "TP-190",
+    "count": 4
+   },
+   {
+    "number": "TP-235",
+    "count": 2
+   },
+   {
+    "number": "TPSP-UD008",
+    "count": 3
+   },
+   {
+    "number": "TPSP-UD017",
+    "count": 2
+   },
+   {
+    "number": "TPSP-UD020",
+    "count": 4
+   },
+   {
+    "number": "TPSP-UD021",
+    "count": 2
+   },
+   {
+    "number": "TP-201",
+    "count": 1
+   },
+   {
+    "number": "TPSP-UD006",
+    "count": 4
+   },
+   {
+    "number": "TPSP-036",
+    "count": 1
+   },
+   {
+    "number": "TPSP-UD010",
+    "count": 1
+   },
+   {
+    "number": "TPSP-UD014",
+    "count": 1
+   },
+   {
+    "number": "TPSP-UD018",
+    "count": 1
+   },
+   {
+    "number": "TPSP-UD022",
+    "count": 2
+   },
+   {
+    "number": "花風-043",
+    "count": 1
+   },
+   {
+    "number": "紅魔-056",
+    "count": 1
+   },
+   {
+    "number": "妖々-081",
+    "count": 2
+   }
+  ],
+  "partner": "TPSP-UD015"
  }
 }
