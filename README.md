@@ -1,0 +1,104 @@
+# ChaosTCG アーカイブ & シミュレータ
+
+サービスを終了したトレーディングカードゲーム「ChaosTCG」のルール・カード・デッキレシピを保存し、
+ブラウザで遊べる一人回しシミュレータとデッキ作成ツールを公開するリポジトリです。
+
+公開URL: https://chaos.freedom-dreamer.workers.dev/
+
+## 構成
+
+```
+chaos-sim/            公開するWebアプリ（Cloudflare Workers の静的アセット）
+  index.html          一人回しシミュレータ
+  deck.html           デッキ作成
+  recipe.html         デッキレシピデータベース
+  neo_standard.html   ネオスタンダード規定（公式ページの保存版）
+  css/                base.css（共通）とページごとのスタイル
+  js/                 common.js（共通処理）とページごとのスクリプト
+  data/
+    card_map.json     カード番号 → 名前・画像・種別・作品ID
+    os_map.json       OS（作品グループ）と混合ルール
+    recipes.json      大会デッキレシピ（2830件）
+data/
+  chaos_cards.db      カード情報の SQLite（tools/cards で取得）
+  chaos_qa.csv        公式Q&A
+docs/
+  rules/              総合ルール・フロアルールなどの Markdown と元PDF（pdf/）
+  dev/                開発時の調査・設計メモ
+tools/                データ作成用の Python スクリプト（アプリの動作には不要）
+  common.py           パスの定義
+  cards/              カード情報の取得（遊々亭）
+  recipes/            デッキレシピの抽出・OCR・検証・統合
+    corrections/      画像を目視で確認した手修正（manual.json）と記録用スクリプト
+shots/                公式サイトのスクリーンショット（recipe/ はレシピ画像の元データ）
+images/               カード画像
+wrangler.toml         デプロイ設定（assets = chaos-sim）
+```
+
+`recipes.json` の `source_img` は GitHub 上の `shots/recipe/` を直接参照しているため、
+`shots/` と `images/` は移動しないでください。
+
+## アプリをローカルで動かす
+
+ビルドは不要です。`chaos-sim/` を静的サーバーで配信します（`file://` では JSON を読み込めません）。
+
+```bash
+cd chaos-sim && python3 -m http.server 8000
+```
+
+http://localhost:8000/ を開きます。デッキと手修正はブラウザの localStorage に保存されます。
+
+## デプロイ
+
+```bash
+npx wrangler deploy
+```
+
+## デッキレシピのデータ
+
+`chaos-sim/data/recipes.json` が正です。1件の形は次のとおりです。
+
+```json
+{"id": "wgp2017_hakata_4", "year": 2017, "event_type": "WGP", "location": "博多", "rank": 4,
+ "partner": "RE-001", "cards": [{"number": "RE-001", "count": 4}, ...], "total": 60,
+ "source_file": "-recipe-wgp2017_hakata.png", "source_img": "https://raw.githubusercontent.com/..."}
+```
+
+### 検証
+
+```bash
+python3 tools/recipes/validate_recipes.py
+```
+
+60枚・パートナーあり・番号が `card_map.json` にある・1〜4枚・重複行なし、を確認します。
+元のページ自体が60枚でないレシピ（56〜59枚、枚数制限のないカードなど）もそのまま収録しているため、
+すべてがOKになるわけではありません。
+
+### 1件だけ直す
+
+画像を見て正しい内容を `manual.json` に記録します。
+
+```bash
+python3 tools/recipes/corrections/add.py wgp2017_hakata_4 "RE-001x4 RE-002x4 ..." --note "理由"
+python3 tools/recipes/corrections/add.py list_newcomer_1 --drop --note "デッキではないページ"
+```
+
+記録した修正は、次の統合で `recipes.json` に反映されます。
+
+### 全体を作り直す（統合パイプライン）
+
+中間生成物は `tools/out/` と `tools/cache/` に出力されます（git 管理外）。
+
+```bash
+python3 tools/recipes/ocr_recipes.py run          # shots/recipe の画像を OCR（Tesseract が必要）
+python3 tools/recipes/fix_html_shift.py           # HTML由来レシピの行ずれを修正
+python3 tools/recipes/merge_recipes.py            # 統合してレポートを tools/out/merge_report.md に出力
+python3 tools/recipes/merge_recipes.py --apply    # recipes.json を上書き
+```
+
+優先順位は 手修正 > HTML > OCR です。
+
+## 依存
+
+- アプリ: なし（素の HTML / CSS / JavaScript）
+- tools: Python 3、Pillow、numpy、Tesseract（OCR）、requests・BeautifulSoup（取得系）
