@@ -29,7 +29,11 @@ else:
     cards = []
     for tok in a.cards.split():
         num, cnt = tok.rsplit("x", 1)
-        num = num.upper()
+        num = num.upper().replace("_", " ")
+        if num not in cm:
+            dual = [k for k in cm if k.startswith(num + " ") or k.endswith(" " + num)]
+            if len(dual) == 1:
+                num = dual[0]
         if num not in cm:
             print(f"  WARNING: {num} は card_map に無い")
         cards.append({"number": num, "count": int(cnt)})
