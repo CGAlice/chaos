@@ -54083,5 +54083,473 @@
    }
   ],
   "partner": "TPSP-UD015"
+ },
+ "list_newcomer_1": {
+  "drop": true,
+  "note": "list_newcomer is a link index page, not a deck table"
+ },
+ "list_newcomer_2": {
+  "drop": true,
+  "note": "list_newcomer is a link index page, not a deck table"
+ },
+ "list_newcomer_3": {
+  "drop": true,
+  "note": "list_newcomer is a link index page, not a deck table"
+ },
+ "list_newcomer_4": {
+  "drop": true,
+  "note": "list_newcomer is a link index page, not a deck table"
+ },
+ "list_newcomer_5": {
+  "drop": true,
+  "note": "list_newcomer is a link index page, not a deck table"
+ },
+ "list_newcomer_6": {
+  "drop": true,
+  "note": "list_newcomer is a link index page, not a deck table"
+ },
+ "recipe_mlte_12_1": {
+  "drop": true,
+  "note": "source screenshot is a 503 error page"
+ },
+ "wgp2017_hakata_4": {
+  "cards": [
+   {
+    "number": "RE-001",
+    "count": 4
+   },
+   {
+    "number": "RE-002",
+    "count": 4
+   },
+   {
+    "number": "RE-006",
+    "count": 4
+   },
+   {
+    "number": "RE-010",
+    "count": 4
+   },
+   {
+    "number": "RE-025",
+    "count": 3
+   },
+   {
+    "number": "RE-027",
+    "count": 3
+   },
+   {
+    "number": "RE-029",
+    "count": 4
+   },
+   {
+    "number": "RE-032",
+    "count": 4
+   },
+   {
+    "number": "RE-045",
+    "count": 4
+   },
+   {
+    "number": "RE-066",
+    "count": 2
+   },
+   {
+    "number": "RE-068",
+    "count": 1
+   },
+   {
+    "number": "RE-074",
+    "count": 2
+   },
+   {
+    "number": "RE-079",
+    "count": 2
+   },
+   {
+    "number": "RE-082",
+    "count": 1
+   },
+   {
+    "number": "RE-085",
+    "count": 4
+   },
+   {
+    "number": "RE-087",
+    "count": 2
+   },
+   {
+    "number": "RE-PR001",
+    "count": 2
+   },
+   {
+    "number": "RE-046",
+    "count": 3
+   },
+   {
+    "number": "RE-058",
+    "count": 1
+   },
+   {
+    "number": "RE-062",
+    "count": 2
+   },
+   {
+    "number": "RE-064",
+    "count": 1
+   },
+   {
+    "number": "RE-065",
+    "count": 3
+   }
+  ],
+  "partner": "RE-001",
+  "note": "read from page tiles 02-03 (Re:CREATORS, 4位)"
+ },
+ "recipe_wgp2014_tokyo_4": {
+  "cards": [
+   {
+    "number": "PT-001",
+    "count": 4
+   },
+   {
+    "number": "PT-006",
+    "count": 4
+   },
+   {
+    "number": "PT-007",
+    "count": 2
+   },
+   {
+    "number": "PT-009",
+    "count": 3
+   },
+   {
+    "number": "PT-013",
+    "count": 4
+   },
+   {
+    "number": "PT-017",
+    "count": 3
+   },
+   {
+    "number": "PT-020",
+    "count": 4
+   },
+   {
+    "number": "PT-054",
+    "count": 3
+   },
+   {
+    "number": "PT-T05",
+    "count": 3
+   },
+   {
+    "number": "PT-039",
+    "count": 1
+   },
+   {
+    "number": "PT-040",
+    "count": 1
+   },
+   {
+    "number": "PT-041",
+    "count": 1
+   },
+   {
+    "number": "PT-043",
+    "count": 3
+   },
+   {
+    "number": "PT-044",
+    "count": 3
+   },
+   {
+    "number": "PT-091",
+    "count": 3
+   },
+   {
+    "number": "PT-094",
+    "count": 1
+   },
+   {
+    "number": "PT-096",
+    "count": 1
+   },
+   {
+    "number": "PT-T09",
+    "count": 2
+   },
+   {
+    "number": "PT-097",
+    "count": 4
+   },
+   {
+    "number": "PT-026",
+    "count": 4
+   },
+   {
+    "number": "PT-027",
+    "count": 1
+   },
+   {
+    "number": "PT-036",
+    "count": 1
+   },
+   {
+    "number": "PT-074",
+    "count": 1
+   },
+   {
+    "number": "PT-T18",
+    "count": 3
+   }
+  ],
+  "partner": "PT-001",
+  "note": "read from page tiles 02-03 (ぱれっと, アルミ)"
+ },
+ "recipe_wgp2011_to_4": {
+  "cards": [
+   {
+    "number": "NP-251",
+    "count": 4
+   },
+   {
+    "number": "NP-179",
+    "count": 4
+   },
+   {
+    "number": "NP-185",
+    "count": 1
+   },
+   {
+    "number": "NP-186",
+    "count": 1
+   },
+   {
+    "number": "NP-245",
+    "count": 3
+   },
+   {
+    "number": "NP-254",
+    "count": 3
+   },
+   {
+    "number": "NP-258",
+    "count": 4
+   },
+   {
+    "number": "NP-264",
+    "count": 3
+   },
+   {
+    "number": "NP-265",
+    "count": 4
+   },
+   {
+    "number": "NP-346",
+    "count": 1
+   },
+   {
+    "number": "PR-147",
+    "count": 4
+   },
+   {
+    "number": "NP-028",
+    "count": 2
+   },
+   {
+    "number": "NP-286",
+    "count": 1
+   },
+   {
+    "number": "NP-287",
+    "count": 3
+   },
+   {
+    "number": "NP-293",
+    "count": 1
+   },
+   {
+    "number": "NP-295",
+    "count": 1
+   },
+   {
+    "number": "NP-297",
+    "count": 1
+   },
+   {
+    "number": "NP-368",
+    "count": 1
+   },
+   {
+    "number": "NP-375",
+    "count": 1
+   },
+   {
+    "number": "NP-301",
+    "count": 4
+   },
+   {
+    "number": "NP-379",
+    "count": 3
+   },
+   {
+    "number": "NP-270",
+    "count": 1
+   },
+   {
+    "number": "NP-273",
+    "count": 1
+   },
+   {
+    "number": "NP-274",
+    "count": 3
+   },
+   {
+    "number": "NP-281",
+    "count": 3
+   },
+   {
+    "number": "NP-283",
+    "count": 2
+   }
+  ],
+  "partner": "NP-251",
+  "note": "read from page tiles 03-04 (助手って言うな, まきさ)"
+ },
+ "recipe_wgp2011_yo_5": {
+  "cards": [
+   {
+    "number": "RIO-001",
+    "count": 4
+   },
+   {
+    "number": "RIO-005",
+    "count": 1
+   },
+   {
+    "number": "RIO-014",
+    "count": 3
+   },
+   {
+    "number": "RIO-015",
+    "count": 2
+   },
+   {
+    "number": "RIO-017",
+    "count": 1
+   },
+   {
+    "number": "RIO-020",
+    "count": 2
+   },
+   {
+    "number": "RIO-021",
+    "count": 1
+   },
+   {
+    "number": "RIO-024",
+    "count": 1
+   },
+   {
+    "number": "RIO-030",
+    "count": 3
+   },
+   {
+    "number": "RIO-046",
+    "count": 1
+   },
+   {
+    "number": "RIO-048",
+    "count": 2
+   },
+   {
+    "number": "RIO-047",
+    "count": 1
+   },
+   {
+    "number": "RIO-050",
+    "count": 1
+   },
+   {
+    "number": "RIO-T03",
+    "count": 3
+   },
+   {
+    "number": "RIO-T07",
+    "count": 3
+   },
+   {
+    "number": "RIO-T09",
+    "count": 1
+   },
+   {
+    "number": "RIO-074",
+    "count": 3
+   },
+   {
+    "number": "RIO-081",
+    "count": 2
+   },
+   {
+    "number": "RIO-082",
+    "count": 1
+   },
+   {
+    "number": "RIO-090",
+    "count": 1
+   },
+   {
+    "number": "RIO-T10",
+    "count": 4
+   },
+   {
+    "number": "RIO-T11",
+    "count": 1
+   },
+   {
+    "number": "RIO-T13",
+    "count": 2
+   },
+   {
+    "number": "RIO-091",
+    "count": 4
+   },
+   {
+    "number": "RIO-T16",
+    "count": 2
+   },
+   {
+    "number": "RIO-065",
+    "count": 1
+   },
+   {
+    "number": "RIO-066",
+    "count": 3
+   },
+   {
+    "number": "RIO-070",
+    "count": 1
+   },
+   {
+    "number": "RIO-072",
+    "count": 1
+   },
+   {
+    "number": "RIO-T18",
+    "count": 1
+   },
+   {
+    "number": "RIO-T19",
+    "count": 2
+   },
+   {
+    "number": "RIO-T20",
+    "count": 1
+   }
+  ],
+  "partner": "RIO-001",
+  "note": "read from page tiles 04-05 (Rio title cup)"
  }
 }
