@@ -37,7 +37,8 @@ def overlap(a, b):
 
 
 def crop_deck(im: Image.Image, reg: dict) -> Image.Image:
-    y0, y1, nx0 = reg["y0"], reg["y1"], max(0, reg["nx0"])
+    y0, nx0 = reg["y0"], max(0, reg["nx0"])
+    y1 = min(im.height, reg["y1"] + 220)  # 最後の行の取りこぼしに備えて下に広げる
     parts = [im.crop((nx0, y0, nx0 + 230, y1))]
     if reg.get("count_col"):
         cc = reg["count_col"]
@@ -66,7 +67,7 @@ def work(args):
             out = os.path.join(CROPS, f"{r['id']}.png".replace("/", "_"))
             crop_deck(im, decks[j]["region"]).save(out)
             items.append({"id": r["id"], "page": page, "crop": os.path.relpath(out, HERE),
-                          "ocr": decks[j]["cards"], "reason": r["needs_review"]})
+                          "ocr": decks[j]["cards"], "reason": r["needs_review"], "region": decks[j]["region"]})
         else:
             items.append({"id": r["id"], "page": page, "crop": None, "ocr": r["cards"], "reason": r["needs_review"]})
     # デッキ位置がわからないものがあればページ全体を分割保存

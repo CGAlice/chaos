@@ -96,6 +96,10 @@ def main(apply: bool):
                     r["needs_review"] = "both_invalid"
                     stats["both_invalid"] += 1
             else:
+                if old_issues and r["method"] == "image_ocr" and decks:
+                    # 旧OCRの断片的なレコード。同じページの実際のデッキは新OCRで取れているので除外
+                    stats["dropped_old_ocr_fragment"] += 1
+                    continue
                 stats["kept_old_valid" if not old_issues else "unmatched_invalid"] += 1
                 if old_issues:
                     r["needs_review"] = "no_ocr_match"
