@@ -60,9 +60,19 @@ def _runs(mask: np.ndarray, axis: int, length: int) -> np.ndarray:
     return out if axis == 1 else out.T
 
 
+def _background(g: np.ndarray, block: int = 48) -> np.ndarray:
+    """ブロックごとの明るさの最頻的な値（75パーセンタイル）を背景とみなす。濃い色の背景のページ対策。"""
+    h, w = g.shape
+    H, W = -(-h // block) * block, -(-w // block) * block
+    pad = np.pad(g, ((0, H - h), (0, W - w)), mode="edge").astype(np.int16)
+    blocks = pad.reshape(H // block, block, W // block, block).transpose(0, 2, 1, 3).reshape(H // block, W // block, -1)
+    bg = np.percentile(blocks, 75, axis=2).astype(np.int16)
+    return np.repeat(np.repeat(bg, block, 0), block, 1)[:h, :w]
+
+
 def preprocess(path: str) -> np.ndarray:
     g = np.array(Image.open(path).convert("L"))
-    ink = g < DARK
+    ink = g < np.minimum(DARK, _background(g) - 30)
     lines = _runs(ink, 1, HLINE) | _runs(ink, 0, VLINE)
     return ink & ~lines
 
@@ -114,7 +124,7 @@ def page_words(ink: np.ndarray) -> list[dict]:
 # ---------------------------------------------------------------------------
 
 _CONFUSE = {"O": "0", "0": "O", "I": "1", "1": "I", "L": "1", "Z": "2", "2": "Z",
-            "S": "5", "5": "S", "B": "8", "8": "B", "D": "0", "Q": "0", "G": "6", "6": "G"}
+            "S": "5", "5": "S", "B": "8", "8": "B", "D": "0", "Q": "0", "G": "6", "6": "G", "F": "7", "T": "7"}
 _PREFIXES = {k.split("-")[0] for k in CARD_MAP if "-" in k}
 _BY_SHAPE: dict[str, list[str]] = {}
 for _k in CARD_MAP:
@@ -264,7 +274,12 @@ def _strip_words(ink: np.ndarray, y0: int, y1: int, x0: int, x1: int, whitelist:
                  lang: str = "eng", psm: str = "6") -> list[dict]:
     """ink の矩形を切り出して Tesseract で読み、ページ座標の単語リストを返す。"""
     crop = ink[y0:y1, max(0, x0):x1]
-    img = Image.fromarray(np.where(crop, 0, 255).astype("uint8"))
+    if crop.dtype == bool:
+        img = Image.fromarray(np.where(crop, 0, 255).astype("uint8"))
+    else:  # 濃淡画像: 背景を白・文字を黒に引き伸ばす
+        c = crop.astype(float)
+        lo, hi = np.percentile(c, 2), np.percentile(c, 80)
+        img = Image.fromarray((np.clip((c - lo) / max(1.0, hi - lo), 0, 1) * 255).astype("uint8"))
     img = img.resize((img.width * 3, img.height * 3), Image.LANCZOS)
     with tempfile.NamedTemporaryFile(suffix=".png") as tmp:
         img.save(tmp.name)
@@ -286,7 +301,8 @@ def _strip_words(ink: np.ndarray, y0: int, y1: int, x0: int, x1: int, whitelist:
 CARDNO_CHARS = "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789-/()"
 
 
-def reread_deck(ink: np.ndarray, deck: list[dict], count_col: float | None) -> list[dict]:
+def reread_deck(ink: np.ndarray, deck: list[dict], count_col: float | None,
+                gray: np.ndarray | None = None) -> list[dict]:
     """番号列と枚数列だけを切り出して読み直す（色付き背景・カード名に邪魔されない）。"""
     y0 = max(0, min(r["y"] for r in deck) - 40)
     y1 = min(ink.shape[0], max(r["y"] for r in deck) + 40)
@@ -307,8 +323,14 @@ def reread_deck(ink: np.ndarray, deck: list[dict], count_col: float | None) -> l
         dedup.append(n)
     counts = []
     if count_col is not None:
-        cw = _strip_words(ink, y0, y1, int(count_col) - 25, int(count_col) + 40, "0123456789")
-        counts = [(w["y"] + w["h"] / 2, int(w["text"])) for w in cw if w["text"].isdigit() and len(w["text"]) == 1]
+        counts = []
+        for src in ([ink] + ([gray] if gray is not None else [])):
+            cw = _strip_words(src, y0, y1, int(count_col) - 25, int(count_col) + 40, "0123456789")
+            got = [(w["y"] + w["h"] / 2, int(w["text"])) for w in cw if w["text"].isdigit() and len(w["text"]) == 1]
+            if len(got) > len(counts):
+                counts = got
+            if len(counts) >= len(dedup):
+                break
     rows = []
     for n in dedup:
         near = [c for yc, c in counts if abs(yc - n["yc"]) < 9]
@@ -357,8 +379,25 @@ def _deck_record(rows: list[dict]) -> dict:
     return {"cards": cards, "partner": partner, "total": sum(c["count"] for c in cards)}
 
 
+def _guess_count_col(ink: np.ndarray, deck: list[dict]) -> float | None:
+    """枚数がOCRで拾えなかったとき、カード行の右端にある文字の塊の位置を枚数列とみなす。"""
+    x0 = int(np.median([r["x"] for r in deck])) + 250
+    band = np.zeros(ink.shape[1], dtype=int)
+    for r in deck:
+        band += ink[r["y"]:r["y"] + 16].sum(0)
+    xs = np.where(band[x0:] > len(deck))[0]
+    if not len(xs):
+        return None
+    right = xs[-1]
+    left = right
+    while left - 1 in xs:
+        left -= 1
+    return float(x0 + left)
+
+
 def read_image(path: str) -> list[dict]:
     ink = preprocess(path)
+    gray = np.array(Image.open(path).convert("L"))
     rows = extract_rows(page_words(ink))
     # 枚数列の位置: 1桁の数字が最も多く集まる x
     xs = [r["count_x"] for r in rows if r["count"] and 1 <= r["count"] <= 4]
@@ -373,7 +412,9 @@ def read_image(path: str) -> list[dict]:
             continue
         dxs = [r["count_x"] for r in deck if r["count"]]
         col = float(np.median(dxs)) if len(dxs) >= 5 else count_col
-        second = _deck_record(reread_deck(ink, deck, col))
+        if col is None:
+            col = _guess_count_col(ink, deck)
+        second = _deck_record(reread_deck(ink, deck, col, gray))
         second["pass"] = 2
         # 検証NGの数が少ない方を採用
         out.append(second if len(validate(second, CARD_MAP)) <= len(validate(first, CARD_MAP)) else first)
