@@ -189,8 +189,11 @@ def main(apply: bool):
         json.dump(out, f, ensure_ascii=False, indent=1)
     print("\n".join(lines[:12 + len(stats)]))
     if apply:
+        keep = ("id", "source_file", "source_url", "year", "event_type", "location",
+                "rank", "partner", "cards", "total", "source_img")
+        slim = [{k: r[k] for k in keep if k in r} for r in out]
         with open(RECIPES, "w", encoding="utf-8") as f:
-            json.dump(out, f, ensure_ascii=False, separators=(",", ":"))
+            json.dump(slim, f, ensure_ascii=False, separators=(",", ":"))
         print(f"上書き: {RECIPES}")
 
 
