@@ -125,7 +125,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 5598,
+   "y1": 6548,
+   "nx0": 288,
+   "count_col": 927
+  }
  },
  {
   "id": "2019_akita_3",
@@ -301,7 +307,13 @@
     "count": 1
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 1914,
+   "y1": 2809,
+   "nx0": 287,
+   "count_col": 928
+  }
  },
  {
   "id": "2019_kagoshima_3",
@@ -397,7 +409,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 3052,
+   "y1": 3829,
+   "nx0": 288,
+   "count_col": 927
+  }
  },
  {
   "id": "2019_kyoto_ocr4",
@@ -521,7 +539,13 @@
     "count": 1
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 843,
+   "y1": 1736,
+   "nx0": 287,
+   "count_col": 928
+  }
  },
  {
   "id": "2019_nagoya_ocr10",
@@ -637,7 +661,13 @@
     "count": 1
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 1139,
+   "y1": 2058,
+   "nx0": 287,
+   "count_col": 928
+  }
  },
  {
   "id": "2019_osaka_ocr10",
@@ -753,7 +783,13 @@
     "count": 1
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 8898,
+   "y1": 9791,
+   "nx0": 287,
+   "count_col": 928
+  }
  },
  {
   "id": "2019_osaka_b_3",
@@ -853,7 +889,13 @@
     "count": 4
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 3269,
+   "y1": 4002,
+   "nx0": 288,
+   "count_col": 927
+  }
  },
  {
   "id": "2019_osaka_b_5",
@@ -949,7 +991,13 @@
     "count": 1
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 4231,
+   "y1": 4965,
+   "nx0": 288,
+   "count_col": 927
+  }
  },
  {
   "id": "2019_osaka_b_6",
@@ -1025,7 +1073,13 @@
     "count": 4
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 5330,
+   "y1": 5901,
+   "nx0": 288,
+   "count_col": 927
+  }
  },
  {
   "id": "2019_osaka_b_9",
@@ -1229,7 +1283,13 @@
     "count": 1
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 1041,
+   "y1": 1960,
+   "nx0": 287,
+   "count_col": 928
+  }
  },
  {
   "id": "2019_tokyo_b_ocr7",
@@ -1329,7 +1389,13 @@
     "count": 2
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 2491,
+   "y1": 3196,
+   "nx0": 287,
+   "count_col": 928
+  }
  },
  {
   "id": "2019_tokyo_b_ocr8",
@@ -1453,7 +1519,13 @@
     "count": 2
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 5368,
+   "y1": 6333,
+   "nx0": 287,
+   "count_col": 928
+  }
  },
  {
   "id": "2019_tokyo_b_ocr9",
@@ -1573,7 +1645,13 @@
     "count": 1
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 7634,
+   "y1": 8580,
+   "nx0": 287,
+   "count_col": 928
+  }
  },
  {
   "id": "aho03_1",
@@ -1665,7 +1743,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 2291,
+   "y1": 2922,
+   "nx0": 410,
+   "count_col": 1055
+  }
  },
  {
   "id": "aho04_1",
@@ -1893,7 +1977,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1660,
+   "y1": 2344,
+   "nx0": 2,
+   "count_col": 1197
+  }
  },
  {
   "id": "arp_02_1",
@@ -1989,7 +2079,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 2387,
+   "y1": 3043,
+   "nx0": 410,
+   "count_col": 1057
+  }
  },
  {
   "id": "arp_03_1",
@@ -2081,7 +2177,13 @@
     "count": 0
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1807,
+   "y1": 2471,
+   "nx0": 2,
+   "count_col": 533
+  }
  },
  {
   "id": "arp_04_1",
@@ -2425,7 +2527,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 2232,
+   "y1": 2888,
+   "nx0": 410,
+   "count_col": 1061
+  }
  },
  {
   "id": "arp_08_1",
@@ -2641,7 +2749,13 @@
     "count": 0
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1498,
+   "y1": 2129,
+   "nx0": 2,
+   "count_col": 859
+  }
  },
  {
   "id": "bcf2018_hakata_ocr12",
@@ -2745,7 +2859,13 @@
     "count": 2
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 13648,
+   "y1": 14435,
+   "nx0": 287,
+   "count_col": 928
+  }
  },
  {
   "id": "bcf2018_nagoya_1",
@@ -2841,7 +2961,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1182,
+   "y1": 1964,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "bcf2018_nagoya_5",
@@ -2929,7 +3055,13 @@
     "count": 3
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 5552,
+   "y1": 6282,
+   "nx0": 286,
+   "count_col": 925
+  }
  },
  {
   "id": "bcf2018_nagoya_ocr12",
@@ -2997,7 +3129,13 @@
     "count": 2
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 13762,
+   "y1": 14303,
+   "nx0": 287,
+   "count_col": 928
+  }
  },
  {
   "id": "bcf2018_osaka_3",
@@ -3097,7 +3235,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 3472,
+   "y1": 4296,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "bcf2018_osaka_ocr12",
@@ -3217,7 +3361,13 @@
     "count": 2
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 13413,
+   "y1": 14279,
+   "nx0": 287,
+   "count_col": 928
+  }
  },
  {
   "id": "bcf2018_sapporo_3",
@@ -3313,7 +3463,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 3418,
+   "y1": 4183,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "bcf2018_sapporo_ocr12",
@@ -3409,7 +3565,13 @@
     "count": 0
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 13598,
+   "y1": 14355,
+   "nx0": 287,
+   "count_col": 927
+  }
  },
  {
   "id": "bcf2018_sendai_3",
@@ -3537,7 +3699,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 3424,
+   "y1": 4352,
+   "nx0": 288,
+   "count_col": 927
+  }
  },
  {
   "id": "bcf2018_sendai_5",
@@ -3629,7 +3797,13 @@
     "count": 3
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 5717,
+   "y1": 6419,
+   "nx0": 286,
+   "count_col": 925
+  }
  },
  {
   "id": "bcf2018_tokyo_5",
@@ -3725,7 +3899,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 5761,
+   "y1": 6490,
+   "nx0": 286,
+   "count_col": 925
+  }
  },
  {
   "id": "bcf2018_tokyo_ocr12",
@@ -3829,7 +4009,13 @@
     "count": 2
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 13431,
+   "y1": 14242,
+   "nx0": 287,
+   "count_col": 927
+  }
  },
  {
   "id": "bcf2019_hakata_ocr8",
@@ -3941,7 +4127,13 @@
     "count": 1
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 3427,
+   "y1": 4211,
+   "nx0": 287,
+   "count_col": 926
+  }
  },
  {
   "id": "bcf2019_hakata_ocr9",
@@ -4033,7 +4225,13 @@
     "count": 1
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 10158,
+   "y1": 10915,
+   "nx0": 287,
+   "count_col": 928
+  }
  },
  {
   "id": "bcf2019_nagoya_ocr9",
@@ -4137,7 +4335,13 @@
     "count": 1
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 10247,
+   "y1": 11085,
+   "nx0": 287,
+   "count_col": 928
+  }
  },
  {
   "id": "bcf2019_osaka_ocr9",
@@ -4241,7 +4445,13 @@
     "count": 1
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 9934,
+   "y1": 10772,
+   "nx0": 287,
+   "count_col": 928
+  }
  },
  {
   "id": "bcf2019_sapporo_ocr9",
@@ -4337,7 +4547,13 @@
     "count": 1
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 10105,
+   "y1": 10889,
+   "nx0": 287,
+   "count_col": 928
+  }
  },
  {
   "id": "bcf2019_senda_3",
@@ -4433,7 +4649,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 3324,
+   "y1": 4135,
+   "nx0": 287,
+   "count_col": 928
+  }
  },
  {
   "id": "bcf2019_senda_9",
@@ -4541,7 +4763,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 10200,
+   "y1": 11013,
+   "nx0": 287,
+   "count_col": 926
+  }
  },
  {
   "id": "bcf2019_senda_10",
@@ -4677,7 +4905,13 @@
     "count": 1
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 9139,
+   "y1": 9850,
+   "nx0": 1,
+   "count_col": 1201
+  }
  },
  {
   "id": "bcf2019_tokyo_9",
@@ -4769,7 +5003,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 10031,
+   "y1": 10788,
+   "nx0": 287,
+   "count_col": 928
+  }
  },
  {
   "id": "bcf2019_tokyo_10",
@@ -5361,7 +5601,13 @@
     "count": 1
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 17247,
+   "y1": 18061,
+   "nx0": 288,
+   "count_col": 925
+  }
  },
  {
   "id": "chaosfes2016_20",
@@ -5477,7 +5723,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 20507,
+   "y1": 21373,
+   "nx0": 287,
+   "count_col": 928
+  }
  },
  {
   "id": "chaosfes2016_21",
@@ -5673,7 +5925,13 @@
     "count": 3
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 12777,
+   "y1": 13537,
+   "nx0": 288,
+   "count_col": 925
+  }
  },
  {
   "id": "chara1-oct-2017_2",
@@ -5769,7 +6027,13 @@
     "count": 3
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1996,
+   "y1": 2724,
+   "nx0": 286,
+   "count_col": 925
+  }
  },
  {
   "id": "chara_expo_2015_3",
@@ -5897,7 +6161,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 2993,
+   "y1": 3942,
+   "nx0": 288,
+   "count_col": 925
+  }
  },
  {
   "id": "dc304_1",
@@ -6249,7 +6519,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1939,
+   "y1": 2619,
+   "nx0": 411,
+   "count_col": 1062
+  }
  },
  {
   "id": "ge_03_1",
@@ -6989,7 +7265,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 2957,
+   "y1": 3792,
+   "nx0": 416,
+   "count_col": 1053
+  }
  },
  {
   "id": "godo06_1",
@@ -7453,7 +7735,13 @@
     "count": 0
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1617,
+   "y1": 2378,
+   "nx0": 2,
+   "count_col": 485
+  }
  },
  {
   "id": "is_eb_03_1",
@@ -7529,7 +7817,13 @@
     "count": 4
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 2315,
+   "y1": 2846,
+   "nx0": 415,
+   "count_col": 1062
+  }
  },
  {
   "id": "is_eb_05_1",
@@ -7617,7 +7911,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1581,
+   "y1": 2221,
+   "nx0": 2,
+   "count_col": 469
+  }
  },
  {
   "id": "kf01_1",
@@ -7729,7 +8029,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1340,
+   "y1": 2070,
+   "nx0": 2,
+   "count_col": 1192
+  }
  },
  {
   "id": "kf02_1",
@@ -8785,7 +9091,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1776,
+   "y1": 2406,
+   "nx0": 411,
+   "count_col": 1056
+  }
  },
  {
   "id": "los02_1",
@@ -9113,7 +9425,13 @@
     "count": 4
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1831,
+   "y1": 2461,
+   "nx0": 411,
+   "count_col": 1058
+  }
  },
  {
   "id": "los_eb_02_1",
@@ -10541,7 +10859,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 775,
+   "y1": 1463,
+   "nx0": 2,
+   "count_col": 1188
+  }
  },
  {
   "id": "ns_01_1",
@@ -10765,7 +11089,13 @@
     "count": 0
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1496,
+   "y1": 2162,
+   "nx0": 2,
+   "count_col": 846
+  }
  },
  {
   "id": "ns_04_1",
@@ -11081,7 +11411,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1539,
+   "y1": 2150,
+   "nx0": 2,
+   "count_col": 454
+  }
  },
  {
   "id": "pla_memo_05_1",
@@ -11565,7 +11901,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1975,
+   "y1": 2699,
+   "nx0": 416,
+   "count_col": 1055
+  }
  },
  {
   "id": "re04_1",
@@ -11653,7 +11995,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1926,
+   "y1": 2622,
+   "nx0": 416,
+   "count_col": 1055
+  }
  },
  {
   "id": "recipe_2016_ocr4",
@@ -11749,7 +12097,13 @@
     "count": 2
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 1980,
+   "y1": 2741,
+   "nx0": 287,
+   "count_col": 928
+  }
  },
  {
   "id": "recipe_2017_2",
@@ -11853,7 +12207,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 2038,
+   "y1": 2825,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_2018_ocr4",
@@ -11953,7 +12313,13 @@
     "count": 1
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 2005,
+   "y1": 2817,
+   "nx0": 287,
+   "count_col": 928
+  }
  },
  {
   "id": "recipe_2019_1",
@@ -12029,7 +12395,13 @@
     "count": 4
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 2150,
+   "y1": 2721,
+   "nx0": 288,
+   "count_col": 927
+  }
  },
  {
   "id": "recipe_2019_ocr3",
@@ -12137,7 +12509,13 @@
     "count": 1
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 2950,
+   "y1": 3842,
+   "nx0": 287,
+   "count_col": 928
+  }
  },
  {
   "id": "recipe_5th_osaka_12",
@@ -12245,7 +12623,13 @@
     "count": 3
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 14147,
+   "y1": 15004,
+   "nx0": 288,
+   "count_col": 928
+  }
  },
  {
   "id": "recipe_5th_osaka_ocr22",
@@ -12325,7 +12709,13 @@
     "count": 3
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 15496,
+   "y1": 16268,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_5th_tokyo_13",
@@ -12437,7 +12827,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 15417,
+   "y1": 16285,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_5th_tokyo_ocr29",
@@ -12481,7 +12877,13 @@
     "count": 4
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 16583,
+   "y1": 16943,
+   "nx0": 297,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_5th_tokyo_ocr30",
@@ -12529,7 +12931,13 @@
     "count": 2
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 16998,
+   "y1": 17457,
+   "nx0": 297,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_ab_01_1",
@@ -12629,7 +13037,13 @@
     "count": 0
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1564,
+   "y1": 2275,
+   "nx0": 2,
+   "count_col": 600
+  }
  },
  {
   "id": "recipe_ab_02_1",
@@ -13021,7 +13435,13 @@
     "count": 0
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1559,
+   "y1": 2339,
+   "nx0": 2,
+   "count_col": 491
+  }
  },
  {
   "id": "recipe_ab_05_1",
@@ -13129,7 +13549,13 @@
     "count": 0
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1504,
+   "y1": 2233,
+   "nx0": 2,
+   "count_col": 911
+  }
  },
  {
   "id": "recipe_ab_06_1",
@@ -13221,7 +13647,13 @@
     "count": 0
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1646,
+   "y1": 2302,
+   "nx0": 2,
+   "count_col": 503
+  }
  },
  {
   "id": "recipe_ab_07_1",
@@ -13313,7 +13745,13 @@
     "count": 0
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1648,
+   "y1": 2303,
+   "nx0": 2,
+   "count_col": 550
+  }
  },
  {
   "id": "recipe_and_01_1",
@@ -13397,7 +13835,13 @@
     "count": 0
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1316,
+   "y1": 2058,
+   "nx0": 20,
+   "count_col": 1187
+  }
  },
  {
   "id": "recipe_and_04_1",
@@ -13489,7 +13933,13 @@
     "count": 0
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1337,
+   "y1": 2141,
+   "nx0": 20,
+   "count_col": 1187
+  }
  },
  {
   "id": "recipe_and_06_1",
@@ -13585,7 +14035,13 @@
     "count": 0
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1316,
+   "y1": 2146,
+   "nx0": 20,
+   "count_col": 1187
+  }
  },
  {
   "id": "recipe_and_07_1",
@@ -13673,7 +14129,13 @@
     "count": 0
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1337,
+   "y1": 2110,
+   "nx0": 20,
+   "count_col": 1187
+  }
  },
  {
   "id": "recipe_and_08_1",
@@ -13761,7 +14223,13 @@
     "count": 0
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1280,
+   "y1": 2047,
+   "nx0": 20,
+   "count_col": 1187
+  }
  },
  {
   "id": "recipe_aokana01_1",
@@ -14753,7 +15221,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 2116,
+   "y1": 2723,
+   "nx0": 415,
+   "count_col": 1054
+  }
  },
  {
   "id": "recipe_aria01_1",
@@ -14977,7 +15451,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 2089,
+   "y1": 2897,
+   "nx0": 416,
+   "count_col": 1053
+  }
  },
  {
   "id": "recipe_aria06_1",
@@ -15193,7 +15673,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1556,
+   "y1": 2508,
+   "nx0": 425,
+   "count_col": 1048
+  }
  },
  {
   "id": "recipe_au200_05_1",
@@ -15277,7 +15763,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1233,
+   "y1": 1974,
+   "nx0": 20,
+   "count_col": 1187
+  }
  },
  {
   "id": "recipe_au200_06_1",
@@ -15369,7 +15861,13 @@
     "count": 0
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1212,
+   "y1": 2015,
+   "nx0": 20,
+   "count_col": 1187
+  }
  },
  {
   "id": "recipe_bcf2009_ha_2",
@@ -15449,7 +15947,13 @@
     "count": 3
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1994,
+   "y1": 2759,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2009_ha_3",
@@ -15541,7 +16045,13 @@
     "count": 4
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 3058,
+   "y1": 3932,
+   "nx0": 297,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2009_na_2",
@@ -15621,7 +16131,13 @@
     "count": 4
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 2345,
+   "y1": 3110,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2009_na_3",
@@ -15705,7 +16221,13 @@
     "count": 3
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 3450,
+   "y1": 4249,
+   "nx0": 297,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2009_oo_2",
@@ -15793,7 +16315,13 @@
     "count": 4
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1998,
+   "y1": 2831,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2009_oo_3",
@@ -15889,7 +16417,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 3130,
+   "y1": 4038,
+   "nx0": 297,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2009_sa_1",
@@ -15973,7 +16507,13 @@
     "count": 3
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 866,
+   "y1": 1665,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2009_se_3",
@@ -16049,7 +16589,13 @@
     "count": 4
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 3151,
+   "y1": 3882,
+   "nx0": 297,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2009_to_2",
@@ -16161,7 +16707,13 @@
     "count": 3
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 2164,
+   "y1": 3215,
+   "nx0": 298,
+   "count_col": 921
+  }
  },
  {
   "id": "recipe_bcf2009_to_3",
@@ -16245,7 +16797,13 @@
     "count": 3
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 3555,
+   "y1": 4354,
+   "nx0": 297,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2009_zenkoku_3",
@@ -16329,7 +16887,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 3028,
+   "y1": 3827,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2010_ha_3",
@@ -16417,7 +16981,13 @@
     "count": 4
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 3262,
+   "y1": 4102,
+   "nx0": 297,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2010_ha_6",
@@ -16501,7 +17071,13 @@
     "count": 4
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 6788,
+   "y1": 7587,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2010_ka_1",
@@ -16597,7 +17173,13 @@
     "count": 4
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 791,
+   "y1": 1699,
+   "nx0": 298,
+   "count_col": 921
+  }
  },
  {
   "id": "recipe_bcf2010_ku_1",
@@ -16681,7 +17263,13 @@
     "count": 4
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 791,
+   "y1": 1590,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2010_kyo_1",
@@ -16765,7 +17353,13 @@
     "count": 4
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 791,
+   "y1": 1590,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2010_na_1",
@@ -16849,7 +17443,13 @@
     "count": 3
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 784,
+   "y1": 1583,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2010_nag_2",
@@ -16965,7 +17565,13 @@
     "count": 4
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 2214,
+   "y1": 3292,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2010_ok_3",
@@ -17053,7 +17659,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 3339,
+   "y1": 4179,
+   "nx0": 297,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2010_ok_4",
@@ -17129,7 +17741,13 @@
     "count": 4
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 4478,
+   "y1": 5216,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2010_ok_5",
@@ -17221,7 +17839,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 5556,
+   "y1": 6423,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2010_oo_2",
@@ -17305,7 +17929,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 2089,
+   "y1": 2861,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2010_oo_6",
@@ -17377,7 +18007,13 @@
     "count": 4
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 6687,
+   "y1": 7384,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2010_sa_1",
@@ -17453,7 +18089,13 @@
     "count": 3
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1007,
+   "y1": 1738,
+   "nx0": 297,
+   "count_col": 919
+  }
  },
  {
   "id": "recipe_bcf2010_sa_4",
@@ -17533,7 +18175,13 @@
     "count": 4
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 4390,
+   "y1": 5162,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2010_sa_5",
@@ -17617,7 +18265,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 5509,
+   "y1": 6308,
+   "nx0": 298,
+   "count_col": 919
+  }
  },
  {
   "id": "recipe_bcf2010_sa_6",
@@ -17701,7 +18355,13 @@
     "count": 4
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 6607,
+   "y1": 7420,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2010_se_1",
@@ -17809,7 +18469,13 @@
     "count": 4
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1016,
+   "y1": 2019,
+   "nx0": 297,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2010_se_3",
@@ -17901,7 +18567,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 3480,
+   "y1": 4361,
+   "nx0": 297,
+   "count_col": 921
+  }
  },
  {
   "id": "recipe_bcf2010_se_4",
@@ -18001,7 +18673,13 @@
     "count": 4
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 4660,
+   "y1": 5602,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2010_se_5",
@@ -18073,7 +18751,13 @@
     "count": 4
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 5942,
+   "y1": 6639,
+   "nx0": 298,
+   "count_col": 919
+  }
  },
  {
   "id": "recipe_bcf2010_se_6",
@@ -18165,7 +18849,13 @@
     "count": 4
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 6938,
+   "y1": 7819,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2010_sz_1",
@@ -18249,7 +18939,13 @@
     "count": 4
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 784,
+   "y1": 1583,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2010_to_5",
@@ -18325,7 +19021,13 @@
     "count": 3
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 5697,
+   "y1": 6428,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2010_to_6",
@@ -18409,7 +19111,13 @@
     "count": 4
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 6768,
+   "y1": 7567,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2010_yo_4",
@@ -18489,7 +19197,13 @@
     "count": 4
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 4778,
+   "y1": 5543,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2010_yo_5",
@@ -18573,7 +19287,13 @@
     "count": 3
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 5849,
+   "y1": 6650,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2010_zenkoku_1",
@@ -18665,7 +19385,13 @@
     "count": 4
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 840,
+   "y1": 1714,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2010_zenkoku_2",
@@ -18769,7 +19495,13 @@
     "count": 4
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 2054,
+   "y1": 2989,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2011_asa_1",
@@ -18865,7 +19597,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 779,
+   "y1": 1680,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2011_hac_1",
@@ -18957,7 +19695,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 888,
+   "y1": 1721,
+   "nx0": 298,
+   "count_col": 919
+  }
  },
  {
   "id": "recipe_bcf2011_hak_4",
@@ -19061,7 +19805,13 @@
     "count": 4
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 4730,
+   "y1": 5699,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2011_hak_6",
@@ -19149,7 +19899,13 @@
     "count": 3
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 7239,
+   "y1": 8079,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2011_kan_1",
@@ -19257,7 +20013,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 827,
+   "y1": 1830,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2011_kuma_1",
@@ -19341,7 +20103,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 779,
+   "y1": 1578,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2011_ma_1",
@@ -19445,7 +20213,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 779,
+   "y1": 1748,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2011_nag_1",
@@ -19521,7 +20295,13 @@
     "count": 4
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1124,
+   "y1": 1793,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2011_nag_2",
@@ -19613,7 +20393,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 2330,
+   "y1": 3204,
+   "nx0": 298,
+   "count_col": 919
+  }
  },
  {
   "id": "recipe_bcf2011_nag_6",
@@ -19701,7 +20487,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 7056,
+   "y1": 7896,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2011_oka_1",
@@ -19809,7 +20601,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1048,
+   "y1": 2051,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2011_oka_6",
@@ -19917,7 +20715,13 @@
     "count": 3
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 7253,
+   "y1": 8263,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2011_oosa_3",
@@ -20017,7 +20821,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 3306,
+   "y1": 4241,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2011_oosa_7",
@@ -20117,7 +20927,13 @@
     "count": 3
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 8440,
+   "y1": 9389,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2011_sapp_1",
@@ -20213,7 +21029,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1055,
+   "y1": 1956,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2011_sapp_2",
@@ -20313,7 +21135,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 2303,
+   "y1": 3238,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2011_sapp_3",
@@ -20413,7 +21241,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 3537,
+   "y1": 4479,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2011_sapp_6",
@@ -20517,7 +21351,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 7158,
+   "y1": 8134,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2011_sapp_7",
@@ -20637,7 +21477,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 8433,
+   "y1": 9579,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2011_sen_1",
@@ -20753,7 +21599,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1048,
+   "y1": 2119,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2011_sen_6",
@@ -20849,7 +21701,13 @@
     "count": 4
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 7552,
+   "y1": 8460,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2011_to_1",
@@ -20957,7 +21815,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1048,
+   "y1": 2051,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2011_to_6",
@@ -21065,7 +21929,13 @@
     "count": 3
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 7586,
+   "y1": 8596,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2011_yoko_1",
@@ -21141,7 +22011,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1064,
+   "y1": 1693,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2011_yoko_6",
@@ -21233,7 +22109,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 7432,
+   "y1": 8306,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2011_zenkokun_4",
@@ -21345,7 +22227,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 5090,
+   "y1": 6127,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2011_zenkokun_5",
@@ -21421,7 +22309,13 @@
     "count": 4
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 6467,
+   "y1": 7205,
+   "nx0": 297,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2011_zenkokun_8",
@@ -21517,7 +22411,13 @@
     "count": 4
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 10055,
+   "y1": 10959,
+   "nx0": 298,
+   "count_col": 921
+  }
  },
  {
   "id": "recipe_bcf2011_zenkokun_9",
@@ -21609,7 +22509,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 11305,
+   "y1": 12177,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2011_zenkokun_10",
@@ -21701,7 +22607,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 12517,
+   "y1": 13384,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2011_zenkokun_15",
@@ -21785,7 +22697,13 @@
     "count": 3
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 18906,
+   "y1": 19637,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2011_zenkokun_16",
@@ -21877,7 +22795,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 20283,
+   "y1": 21116,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2011_zenkokus_1",
@@ -21965,7 +22889,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1061,
+   "y1": 1893,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2011_zenkokus_3",
@@ -22049,7 +22979,13 @@
     "count": 4
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 3652,
+   "y1": 4499,
+   "nx0": 297,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2011_zenkokus_6",
@@ -22105,7 +23041,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 7770,
+   "y1": 8297,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2011_zenkokus_7",
@@ -22193,7 +23135,13 @@
     "count": 4
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 8712,
+   "y1": 9551,
+   "nx0": 298,
+   "count_col": 921
+  }
  },
  {
   "id": "recipe_bcf2011_zenkokus_8",
@@ -22289,7 +23237,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 9899,
+   "y1": 10800,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2011_zenkokus_ocr9",
@@ -22329,7 +23283,13 @@
     "count": 3
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 7321,
+   "y1": 7651,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2012_hak_1",
@@ -22449,7 +23409,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1185,
+   "y1": 2290,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2012_hak_5",
@@ -22549,7 +23515,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 6428,
+   "y1": 7411,
+   "nx0": 297,
+   "count_col": 921
+  }
  },
  {
   "id": "recipe_bcf2012_hak_9",
@@ -22653,7 +23625,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 11570,
+   "y1": 12539,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2012_hiro_1",
@@ -22745,7 +23723,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1185,
+   "y1": 2052,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2012_hiro_3",
@@ -22849,7 +23833,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 3633,
+   "y1": 4602,
+   "nx0": 297,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2012_hiro_5",
@@ -22957,7 +23947,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 6353,
+   "y1": 7390,
+   "nx0": 297,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2012_kuma_1",
@@ -23029,7 +24025,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1190,
+   "y1": 1853,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2012_nag_1",
@@ -23133,7 +24135,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1242,
+   "y1": 2211,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2012_nag_6",
@@ -23221,7 +24229,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 7965,
+   "y1": 8696,
+   "nx0": 297,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2012_nag_10",
@@ -23349,7 +24363,13 @@
     "count": 3
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 13500,
+   "y1": 14673,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2012_nag_ocr11",
@@ -23393,7 +24413,13 @@
     "count": 1
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 8781,
+   "y1": 9213,
+   "nx0": 297,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2012_oki_1",
@@ -23489,7 +24515,13 @@
     "count": 3
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 759,
+   "y1": 1667,
+   "nx0": 298,
+   "count_col": 919
+  }
  },
  {
   "id": "recipe_bcf2012_osa_3",
@@ -23593,7 +24625,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 3876,
+   "y1": 4886,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2012_osa_4",
@@ -23709,7 +24747,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 5185,
+   "y1": 6263,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2012_osa_5",
@@ -23801,7 +24845,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 6603,
+   "y1": 7470,
+   "nx0": 297,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2012_osa_7",
@@ -23881,7 +24931,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 9180,
+   "y1": 9884,
+   "nx0": 297,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2012_osa_8",
@@ -23997,7 +25053,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 10700,
+   "y1": 11771,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2012_osa_9",
@@ -24149,7 +25211,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 12111,
+   "y1": 13488,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2012_osa_ocr12",
@@ -24189,7 +25257,13 @@
     "count": 1
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 9969,
+   "y1": 10360,
+   "nx0": 297,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2012_sapp_1",
@@ -24301,7 +25375,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1201,
+   "y1": 2238,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2012_sapp_5",
@@ -24425,7 +25505,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 6546,
+   "y1": 7692,
+   "nx0": 297,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2012_sapp_6",
@@ -24549,7 +25635,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 7986,
+   "y1": 9137,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2012_sapp_7",
@@ -24661,7 +25753,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 9484,
+   "y1": 10516,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2012_sen_5",
@@ -24761,7 +25859,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 6308,
+   "y1": 7291,
+   "nx0": 297,
+   "count_col": 921
+  }
  },
  {
   "id": "recipe_bcf2012_sen_8",
@@ -24857,7 +25961,13 @@
     "count": 4
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 10453,
+   "y1": 11354,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2012_sen_9",
@@ -24961,7 +26071,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 11694,
+   "y1": 12663,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2012_tokyo_9",
@@ -25081,7 +26197,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 11862,
+   "y1": 13001,
+   "nx0": 297,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2012_tokyo_10",
@@ -25189,7 +26311,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 13300,
+   "y1": 14351,
+   "nx0": 298,
+   "count_col": 921
+  }
  },
  {
   "id": "recipe_bcf2012_tokyo_13",
@@ -25325,7 +26453,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 17302,
+   "y1": 18550,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2012_yoko_1",
@@ -25433,7 +26567,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1283,
+   "y1": 2286,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2012_yoko_7",
@@ -25549,7 +26689,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 9314,
+   "y1": 10460,
+   "nx0": 297,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2013_hi_8",
@@ -25649,7 +26795,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 9248,
+   "y1": 10008,
+   "nx0": 288,
+   "count_col": 925
+  }
  },
  {
   "id": "recipe_bcf2013_sapp_8",
@@ -25741,7 +26893,13 @@
     "count": 3
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 9543,
+   "y1": 10249,
+   "nx0": 288,
+   "count_col": 925
+  }
  },
  {
   "id": "recipe_bcf2014_ha_ocr13",
@@ -25801,7 +26959,13 @@
     "count": 4
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 4029,
+   "y1": 4587,
+   "nx0": 296,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2014_ha_ocr14",
@@ -25869,7 +27033,13 @@
     "count": 1
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 16289,
+   "y1": 16917,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2014_kana_ocr14",
@@ -25961,7 +27131,13 @@
     "count": 1
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 15781,
+   "y1": 16681,
+   "nx0": 296,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2014_na_4",
@@ -26069,7 +27245,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 6119,
+   "y1": 6960,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_bcf2014_na_12",
@@ -26177,7 +27359,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 14537,
+   "y1": 15351,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_bcf2014_na_ocr14",
@@ -26277,7 +27465,13 @@
     "count": 2
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 1649,
+   "y1": 2590,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2014_na_ocr15",
@@ -26361,7 +27555,13 @@
     "count": 3
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 16782,
+   "y1": 17723,
+   "nx0": 297,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2014_oo_ocr13",
@@ -26417,7 +27617,13 @@
     "count": 2
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 2886,
+   "y1": 3409,
+   "nx0": 297,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2014_oo_ocr14",
@@ -26517,7 +27723,13 @@
     "count": 2
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 4908,
+   "y1": 5815,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2014_oo_ocr15",
@@ -26573,7 +27785,13 @@
     "count": 2
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 17903,
+   "y1": 18429,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2014_sapp_12",
@@ -26661,7 +27879,13 @@
     "count": 4
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 15057,
+   "y1": 15736,
+   "nx0": 288,
+   "count_col": 925
+  }
  },
  {
   "id": "recipe_bcf2014_sapp_ocr13",
@@ -26713,7 +27937,13 @@
     "count": 4
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 4185,
+   "y1": 4709,
+   "nx0": 296,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2014_sapp_ocr14",
@@ -26801,7 +28031,13 @@
     "count": 2
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 16100,
+   "y1": 16933,
+   "nx0": 296,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2014_sen_4",
@@ -26905,7 +28141,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 7333,
+   "y1": 8136,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_bcf2014_sen_10",
@@ -26989,7 +28231,13 @@
     "count": 3
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 13991,
+   "y1": 14648,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_bcf2014_sen_ocr12",
@@ -27049,7 +28297,13 @@
     "count": 2
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 4148,
+   "y1": 4705,
+   "nx0": 296,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2014_sen_ocr13",
@@ -27137,7 +28391,13 @@
     "count": 2
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 5116,
+   "y1": 5955,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2014_sen_ocr14",
@@ -27201,7 +28461,13 @@
     "count": 2
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 16462,
+   "y1": 17054,
+   "nx0": 297,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2014_tokyo_2",
@@ -27297,7 +28563,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 4089,
+   "y1": 4845,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_bcf2014_tokyo_ocr14",
@@ -27353,7 +28625,13 @@
     "count": 4
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 1922,
+   "y1": 2445,
+   "nx0": 296,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2014_tokyo_ocr15",
@@ -27441,7 +28719,13 @@
     "count": 1
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 17545,
+   "y1": 18377,
+   "nx0": 296,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_bcf2014_tokyo3bp_1",
@@ -27557,7 +28841,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1088,
+   "y1": 1956,
+   "nx0": 287,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_bcf2014_tokyo3bp_4",
@@ -27637,7 +28927,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 4623,
+   "y1": 5221,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_bcf2015_hakata_3",
@@ -27725,7 +29021,13 @@
     "count": 4
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 4727,
+   "y1": 5438,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_bcf2015_hakata_6",
@@ -27833,7 +29135,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 7723,
+   "y1": 8589,
+   "nx0": 286,
+   "count_col": 925
+  }
  },
  {
   "id": "recipe_bcf2015_hakata_ocr12",
@@ -27953,7 +29261,13 @@
     "count": 1
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 2424,
+   "y1": 3321,
+   "nx0": 287,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_bcf2015_hakata_ocr13",
@@ -28053,7 +29367,13 @@
     "count": 2
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 14349,
+   "y1": 15186,
+   "nx0": 287,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_bcf2015_nagoya_2",
@@ -28145,7 +29465,13 @@
     "count": 4
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 2308,
+   "y1": 3014,
+   "nx0": 288,
+   "count_col": 925
+  }
  },
  {
   "id": "recipe_bcf2015_nagoya_ocr13",
@@ -28269,7 +29595,13 @@
     "count": 2
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 13590,
+   "y1": 14525,
+   "nx0": 287,
+   "count_col": 927
+  }
  },
  {
   "id": "recipe_bcf2015_osaka_12",
@@ -28389,7 +29721,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 13120,
+   "y1": 14031,
+   "nx0": 288,
+   "count_col": 927
+  }
  },
  {
   "id": "recipe_bcf2015_osaka_ocr13",
@@ -28489,7 +29827,13 @@
     "count": 1
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 14304,
+   "y1": 15158,
+   "nx0": 287,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_bcf2015_sapp_ocr13",
@@ -28605,7 +29949,13 @@
     "count": 1
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 14198,
+   "y1": 15082,
+   "nx0": 287,
+   "count_col": 927
+  }
  },
  {
   "id": "recipe_bcf2015_sen_ocr11",
@@ -28721,7 +30071,13 @@
     "count": 1
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 4626,
+   "y1": 5521,
+   "nx0": 287,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_bcf2015_sen_ocr12",
@@ -28849,7 +30205,13 @@
     "count": 1
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 13544,
+   "y1": 14506,
+   "nx0": 287,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_bcf2015_yokohama_3",
@@ -28957,7 +30319,13 @@
     "count": 4
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 3950,
+   "y1": 4796,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_bcf2015_yokohama_ocr20",
@@ -29029,7 +30397,13 @@
     "count": 1
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 18987,
+   "y1": 19474,
+   "nx0": 287,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_bcf2015_yokohama_ocr21",
@@ -29085,7 +30459,13 @@
     "count": 1
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 19527,
+   "y1": 19909,
+   "nx0": 287,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_bcf2016_hakata_6",
@@ -29213,7 +30593,13 @@
     "count": 3
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 8081,
+   "y1": 9046,
+   "nx0": 287,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_bcf2016_hakata_9",
@@ -29349,7 +30735,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 11574,
+   "y1": 12625,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_bcf2016_hakata_ocr12",
@@ -29453,7 +30845,13 @@
     "count": 0
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 3725,
+   "y1": 4536,
+   "nx0": 287,
+   "count_col": 927
+  }
  },
  {
   "id": "recipe_bcf2016_hakata_ocr13",
@@ -29553,7 +30951,13 @@
     "count": 4
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 4862,
+   "y1": 5654,
+   "nx0": 288,
+   "count_col": 929
+  }
  },
  {
   "id": "recipe_bcf2016_hakata_ocr14",
@@ -29661,7 +31065,13 @@
     "count": 2
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 14950,
+   "y1": 15762,
+   "nx0": 286,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_bcf2016_nagoya_1",
@@ -29765,7 +31175,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1288,
+   "y1": 2075,
+   "nx0": 288,
+   "count_col": 925
+  }
  },
  {
   "id": "recipe_bcf2016_nagoya_10",
@@ -29873,7 +31289,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 10970,
+   "y1": 11816,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_bcf2016_nagoya_ocr13",
@@ -29965,7 +31387,13 @@
     "count": 2
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 3381,
+   "y1": 4087,
+   "nx0": 288,
+   "count_col": 929
+  }
  },
  {
   "id": "recipe_bcf2016_osaka_1",
@@ -30081,7 +31509,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1261,
+   "y1": 2177,
+   "nx0": 288,
+   "count_col": 929
+  }
  },
  {
   "id": "recipe_bcf2016_osaka_7",
@@ -30197,7 +31631,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 7764,
+   "y1": 8648,
+   "nx0": 287,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_bcf2016_osaka_ocr13",
@@ -30301,7 +31741,13 @@
     "count": 2
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 11156,
+   "y1": 11943,
+   "nx0": 288,
+   "count_col": 929
+  }
  },
  {
   "id": "recipe_bcf2016_osaka_ocr14",
@@ -30413,7 +31859,13 @@
     "count": 2
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 14201,
+   "y1": 15039,
+   "nx0": 287,
+   "count_col": 928
+  }
  },
  {
   "id": "recipe_bcf2016_sapporo_1",
@@ -30525,7 +31977,13 @@
     "count": 4
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1261,
+   "y1": 2134,
+   "nx0": 288,
+   "count_col": 929
+  }
  },
  {
   "id": "recipe_bcf2016_sapporo_2",
@@ -30629,7 +32087,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 2407,
+   "y1": 3210,
+   "nx0": 288,
+   "count_col": 929
+  }
  },
  {
   "id": "recipe_bcf2016_sapporo_10",
@@ -30733,7 +32197,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 11377,
+   "y1": 12180,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_bcf2016_sapporo_ocr12",
@@ -30841,7 +32311,13 @@
     "count": 1
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 13538,
+   "y1": 14323,
+   "nx0": 287,
+   "count_col": 925
+  }
  },
  {
   "id": "recipe_bcf2016_sendai_10",
@@ -30949,7 +32425,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 10994,
+   "y1": 11824,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_bcf2016_sendai_ocr13",
@@ -31077,7 +32559,13 @@
     "count": 0
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 14163,
+   "y1": 15082,
+   "nx0": 287,
+   "count_col": 927
+  }
  },
  {
   "id": "recipe_bcf2016_tokyo_5",
@@ -31201,7 +32689,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 5807,
+   "y1": 6745,
+   "nx0": 288,
+   "count_col": 929
+  }
  },
  {
   "id": "recipe_bcf2016_tokyo_7",
@@ -31309,7 +32803,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 9197,
+   "y1": 10011,
+   "nx0": 288,
+   "count_col": 925
+  }
  },
  {
   "id": "recipe_bcf2016_tokyo_13",
@@ -31413,7 +32913,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 15904,
+   "y1": 16707,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_bcf2016_tokyo_ocr16",
@@ -31509,7 +33015,13 @@
     "count": 0
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 7061,
+   "y1": 7764,
+   "nx0": 287,
+   "count_col": 927
+  }
  },
  {
   "id": "recipe_bcf2016_tokyo_ocr17",
@@ -31617,7 +33129,13 @@
     "count": 1
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 19559,
+   "y1": 20424,
+   "nx0": 287,
+   "count_col": 927
+  }
  },
  {
   "id": "recipe_bcf2017_akita_2",
@@ -31733,7 +33251,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1974,
+   "y1": 2842,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_bcf2017_hachinohe_2",
@@ -31849,7 +33373,13 @@
     "count": 3
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 2028,
+   "y1": 2896,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_bcf2017_hakata_12",
@@ -31965,7 +33495,13 @@
     "count": 3
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 13218,
+   "y1": 14086,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_bcf2017_hakata_ocr13",
@@ -32089,7 +33625,13 @@
     "count": 0
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 14365,
+   "y1": 15285,
+   "nx0": 287,
+   "count_col": 928
+  }
  },
  {
   "id": "recipe_bcf2017_hamamatsu_1",
@@ -32205,7 +33747,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 887,
+   "y1": 1755,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_bcf2017_hamamatsu_4",
@@ -32281,7 +33829,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 4229,
+   "y1": 4746,
+   "nx0": 288,
+   "count_col": 925
+  }
  },
  {
   "id": "recipe_bcf2017_nagoya_2",
@@ -32385,7 +33939,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 2325,
+   "y1": 3112,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_bcf2017_nagoya_3",
@@ -32509,7 +34069,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 3385,
+   "y1": 4334,
+   "nx0": 288,
+   "count_col": 927
+  }
  },
  {
   "id": "recipe_bcf2017_nagoya_ocr12",
@@ -32577,7 +34143,13 @@
     "count": 2
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 13164,
+   "y1": 13705,
+   "nx0": 287,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_bcf2017_osaka_7",
@@ -32693,7 +34265,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 7626,
+   "y1": 8473,
+   "nx0": 287,
+   "count_col": 925
+  }
  },
  {
   "id": "recipe_bcf2017_osaka_ocr13",
@@ -32801,7 +34379,13 @@
     "count": 3
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 13828,
+   "y1": 14657,
+   "nx0": 287,
+   "count_col": 927
+  }
  },
  {
   "id": "recipe_bcf2017_sapporo_3",
@@ -32921,7 +34505,13 @@
     "count": 3
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 3277,
+   "y1": 4172,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_bcf2017_sendai_10",
@@ -33033,7 +34623,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 10568,
+   "y1": 11410,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_bcf2017_sendai_12",
@@ -33125,7 +34721,13 @@
     "count": 4
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 12635,
+   "y1": 13341,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_bcf2017_tokyo_1",
@@ -33241,7 +34843,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1885,
+   "y1": 2753,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_bcf2017_tokyo_16",
@@ -33345,7 +34953,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 17721,
+   "y1": 18508,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_bts2_02_1",
@@ -33545,7 +35159,13 @@
     "count": 0
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1259,
+   "y1": 2114,
+   "nx0": 20,
+   "count_col": 1187
+  }
  },
  {
   "id": "recipe_bts2_06_1",
@@ -33637,7 +35257,13 @@
     "count": 0
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1280,
+   "y1": 2077,
+   "nx0": 20,
+   "count_col": 1187
+  }
  },
  {
   "id": "recipe_btta_01_1",
@@ -33721,7 +35347,13 @@
     "count": 0
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1276,
+   "y1": 2016,
+   "nx0": 20,
+   "count_col": 1187
+  }
  },
  {
   "id": "recipe_btta_02_1",
@@ -33805,7 +35437,13 @@
     "count": 0
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1276,
+   "y1": 2016,
+   "nx0": 19,
+   "count_col": 1187
+  }
  },
  {
   "id": "recipe_btta_04_1",
@@ -33989,7 +35627,13 @@
     "count": 3
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 5302,
+   "y1": 6176,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_carnival_na_1",
@@ -34101,7 +35745,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 988,
+   "y1": 2025,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_carnival_na_3",
@@ -34201,7 +35851,13 @@
     "count": 3
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 3701,
+   "y1": 4643,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_carnival_na_4",
@@ -34329,7 +35985,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 5010,
+   "y1": 6190,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_carnival_oo_1",
@@ -34433,7 +36095,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 940,
+   "y1": 1998,
+   "nx0": 297,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_carnival_oo_3",
@@ -34561,7 +36229,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 3783,
+   "y1": 4956,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_carnival_oo_4",
@@ -34665,7 +36339,13 @@
     "count": 3
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 5323,
+   "y1": 6299,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_carnival_sa_2",
@@ -34773,7 +36453,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 2358,
+   "y1": 3361,
+   "nx0": 297,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_carnival_sa_3",
@@ -34893,7 +36579,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 3769,
+   "y1": 4874,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_carnival_sa_5",
@@ -34997,7 +36689,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 6557,
+   "y1": 7526,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_carnival_se_4",
@@ -35101,7 +36799,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 5323,
+   "y1": 6333,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_carnival_to_1",
@@ -35229,7 +36933,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 933,
+   "y1": 2113,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_carnival_to_2",
@@ -35333,7 +37043,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 2453,
+   "y1": 3422,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_cha1_oreyome_2",
@@ -35417,7 +37133,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 2173,
+   "y1": 2798,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_character1_2016_2",
@@ -35513,7 +37235,13 @@
     "count": 3
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1793,
+   "y1": 2526,
+   "nx0": 288,
+   "count_col": 927
+  }
  },
  {
   "id": "recipe_character1_2016_ocr4",
@@ -35601,7 +37329,13 @@
     "count": 2
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 3858,
+   "y1": 4605,
+   "nx0": 287,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_cmv2013_nag_4",
@@ -35753,7 +37487,13 @@
     "count": 2
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 3357,
+   "y1": 4468,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_cmv2013_nag_8",
@@ -35853,7 +37593,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 8100,
+   "y1": 8887,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_cmv2013_nag_9",
@@ -36057,7 +37803,13 @@
     "count": 2
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 11506,
+   "y1": 12347,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_cmv2013_oo_5",
@@ -36193,7 +37945,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 6039,
+   "y1": 7069,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_cmv2013_to-trio_18",
@@ -36297,7 +38055,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 22064,
+   "y1": 23040,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_dangan_07_1",
@@ -36497,7 +38261,13 @@
     "count": 0
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1669,
+   "y1": 2380,
+   "nx0": 2,
+   "count_col": 512
+  }
  },
  {
   "id": "recipe_dc200_03_1",
@@ -36725,7 +38495,13 @@
     "count": 0
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1564,
+   "y1": 2250,
+   "nx0": 2,
+   "count_col": 526
+  }
  },
  {
   "id": "recipe_dc200_06_1",
@@ -36809,7 +38585,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 2045,
+   "y1": 2626,
+   "nx0": 411,
+   "count_col": 1061
+  }
  },
  {
   "id": "recipe_dc200_08_1",
@@ -36913,7 +38695,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1413,
+   "y1": 2153,
+   "nx0": 2,
+   "count_col": 1189
+  }
  },
  {
   "id": "recipe_dc200_09_1",
@@ -37005,7 +38793,13 @@
     "count": 3
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 2119,
+   "y1": 2749,
+   "nx0": 411,
+   "count_col": 1048
+  }
  },
  {
   "id": "recipe_dc_01_1",
@@ -37465,7 +39259,13 @@
     "count": 4
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 4542,
+   "y1": 5416,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_doripa2012_1",
@@ -37569,7 +39369,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1019,
+   "y1": 1822,
+   "nx0": 287,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_doripa2012_2",
@@ -37669,7 +39475,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 2100,
+   "y1": 2930,
+   "nx0": 287,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_doripa2012_5",
@@ -37753,7 +39565,13 @@
     "count": 4
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 5176,
+   "y1": 5828,
+   "nx0": 288,
+   "count_col": 925
+  }
  },
  {
   "id": "recipe_drepa2013_oreyome_3",
@@ -37869,7 +39687,13 @@
     "count": 3
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 4381,
+   "y1": 5265,
+   "nx0": 288,
+   "count_col": 928
+  }
  },
  {
   "id": "recipe_drepa2013_oreyome_19",
@@ -37961,7 +39785,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 22496,
+   "y1": 23218,
+   "nx0": 288,
+   "count_col": 927
+  }
  },
  {
   "id": "recipe_duntra_01_1",
@@ -38049,7 +39879,13 @@
     "count": 0
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1390,
+   "y1": 2162,
+   "nx0": 20,
+   "count_col": 1187
+  }
  },
  {
   "id": "recipe_eiyu_01_1",
@@ -38137,7 +39973,13 @@
     "count": 0
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1280,
+   "y1": 2042,
+   "nx0": 20,
+   "count_col": 1187
+  }
  },
  {
   "id": "recipe_eiyu_04_1",
@@ -38217,7 +40059,13 @@
     "count": 0
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1432,
+   "y1": 2137,
+   "nx0": 20,
+   "count_col": 1187
+  }
  },
  {
   "id": "recipe_eiyu_06_1",
@@ -38301,7 +40149,13 @@
     "count": 0
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1276,
+   "y1": 2016,
+   "nx0": 20,
+   "count_col": 1187
+  }
  },
  {
   "id": "recipe_eiyu_07_1",
@@ -38385,7 +40239,13 @@
     "count": 0
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1254,
+   "y1": 1990,
+   "nx0": 18,
+   "count_col": 1187
+  }
  },
  {
   "id": "recipe_eiyu_08_1",
@@ -38465,7 +40325,13 @@
     "count": 4
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1343,
+   "y1": 2117,
+   "nx0": 426,
+   "count_col": 1048
+  }
  },
  {
   "id": "recipe_etm_03_1",
@@ -38677,7 +40543,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 2119,
+   "y1": 2749,
+   "nx0": 411,
+   "count_col": 1052
+  }
  },
  {
   "id": "recipe_etm_08_1",
@@ -38777,7 +40649,13 @@
     "count": 3
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 2209,
+   "y1": 2897,
+   "nx0": 411,
+   "count_col": 1052
+  }
  },
  {
   "id": "recipe_etm_11_1",
@@ -38873,7 +40751,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 2160,
+   "y1": 2823,
+   "nx0": 411,
+   "count_col": 1049
+  }
  },
  {
   "id": "recipe_etm_13_1",
@@ -38977,7 +40861,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 2413,
+   "y1": 3118,
+   "nx0": 411,
+   "count_col": 1052
+  }
  },
  {
   "id": "recipe_exchange_iwate_2",
@@ -39089,7 +40979,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1881,
+   "y1": 2722,
+   "nx0": 288,
+   "count_col": 927
+  }
  },
  {
   "id": "recipe_exchange_kagoshima_3",
@@ -39189,7 +41085,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 3180,
+   "y1": 3939,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_gochiusa_01_1",
@@ -39417,7 +41319,13 @@
     "count": 3
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1839,
+   "y1": 2543,
+   "nx0": 411,
+   "count_col": 1048
+  }
  },
  {
   "id": "recipe_gochiusa_11_1",
@@ -39641,7 +41549,13 @@
     "count": 0
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1537,
+   "y1": 2366,
+   "nx0": 20,
+   "count_col": 428
+  }
  },
  {
   "id": "recipe_gr02_1",
@@ -39733,7 +41647,13 @@
     "count": 0
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1522,
+   "y1": 2356,
+   "nx0": 20,
+   "count_col": 428
+  }
  },
  {
   "id": "recipe_gr03_1",
@@ -39817,7 +41737,13 @@
     "count": 0
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1480,
+   "y1": 2221,
+   "nx0": 20,
+   "count_col": 1187
+  }
  },
  {
   "id": "recipe_gr04_1",
@@ -39901,7 +41827,13 @@
     "count": 0
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1316,
+   "y1": 2058,
+   "nx0": 20,
+   "count_col": 1187
+  }
  },
  {
   "id": "recipe_gr2_07_1",
@@ -40085,7 +42017,13 @@
     "count": 0
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1543,
+   "y1": 2179,
+   "nx0": 2,
+   "count_col": 535
+  }
  },
  {
   "id": "recipe_gr2_11_1",
@@ -40277,7 +42215,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 2103,
+   "y1": 2791,
+   "nx0": 411,
+   "count_col": 1054
+  }
  },
  {
   "id": "recipe_gr_eb_04_1",
@@ -40373,7 +42317,13 @@
     "count": 0
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1535,
+   "y1": 2222,
+   "nx0": 2,
+   "count_col": 550
+  }
  },
  {
   "id": "recipe_gr_eb_07_1",
@@ -40461,7 +42411,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 2380,
+   "y1": 2994,
+   "nx0": 411,
+   "count_col": 1062
+  }
  },
  {
   "id": "recipe_grcr_02_1",
@@ -40549,7 +42505,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1841,
+   "y1": 2455,
+   "nx0": 411,
+   "count_col": 1048
+  }
  },
  {
   "id": "recipe_grcr_03_1",
@@ -40633,7 +42595,13 @@
     "count": 0
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1517,
+   "y1": 2133,
+   "nx0": 2,
+   "count_col": 559
+  }
  },
  {
   "id": "recipe_grcr_05_1",
@@ -40725,7 +42693,13 @@
     "count": 0
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1496,
+   "y1": 2162,
+   "nx0": 2,
+   "count_col": 559
+  }
  },
  {
   "id": "recipe_greb_05_1",
@@ -40837,7 +42811,13 @@
     "count": 0
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1280,
+   "y1": 2228,
+   "nx0": 20,
+   "count_col": 1187
+  }
  },
  {
   "id": "recipe_greb_06_1",
@@ -40937,7 +42917,13 @@
     "count": 0
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1317,
+   "y1": 2182,
+   "nx0": 20,
+   "count_col": 1187
+  }
  },
  {
   "id": "recipe_greb_07_1",
@@ -41153,7 +43139,13 @@
     "count": 0
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1482,
+   "y1": 2494,
+   "nx0": 426,
+   "count_col": 886
+  }
  },
  {
   "id": "recipe_hai-furi02_1",
@@ -41253,7 +43245,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1964,
+   "y1": 2644,
+   "nx0": 411,
+   "count_col": 1050
+  }
  },
  {
   "id": "recipe_hai-furi03_1",
@@ -41345,7 +43343,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1800,
+   "y1": 2431,
+   "nx0": 411,
+   "count_col": 1053
+  }
  },
  {
   "id": "recipe_hajisai_oreyome_3",
@@ -41409,7 +43413,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 3032,
+   "y1": 3516,
+   "nx0": 288,
+   "count_col": 925
+  }
  },
  {
   "id": "recipe_imas_05_1",
@@ -41513,7 +43523,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1707,
+   "y1": 2509,
+   "nx0": 414,
+   "count_col": 1053
+  }
  },
  {
   "id": "recipe_imas_08_1",
@@ -41605,7 +43621,13 @@
     "count": 0
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1854,
+   "y1": 2578,
+   "nx0": 416,
+   "count_col": 720
+  }
  },
  {
   "id": "recipe_imas_10_1",
@@ -42185,7 +44207,13 @@
     "count": 0
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1561,
+   "y1": 2280,
+   "nx0": 2,
+   "count_col": 485
+  }
  },
  {
   "id": "recipe_is_05_1",
@@ -42277,7 +44305,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1685,
+   "y1": 2346,
+   "nx0": 2,
+   "count_col": 485
+  }
  },
  {
   "id": "recipe_is_06_1",
@@ -42937,7 +44971,13 @@
     "count": 0
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 1571,
+   "y1": 2232,
+   "nx0": 2,
+   "count_col": 1223
+  }
  },
  {
   "id": "recipe_kagaku02_1",
@@ -43141,7 +45181,13 @@
     "count": 3
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 1923,
+   "y1": 2553,
+   "nx0": 411,
+   "count_col": 1064
+  }
  },
  {
   "id": "recipe_kagaku03_1",
@@ -43237,7 +45283,13 @@
     "count": 3
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 2119,
+   "y1": 2774,
+   "nx0": 411,
+   "count_col": 1063
+  }
  },
  {
   "id": "recipe_kagaku04_1",
@@ -43337,7 +45389,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 2168,
+   "y1": 2848,
+   "nx0": 411,
+   "count_col": 1059
+  }
  },
  {
   "id": "recipe_kiminozo_02_1",
@@ -43417,7 +45475,13 @@
     "count": 0
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1301,
+   "y1": 2001,
+   "nx0": 20,
+   "count_col": 1187
+  }
  },
  {
   "id": "recipe_koisaku_05_1",
@@ -43509,7 +45573,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1591,
+   "y1": 2277,
+   "nx0": 2,
+   "count_col": 1217
+  }
  },
  {
   "id": "recipe_litbus_03_1",
@@ -43693,7 +45763,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1430,
+   "y1": 2127,
+   "nx0": 415,
+   "count_col": 1053
+  }
  },
  {
   "id": "recipe_lovely-cation_01_1",
@@ -43777,7 +45853,13 @@
     "count": 4
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1543,
+   "y1": 2136,
+   "nx0": 2,
+   "count_col": 491
+  }
  },
  {
   "id": "recipe_lovely-cation_02_1",
@@ -43993,7 +46075,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 2063,
+   "y1": 2651,
+   "nx0": 411,
+   "count_col": 1052
+  }
  },
  {
   "id": "recipe_lump_01_1",
@@ -44081,7 +46169,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 2705,
+   "y1": 3319,
+   "nx0": 411,
+   "count_col": 1054
+  }
  },
  {
   "id": "recipe_lump_02_1",
@@ -44173,7 +46267,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 2770,
+   "y1": 3375,
+   "nx0": 411,
+   "count_col": 1051
+  }
  },
  {
   "id": "recipe_lump_04_1",
@@ -44269,7 +46369,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 2638,
+   "y1": 3301,
+   "nx0": 411,
+   "count_col": 1049
+  }
  },
  {
   "id": "recipe_lump_05_1",
@@ -44365,7 +46471,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 2590,
+   "y1": 3253,
+   "nx0": 411,
+   "count_col": 1054
+  }
  },
  {
   "id": "recipe_lump_07_1",
@@ -44465,7 +46577,13 @@
     "count": 0
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1977,
+   "y1": 2688,
+   "nx0": 2,
+   "count_col": 520
+  }
  },
  {
   "id": "recipe_lump_08_1",
@@ -44565,7 +46683,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 2363,
+   "y1": 3051,
+   "nx0": 411,
+   "count_col": 1054
+  }
  },
  {
   "id": "recipe_maji-a_01_1",
@@ -44657,7 +46781,13 @@
     "count": 0
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1745,
+   "y1": 2406,
+   "nx0": 2,
+   "count_col": 550
+  }
  },
  {
   "id": "recipe_maji-a_02_1",
@@ -44869,7 +46999,13 @@
     "count": 0
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1772,
+   "y1": 2562,
+   "nx0": 0,
+   "count_col": 775
+  }
  },
  {
   "id": "recipe_maji-a_05_1",
@@ -44953,7 +47089,13 @@
     "count": 0
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1585,
+   "y1": 2204,
+   "nx0": 2,
+   "count_col": 1204
+  }
  },
  {
   "id": "recipe_majikoia202_1",
@@ -45049,7 +47191,13 @@
     "count": 0
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1819,
+   "y1": 2571,
+   "nx0": 416,
+   "count_col": 1055
+  }
  },
  {
   "id": "recipe_majikoia205_1",
@@ -45149,7 +47297,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1844,
+   "y1": 2640,
+   "nx0": 416,
+   "count_col": 1055
+  }
  },
  {
   "id": "recipe_mc_02_1",
@@ -45249,7 +47403,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1400,
+   "y1": 2174,
+   "nx0": 416,
+   "count_col": 1054
+  }
  },
  {
   "id": "recipe_mkoi_01_1",
@@ -45349,7 +47509,13 @@
     "count": 0
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1401,
+   "y1": 2261,
+   "nx0": 20,
+   "count_col": 1187
+  }
  },
  {
   "id": "recipe_mkoi_03_1",
@@ -45437,7 +47603,13 @@
     "count": 0
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1233,
+   "y1": 2000,
+   "nx0": 20,
+   "count_col": 1187
+  }
  },
  {
   "id": "recipe_mkoi_04_1",
@@ -45541,7 +47713,13 @@
     "count": 0
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1411,
+   "y1": 2307,
+   "nx0": 20,
+   "count_col": 1187
+  }
  },
  {
   "id": "recipe_mkoi_06_1",
@@ -45637,7 +47815,13 @@
     "count": 0
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1254,
+   "y1": 2082,
+   "nx0": 20,
+   "count_col": 1187
+  }
  },
  {
   "id": "recipe_mkois_02_1",
@@ -45721,7 +47905,13 @@
     "count": 0
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1280,
+   "y1": 2016,
+   "nx0": 20,
+   "count_col": 1187
+  }
  },
  {
   "id": "recipe_mkois_04_1",
@@ -45809,7 +47999,13 @@
     "count": 0
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1333,
+   "y1": 2105,
+   "nx0": 20,
+   "count_col": 1187
+  }
  },
  {
   "id": "recipe_mkois_06_1",
@@ -45897,7 +48093,13 @@
     "count": 0
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1289,
+   "y1": 2055,
+   "nx0": 20,
+   "count_col": 1187
+  }
  },
  {
   "id": "recipe_mkois_07_1",
@@ -45985,7 +48187,13 @@
     "count": 0
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1237,
+   "y1": 2004,
+   "nx0": 20,
+   "count_col": 1187
+  }
  },
  {
   "id": "recipe_mkois_08_1",
@@ -46073,7 +48281,13 @@
     "count": 0
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1474,
+   "y1": 2241,
+   "nx0": 20,
+   "count_col": 1187
+  }
  },
  {
   "id": "recipe_mlte_06_1",
@@ -46329,7 +48543,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 2357,
+   "y1": 3326,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_murap_3",
@@ -46421,7 +48641,13 @@
     "count": 4
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 3700,
+   "y1": 4574,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_murap11_1",
@@ -46721,7 +48947,13 @@
     "count": 4
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1030,
+   "y1": 1790,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_murap2_1",
@@ -46841,7 +49073,13 @@
     "count": 4
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1132,
+   "y1": 2244,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_murap4_1",
@@ -46945,7 +49183,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1252,
+   "y1": 2262,
+   "nx0": 298,
+   "count_col": 921
+  }
  },
  {
   "id": "recipe_murap4_2",
@@ -47049,7 +49293,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 2847,
+   "y1": 3816,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_murap6_1",
@@ -47157,7 +49407,13 @@
     "count": 3
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1156,
+   "y1": 2159,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_murap7_1",
@@ -47253,7 +49509,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1365,
+   "y1": 2266,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_murap9_2",
@@ -47377,7 +49639,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 3997,
+   "y1": 5177,
+   "nx0": 297,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_murap9_ocr3",
@@ -47485,7 +49753,13 @@
     "count": 1
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 2426,
+   "y1": 3436,
+   "nx0": 297,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_natsumachi_01_1",
@@ -47749,7 +50023,13 @@
     "count": 0
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1274,
+   "y1": 2042,
+   "nx0": 20,
+   "count_col": 1187
+  }
  },
  {
   "id": "recipe_navel200_01_1",
@@ -47817,7 +50097,13 @@
     "count": 0
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1363,
+   "y1": 2012,
+   "nx0": 20,
+   "count_col": 1187
+  }
  },
  {
   "id": "recipe_navel200_04_1",
@@ -47869,7 +50155,13 @@
     "count": 0
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1211,
+   "y1": 2014,
+   "nx0": 20,
+   "count_col": 1187
+  }
  },
  {
   "id": "recipe_navel300_06_1",
@@ -48097,7 +50389,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1461,
+   "y1": 2135,
+   "nx0": -9,
+   "count_col": 1213
+  }
  },
  {
   "id": "recipe_navel_eb_03_1",
@@ -48161,7 +50459,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 2035,
+   "y1": 2465,
+   "nx0": 2,
+   "count_col": 1194
+  }
  },
  {
   "id": "recipe_navel_eb_05_1",
@@ -48229,7 +50533,13 @@
     "count": 3
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1827,
+   "y1": 2287,
+   "nx0": 2,
+   "count_col": 1199
+  }
  },
  {
   "id": "recipe_oreyome2015_4",
@@ -48333,7 +50643,13 @@
     "count": 2
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 3951,
+   "y1": 4738,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_oreyome2015_6",
@@ -48417,7 +50733,13 @@
     "count": 4
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 5011,
+   "y1": 5685,
+   "nx0": 286,
+   "count_col": 925
+  }
  },
  {
   "id": "recipe_oreyome2015_9",
@@ -48545,7 +50867,13 @@
     "count": 4
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 9303,
+   "y1": 9718,
+   "nx0": 301,
+   "count_col": 917
+  }
  },
  {
   "id": "recipe_oreyome2015_ocr12",
@@ -48605,7 +50933,13 @@
     "count": 3
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 9778,
+   "y1": 10366,
+   "nx0": 301,
+   "count_col": 917
+  }
  },
  {
   "id": "recipe_oreyome_chaosfes15_5",
@@ -48689,7 +51023,13 @@
     "count": 1
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 4130,
+   "y1": 4753,
+   "nx0": 288,
+   "count_col": 925
+  }
  },
  {
   "id": "recipe_oreyome_chaosfes15_8",
@@ -48825,7 +51165,13 @@
     "count": 2
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 7029,
+   "y1": 7488,
+   "nx0": 287,
+   "count_col": 925
+  }
  },
  {
   "id": "recipe_oreyome_character1_3",
@@ -48985,7 +51331,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 4014,
+   "y1": 4667,
+   "nx0": 287,
+   "count_col": 927
+  }
  },
  {
   "id": "recipe_radio02_2",
@@ -49249,7 +51601,13 @@
     "count": 4
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 4421,
+   "y1": 5438,
+   "nx0": 298,
+   "count_col": 921
+  }
  },
  {
   "id": "recipe_scf2010_na_4",
@@ -49345,7 +51703,13 @@
     "count": 4
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 3432,
+   "y1": 4340,
+   "nx0": 297,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_scf2010_oo_1",
@@ -49437,7 +51801,13 @@
     "count": 3
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 916,
+   "y1": 1783,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_scf2010_oo_4",
@@ -49573,7 +51943,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 2115,
+   "y1": 2921,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_scf2011_ha_2",
@@ -49657,7 +52033,13 @@
     "count": 4
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 2259,
+   "y1": 3065,
+   "nx0": 297,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_scf2011_ha_3",
@@ -49765,7 +52147,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 3405,
+   "y1": 4408,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_scf2011_ha_5",
@@ -49873,7 +52261,13 @@
     "count": 4
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 4707,
+   "y1": 5724,
+   "nx0": 298,
+   "count_col": 921
+  }
  },
  {
   "id": "recipe_scf2011_na_1",
@@ -49961,7 +52355,13 @@
     "count": 4
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 916,
+   "y1": 1756,
+   "nx0": 297,
+   "count_col": 921
+  }
  },
  {
   "id": "recipe_scf2011_na_2",
@@ -50025,7 +52425,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 2103,
+   "y1": 2630,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_scf2011_na_4",
@@ -50313,7 +52719,13 @@
     "count": 3
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 4830,
+   "y1": 5609,
+   "nx0": 297,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_scf2011_to_2",
@@ -50517,7 +52929,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1106,
+   "y1": 1909,
+   "nx0": 288,
+   "count_col": 927
+  }
  },
  {
   "id": "recipe_shirokuro2013_2",
@@ -50677,7 +53095,13 @@
     "count": 4
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 2249,
+   "y1": 2926,
+   "nx0": 287,
+   "count_col": 925
+  }
  },
  {
   "id": "recipe_shirokuro2014_4",
@@ -50861,7 +53285,13 @@
     "count": 3
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 5130,
+   "y1": 5917,
+   "nx0": 288,
+   "count_col": 927
+  }
  },
  {
   "id": "recipe_ss_trio_3",
@@ -50933,7 +53363,13 @@
     "count": 3
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 2334,
+   "y1": 3031,
+   "nx0": 297,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_ss_trio_4",
@@ -51093,7 +53529,13 @@
     "count": 4
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 7449,
+   "y1": 8323,
+   "nx0": 298,
+   "count_col": 919
+  }
  },
  {
   "id": "recipe_tag_1",
@@ -51221,7 +53663,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 813,
+   "y1": 1986,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_wcf2011_ha_1",
@@ -51309,7 +53757,13 @@
     "count": 3
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 881,
+   "y1": 1748,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_wcf2011_ha_4",
@@ -51413,7 +53867,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 4536,
+   "y1": 5505,
+   "nx0": 297,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_wcf2011_na_3",
@@ -51549,7 +54009,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 2122,
+   "y1": 3023,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_wcf2011_oo_5",
@@ -51753,7 +54219,13 @@
     "count": 1
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 2435,
+   "y1": 2894,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_wcf2011_to_ocr6",
@@ -51853,7 +54325,13 @@
     "count": 1
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 4781,
+   "y1": 5719,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_wgp2009_ha_1",
@@ -51929,7 +54407,13 @@
     "count": 3
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1761,
+   "y1": 2492,
+   "nx0": 298,
+   "count_col": 919
+  }
  },
  {
   "id": "recipe_wgp2009_ha_4",
@@ -52025,7 +54509,13 @@
     "count": 1
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 4893,
+   "y1": 5801,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_wgp2009_ha_6",
@@ -52137,7 +54627,13 @@
     "count": 4
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 3997,
+   "y1": 4871,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_wgp2009_na_4",
@@ -52217,7 +54713,13 @@
     "count": 4
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 5750,
+   "y1": 6515,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_wgp2009_na_6",
@@ -52333,7 +54835,13 @@
     "count": 3
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1909,
+   "y1": 2714,
+   "nx0": 297,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_wgp2009_ok_3",
@@ -52417,7 +54925,13 @@
     "count": 3
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 3683,
+   "y1": 4489,
+   "nx0": 297,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_wgp2009_ok_5",
@@ -52509,7 +55023,13 @@
     "count": 3
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 6848,
+   "y1": 7722,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_wgp2009_ok_6",
@@ -52601,7 +55121,13 @@
     "count": 3
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 3811,
+   "y1": 4585,
+   "nx0": 298,
+   "count_col": 919
+  }
  },
  {
   "id": "recipe_wgp2009_oo_4",
@@ -52701,7 +55227,13 @@
     "count": 3
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 5601,
+   "y1": 6548,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_wgp2009_oo_6",
@@ -52805,7 +55337,13 @@
     "count": 3
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1403,
+   "y1": 2168,
+   "nx0": 297,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_wgp2009_sa_2",
@@ -52905,7 +55443,13 @@
     "count": 3
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 3004,
+   "y1": 3946,
+   "nx0": 298,
+   "count_col": 921
+  }
  },
  {
   "id": "recipe_wgp2009_sa_3",
@@ -52973,7 +55517,13 @@
     "count": 4
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 4856,
+   "y1": 5519,
+   "nx0": 298,
+   "count_col": 919
+  }
  },
  {
   "id": "recipe_wgp2009_sa_4",
@@ -53061,7 +55611,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 6188,
+   "y1": 7028,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_wgp2009_se_2",
@@ -53169,7 +55725,13 @@
     "count": 2
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 3653,
+   "y1": 4670,
+   "nx0": 298,
+   "count_col": 921
+  }
  },
  {
   "id": "recipe_wgp2009_se_6",
@@ -53317,7 +55879,13 @@
     "count": 2
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 7684,
+   "y1": 8694,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_wgp2009_yo_1",
@@ -53417,7 +55985,13 @@
     "count": 4
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1263,
+   "y1": 2317,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_wgp2009_yo_3",
@@ -53509,7 +56083,13 @@
     "count": 4
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 3448,
+   "y1": 4322,
+   "nx0": 297,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_wgp2009_yo_4",
@@ -53613,7 +56193,13 @@
     "count": 4
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 5230,
+   "y1": 6206,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_wgp2009_yo_6",
@@ -53733,7 +56319,13 @@
     "count": 4
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1958,
+   "y1": 2757,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_wgp2011_ha_2",
@@ -53909,7 +56501,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 3339,
+   "y1": 4342,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_wgp2011_ha_5",
@@ -54001,7 +56599,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 5815,
+   "y1": 6682,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_wgp2011_ha_6",
@@ -54089,7 +56693,13 @@
     "count": 4
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 6981,
+   "y1": 7835,
+   "nx0": 298,
+   "count_col": 921
+  }
  },
  {
   "id": "recipe_wgp2011_ha_8",
@@ -54225,7 +56835,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 2450,
+   "y1": 3487,
+   "nx0": 297,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_wgp2011_na_5",
@@ -54589,7 +57205,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 11646,
+   "y1": 12615,
+   "nx0": 297,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_wgp2011_na_11",
@@ -54705,7 +57327,13 @@
     "count": 1
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 3786,
+   "y1": 4864,
+   "nx0": 297,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_wgp2011_oka_3",
@@ -54801,7 +57429,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 3590,
+   "y1": 4533,
+   "nx0": 298,
+   "count_col": 921
+  }
  },
  {
   "id": "recipe_wgp2011_oka_4",
@@ -54905,7 +57539,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 4874,
+   "y1": 5843,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_wgp2011_oka_5",
@@ -55109,7 +57749,13 @@
     "count": 1
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 3556,
+   "y1": 4573,
+   "nx0": 297,
+   "count_col": 921
+  }
  },
  {
   "id": "recipe_wgp2011_oo_9",
@@ -55269,7 +57915,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 952,
+   "y1": 1989,
+   "nx0": 297,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_wgp2011_sa_4",
@@ -55489,7 +58141,13 @@
     "count": 3
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 5227,
+   "y1": 6230,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_wgp2011_sa_6",
@@ -55665,7 +58323,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 908,
+   "y1": 1849,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_wgp2011_se_4",
@@ -55781,7 +58445,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 4969,
+   "y1": 6040,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_wgp2011_se_5",
@@ -55901,7 +58571,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 6380,
+   "y1": 7506,
+   "nx0": 298,
+   "count_col": 921
+  }
  },
  {
   "id": "recipe_wgp2011_se_6",
@@ -56093,7 +58769,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1159,
+   "y1": 2022,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_wgp2011_to_2",
@@ -56201,7 +58883,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 2366,
+   "y1": 3369,
+   "nx0": 297,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_wgp2011_to_3",
@@ -56289,7 +58977,13 @@
     "count": 3
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 3709,
+   "y1": 4549,
+   "nx0": 297,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_wgp2011_to_4",
@@ -56489,7 +59183,13 @@
     "count": 2
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 13200,
+   "y1": 14244,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_wgp2011_yo_3",
@@ -56589,7 +59289,13 @@
     "count": 2
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 3601,
+   "y1": 4536,
+   "nx0": 297,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_wgp2011_yo_4",
@@ -56693,7 +59399,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 4876,
+   "y1": 5845,
+   "nx0": 297,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_wgp2011_yo_5",
@@ -56909,7 +59621,13 @@
     "count": 1
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 7726,
+   "y1": 8770,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_wgp2011_yo_9",
@@ -57065,7 +59783,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 2409,
+   "y1": 3480,
+   "nx0": 297,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_wgp2011_zenkoku_3",
@@ -57173,7 +59897,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 3779,
+   "y1": 4830,
+   "nx0": 297,
+   "count_col": 921
+  }
  },
  {
   "id": "recipe_wgp2011_zenkoku_4",
@@ -57249,7 +59979,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 5170,
+   "y1": 5833,
+   "nx0": 297,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_wgp2011_zenkoku_5",
@@ -57365,7 +60101,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 6554,
+   "y1": 7659,
+   "nx0": 297,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_wgp2011_zenkoku_6",
@@ -57481,7 +60223,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 7999,
+   "y1": 9111,
+   "nx0": 297,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_wgp2011_zenkoku_7",
@@ -57585,7 +60333,13 @@
     "count": 2
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 3227,
+   "y1": 3933,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2012_haka_9",
@@ -57769,7 +60523,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 10713,
+   "y1": 11500,
+   "nx0": 288,
+   "count_col": 925
+  }
  },
  {
   "id": "recipe_wgp2012_hongkong_5",
@@ -57877,7 +60637,13 @@
     "count": 1
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 4192,
+   "y1": 5038,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2012_kana_4",
@@ -58061,7 +60827,13 @@
     "count": 2
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 6802,
+   "y1": 7535,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2012_kana_10",
@@ -58309,7 +61081,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 7757,
+   "y1": 8382,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2012_na_10",
@@ -58405,7 +61183,13 @@
     "count": 0
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 12291,
+   "y1": 13024,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2012_osa_1",
@@ -58521,7 +61305,13 @@
     "count": 4
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1355,
+   "y1": 2223,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2012_osa_4",
@@ -58781,7 +61571,13 @@
     "count": 2
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 9225,
+   "y1": 9812,
+   "nx0": 287,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2012_osa_ocr14",
@@ -58869,7 +61665,13 @@
     "count": 1
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 13549,
+   "y1": 14228,
+   "nx0": 287,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2012_sapp_6",
@@ -58933,7 +61735,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 6636,
+   "y1": 7072,
+   "nx0": 287,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2012_sapp_9",
@@ -59417,7 +62225,13 @@
     "count": 4
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 9830,
+   "y1": 10563,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2012_shiz_3",
@@ -59717,7 +62531,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 7548,
+   "y1": 8497,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2012_shiz_10",
@@ -59825,7 +62645,13 @@
     "count": 3
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 4271,
+   "y1": 4626,
+   "nx0": 287,
+   "count_col": 925
+  }
  },
  {
   "id": "recipe_wgp2012_singapore_3",
@@ -59937,7 +62763,13 @@
     "count": 3
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1292,
+   "y1": 1593,
+   "nx0": 287,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2012_tokyo_4",
@@ -60057,7 +62889,13 @@
     "count": 2
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 4600,
+   "y1": 5511,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2012_tokyo_10",
@@ -60185,7 +63023,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 10076,
+   "y1": 11021,
+   "nx0": 288,
+   "count_col": 925
+  }
  },
  {
   "id": "recipe_wgp2012_yoko_6",
@@ -60273,7 +63117,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 6957,
+   "y1": 7555,
+   "nx0": 287,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2012_yoko_9",
@@ -60365,7 +63215,13 @@
     "count": 4
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 10601,
+   "y1": 11307,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2012_zenkoku_2",
@@ -60465,7 +63321,13 @@
     "count": 1
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 1846,
+   "y1": 2606,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2013_ha_5",
@@ -60577,7 +63439,13 @@
     "count": 1
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 4761,
+   "y1": 5682,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2013_ha_8",
@@ -60801,7 +63669,13 @@
     "count": 2
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 10655,
+   "y1": 11490,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2013_kana_3",
@@ -60901,7 +63775,13 @@
     "count": 1
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 3496,
+   "y1": 4256,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2013_kana_7",
@@ -61013,7 +63893,13 @@
     "count": 1
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 6819,
+   "y1": 7692,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2013_kana_13",
@@ -61241,7 +64127,13 @@
     "count": 2
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 3899,
+   "y1": 4750,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2013_na_11",
@@ -61437,7 +64329,13 @@
     "count": 1
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 20839,
+   "y1": 21572,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2013_na_ocr20",
@@ -61541,7 +64439,13 @@
     "count": 3
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 18175,
+   "y1": 19183,
+   "nx0": 312,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_wgp2013_oka_3",
@@ -61649,7 +64553,13 @@
     "count": 1
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 3719,
+   "y1": 4533,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2013_oka_8",
@@ -61765,7 +64675,13 @@
     "count": 1
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 7170,
+   "y1": 8033,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2013_oka_9",
@@ -61929,7 +64845,13 @@
     "count": 3
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 13115,
+   "y1": 13686,
+   "nx0": 287,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2013_oka_14",
@@ -62077,7 +64999,13 @@
     "count": 2
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 8316,
+   "y1": 9184,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2013_oreyome_7",
@@ -62189,7 +65117,13 @@
     "count": 1
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 8676,
+   "y1": 9517,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2013_oreyome_9",
@@ -62245,7 +65179,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 10948,
+   "y1": 11303,
+   "nx0": 287,
+   "count_col": 925
+  }
  },
  {
   "id": "recipe_wgp2013_oreyome_12",
@@ -62353,7 +65293,13 @@
     "count": 2
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 13132,
+   "y1": 13946,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2013_oreyome_16",
@@ -62461,7 +65407,13 @@
     "count": 2
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 17615,
+   "y1": 18429,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2013_oreyome_24",
@@ -62585,7 +65537,13 @@
     "count": 2
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 24105,
+   "y1": 25027,
+   "nx0": 287,
+   "count_col": 925
+  }
  },
  {
   "id": "recipe_wgp2013_oreyome_25",
@@ -62697,7 +65655,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 25366,
+   "y1": 26196,
+   "nx0": 287,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2013_oreyome_29",
@@ -62809,7 +65773,13 @@
     "count": 2
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 28449,
+   "y1": 29290,
+   "nx0": 288,
+   "count_col": 925
+  }
  },
  {
   "id": "recipe_wgp2013_oreyome_ocr30",
@@ -62865,7 +65835,13 @@
     "count": 2
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 3074,
+   "y1": 3533,
+   "nx0": 296,
+   "count_col": 921
+  }
  },
  {
   "id": "recipe_wgp2013_oreyome2_1",
@@ -62973,7 +65949,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 2999,
+   "y1": 3883,
+   "nx0": 288,
+   "count_col": 927
+  }
  },
  {
   "id": "recipe_wgp2013_oreyome2_5",
@@ -63101,7 +66083,13 @@
     "count": 1
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 7846,
+   "y1": 8795,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2013_oreyome2_10",
@@ -63189,7 +66177,13 @@
     "count": 3
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 12398,
+   "y1": 13201,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_wgp2013_oreyome2_14",
@@ -63285,7 +66279,13 @@
     "count": 2
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 14525,
+   "y1": 15258,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2013_oreyome2_16",
@@ -63393,7 +66393,13 @@
     "count": 1
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 16527,
+   "y1": 17341,
+   "nx0": 288,
+   "count_col": 927
+  }
  },
  {
   "id": "recipe_wgp2013_oreyome2_20",
@@ -63513,7 +66519,13 @@
     "count": 2
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 20750,
+   "y1": 21645,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2013_oreyome2_ocr23",
@@ -63593,7 +66605,13 @@
     "count": 2
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 1474,
+   "y1": 2177,
+   "nx0": 296,
+   "count_col": 921
+  }
  },
  {
   "id": "recipe_wgp2013_oreyome2_ocr24",
@@ -63637,7 +66655,13 @@
     "count": 1
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 2230,
+   "y1": 2626,
+   "nx0": 298,
+   "count_col": 921
+  }
  },
  {
   "id": "recipe_wgp2013_osa_4",
@@ -63741,7 +66765,13 @@
     "count": 1
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 3858,
+   "y1": 4645,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2013_osa_8",
@@ -63873,7 +66903,13 @@
     "count": 1
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 8296,
+   "y1": 9272,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2013_osa_13",
@@ -63981,7 +67017,13 @@
     "count": 1
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 11734,
+   "y1": 12548,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2013_osa_19",
@@ -64073,7 +67115,13 @@
     "count": 2
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 18364,
+   "y1": 19070,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2013_osa_22",
@@ -64209,7 +67257,13 @@
     "count": 1
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 3292,
+   "y1": 4214,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2013_sapp_8",
@@ -64453,7 +67507,13 @@
     "count": 1
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 2308,
+   "y1": 3138,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2013_sen_8",
@@ -64569,7 +67629,13 @@
     "count": 2
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 7821,
+   "y1": 8689,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2013_sen_14",
@@ -64725,7 +67791,13 @@
     "count": 1
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 3854,
+   "y1": 4803,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2013_tokyo_8",
@@ -64833,7 +67905,13 @@
     "count": 1
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 7173,
+   "y1": 7997,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2013_tokyo_12",
@@ -64933,7 +68011,13 @@
     "count": 1
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 11476,
+   "y1": 12300,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2013_tokyo_14",
@@ -65029,7 +68113,13 @@
     "count": 4
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 13826,
+   "y1": 14559,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2013_tokyo_19",
@@ -65213,7 +68303,13 @@
     "count": 4
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 12605,
+   "y1": 13230,
+   "nx0": 287,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2013_tokyo_ocr21",
@@ -65281,7 +68377,13 @@
     "count": 2
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 17461,
+   "y1": 18090,
+   "nx0": 298,
+   "count_col": 921
+  }
  },
  {
   "id": "recipe_wgp2013_tokyo_ocr22",
@@ -65357,7 +68459,13 @@
     "count": 3
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 19968,
+   "y1": 20738,
+   "nx0": 312,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_wgp2013_zenkoku_3",
@@ -65421,7 +68529,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 4464,
+   "y1": 4900,
+   "nx0": 287,
+   "count_col": 925
+  }
  },
  {
   "id": "recipe_wgp2014_hakata_4",
@@ -65529,7 +68643,13 @@
     "count": 1
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 3556,
+   "y1": 4370,
+   "nx0": 288,
+   "count_col": 925
+  }
  },
  {
   "id": "recipe_wgp2014_hakata_6",
@@ -65629,7 +68749,13 @@
     "count": 0
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 5764,
+   "y1": 6524,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2014_hakata_8",
@@ -65829,7 +68955,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 9194,
+   "y1": 9862,
+   "nx0": 287,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2014_hakata_10",
@@ -66029,7 +69161,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 10135,
+   "y1": 11003,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2014_hakata_12",
@@ -66125,7 +69263,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 11271,
+   "y1": 12025,
+   "nx0": 287,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2014_hakata_15",
@@ -66257,7 +69401,13 @@
     "count": 1
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 8296,
+   "y1": 8840,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2014_hakata_ocr17",
@@ -66341,7 +69491,13 @@
     "count": 2
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 14395,
+   "y1": 15228,
+   "nx0": 283,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_wgp2014_kanazawa_5",
@@ -66465,7 +69621,13 @@
     "count": 2
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 4394,
+   "y1": 5316,
+   "nx0": 288,
+   "count_col": 925
+  }
  },
  {
   "id": "recipe_wgp2014_kanazawa_8",
@@ -66585,7 +69747,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 7743,
+   "y1": 8584,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2014_kanazawa_10",
@@ -66705,7 +69873,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 9917,
+   "y1": 10812,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2014_kanazawa_14",
@@ -66929,7 +70103,13 @@
     "count": 2
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 14268,
+   "y1": 15135,
+   "nx0": 282,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_wgp2014_nagoya_3",
@@ -67109,7 +70289,13 @@
     "count": 2
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 10759,
+   "y1": 11546,
+   "nx0": 287,
+   "count_col": 925
+  }
  },
  {
   "id": "recipe_wgp2014_nagoya_15",
@@ -67249,7 +70435,13 @@
     "count": 2
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 13966,
+   "y1": 14873,
+   "nx0": 282,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_wgp2014_oka_2",
@@ -67353,7 +70545,13 @@
     "count": 4
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 2226,
+   "y1": 3013,
+   "nx0": 287,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2014_oka_7",
@@ -67449,7 +70647,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 6419,
+   "y1": 7125,
+   "nx0": 287,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2014_oka_8",
@@ -67549,7 +70753,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 7425,
+   "y1": 8158,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2014_oka_9",
@@ -67645,7 +70855,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 8555,
+   "y1": 9277,
+   "nx0": 287,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2014_oka_11",
@@ -67757,7 +70973,13 @@
     "count": 1
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 10610,
+   "y1": 11451,
+   "nx0": 287,
+   "count_col": 925
+  }
  },
  {
   "id": "recipe_wgp2014_oka_15",
@@ -67897,7 +71119,13 @@
     "count": 0
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 14010,
+   "y1": 15013,
+   "nx0": 282,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2014_osaka_2",
@@ -68001,7 +71229,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 2253,
+   "y1": 3040,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2014_osaka_7",
@@ -68101,7 +71335,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 7695,
+   "y1": 8433,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2014_osaka_12",
@@ -68213,7 +71453,13 @@
     "count": 1
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 11968,
+   "y1": 12809,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2014_osaka_14",
@@ -68317,7 +71563,13 @@
     "count": 2
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 14381,
+   "y1": 14871,
+   "nx0": 282,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_wgp2014_sapporo_3",
@@ -68421,7 +71673,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 10011,
+   "y1": 10798,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2014_sapporo_4",
@@ -68525,7 +71783,13 @@
     "count": 2
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 3475,
+   "y1": 4262,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2014_sapporo_13",
@@ -68765,7 +72029,13 @@
     "count": 2
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 14552,
+   "y1": 15487,
+   "nx0": 282,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_wgp2014_sen_6",
@@ -68849,7 +72119,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 6572,
+   "y1": 7143,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2014_sen_10",
@@ -68949,7 +72225,13 @@
     "count": 1
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 10808,
+   "y1": 11568,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2014_sen_13",
@@ -69109,7 +72391,13 @@
     "count": 1
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 13180,
+   "y1": 13873,
+   "nx0": 283,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_wgp2014_tokyo_3",
@@ -69209,7 +72497,13 @@
     "count": 3
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 3635,
+   "y1": 4421,
+   "nx0": 286,
+   "count_col": 925
+  }
  },
  {
   "id": "recipe_wgp2014_tokyo_4",
@@ -69517,7 +72811,13 @@
     "count": 3
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 17530,
+   "y1": 18341,
+   "nx0": 288,
+   "count_col": 925
+  }
  },
  {
   "id": "recipe_wgp2014_tokyo_20",
@@ -69561,7 +72861,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 18978,
+   "y1": 19470,
+   "nx0": 284,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_wgp2014_zenkoku_4",
@@ -69757,7 +73063,13 @@
     "count": 3
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 6223,
+   "y1": 6981,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2015_hakata_7",
@@ -69845,7 +73157,13 @@
     "count": 2
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 7256,
+   "y1": 7951,
+   "nx0": 287,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2015_hakata_12",
@@ -69945,7 +73263,13 @@
     "count": 1
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 10155,
+   "y1": 10888,
+   "nx0": 287,
+   "count_col": 925
+  }
  },
  {
   "id": "recipe_wgp2015_hakata_ocr14",
@@ -70053,7 +73377,13 @@
     "count": 1
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 12244,
+   "y1": 13074,
+   "nx0": 287,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2015_kanazawa_7",
@@ -70277,7 +73607,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 10459,
+   "y1": 11516,
+   "nx0": 287,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2015_kanazawa_13",
@@ -70381,7 +73717,13 @@
     "count": 1
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 11788,
+   "y1": 12576,
+   "nx0": 288,
+   "count_col": 925
+  }
  },
  {
   "id": "recipe_wgp2015_kanazawa_ocr14",
@@ -70485,7 +73827,13 @@
     "count": 2
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 12856,
+   "y1": 13639,
+   "nx0": 287,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2015_nagoya_5",
@@ -70569,7 +73917,13 @@
     "count": 4
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 4353,
+   "y1": 5021,
+   "nx0": 288,
+   "count_col": 925
+  }
  },
  {
   "id": "recipe_wgp2015_nagoya_8",
@@ -70685,7 +74039,13 @@
     "count": 2
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 7255,
+   "y1": 8139,
+   "nx0": 287,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2015_nagoya_11",
@@ -70817,7 +74177,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 9499,
+   "y1": 10491,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2015_nagoya_12",
@@ -70941,7 +74307,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 10764,
+   "y1": 11686,
+   "nx0": 287,
+   "count_col": 925
+  }
  },
  {
   "id": "recipe_wgp2015_nagoya_14",
@@ -71121,7 +74493,13 @@
     "count": 1
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 13066,
+   "y1": 13910,
+   "nx0": 287,
+   "count_col": 927
+  }
  },
  {
   "id": "recipe_wgp2015_okayama_4",
@@ -71205,7 +74583,13 @@
     "count": 1
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 3604,
+   "y1": 4272,
+   "nx0": 288,
+   "count_col": 925
+  }
  },
  {
   "id": "recipe_wgp2015_okayama_5",
@@ -71481,7 +74865,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 12832,
+   "y1": 13648,
+   "nx0": 287,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2015_okayama_15",
@@ -71633,7 +75023,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 2533,
+   "y1": 3498,
+   "nx0": 287,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2015_osaka_4",
@@ -71993,7 +75389,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 11116,
+   "y1": 11909,
+   "nx0": 287,
+   "count_col": 925
+  }
  },
  {
   "id": "recipe_wgp2015_osaka_14",
@@ -72101,7 +75503,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 13404,
+   "y1": 14230,
+   "nx0": 287,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2015_sapporo_6",
@@ -72213,7 +75621,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 6266,
+   "y1": 7107,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2015_sapporo_7",
@@ -72473,7 +75887,13 @@
     "count": 1
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 12714,
+   "y1": 13338,
+   "nx0": 287,
+   "count_col": 925
+  }
  },
  {
   "id": "recipe_wgp2015_sendai_4",
@@ -72561,7 +75981,13 @@
     "count": 2
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 3583,
+   "y1": 4262,
+   "nx0": 288,
+   "count_col": 925
+  }
  },
  {
   "id": "recipe_wgp2015_sendai_9",
@@ -72653,7 +76079,13 @@
     "count": 3
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 8062,
+   "y1": 8768,
+   "nx0": 287,
+   "count_col": 925
+  }
  },
  {
   "id": "recipe_wgp2015_sendai_14",
@@ -72769,7 +76201,13 @@
     "count": 1
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 13583,
+   "y1": 14313,
+   "nx0": 287,
+   "count_col": 927
+  }
  },
  {
   "id": "recipe_wgp2015_tokyo_4",
@@ -72881,7 +76319,13 @@
     "count": 1
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 3832,
+   "y1": 4673,
+   "nx0": 287,
+   "count_col": 925
+  }
  },
  {
   "id": "recipe_wgp2015_tokyo_6",
@@ -72973,7 +76417,13 @@
     "count": 2
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 7089,
+   "y1": 7795,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2015_tokyo_14",
@@ -73065,7 +76515,13 @@
     "count": 4
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 13234,
+   "y1": 13913,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2015_tokyo_18",
@@ -73181,7 +76637,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 17508,
+   "y1": 18349,
+   "nx0": 287,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2015_tokyo_19",
@@ -73309,7 +76771,13 @@
     "count": 2
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 6121,
+   "y1": 6816,
+   "nx0": 287,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2015_zenkoku_1",
@@ -73417,7 +76885,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 951,
+   "y1": 1781,
+   "nx0": 287,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2015_zenkoku_3",
@@ -73541,7 +77015,13 @@
     "count": 3
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 3056,
+   "y1": 3994,
+   "nx0": 287,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2015_zenkoku_5",
@@ -73661,7 +77141,13 @@
     "count": 2
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 3567,
+   "y1": 4300,
+   "nx0": 287,
+   "count_col": 925
+  }
  },
  {
   "id": "recipe_wgp2016_hakata_10",
@@ -73769,7 +77255,13 @@
     "count": 1
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 9940,
+   "y1": 10755,
+   "nx0": 288,
+   "count_col": 925
+  }
  },
  {
   "id": "recipe_wgp2016_hakata_12",
@@ -73869,7 +77361,13 @@
     "count": 2
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 11026,
+   "y1": 11679,
+   "nx0": 287,
+   "count_col": 927
+  }
  },
  {
   "id": "recipe_wgp2016_kanazawa_6",
@@ -74041,7 +77539,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 10834,
+   "y1": 11595,
+   "nx0": 287,
+   "count_col": 928
+  }
  },
  {
   "id": "recipe_wgp2016_nagoya_4",
@@ -74201,7 +77705,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 4548,
+   "y1": 5686,
+   "nx0": 287,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2016_nagoya_10",
@@ -74293,7 +77803,13 @@
     "count": 1
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 10464,
+   "y1": 11171,
+   "nx0": 288,
+   "count_col": 925
+  }
  },
  {
   "id": "recipe_wgp2016_nagoya_11",
@@ -74429,7 +77945,13 @@
     "count": 2
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 11443,
+   "y1": 12228,
+   "nx0": 287,
+   "count_col": 928
+  }
  },
  {
   "id": "recipe_wgp2016_okayama_2",
@@ -74869,7 +78391,13 @@
     "count": 1
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 2196,
+   "y1": 3015,
+   "nx0": 288,
+   "count_col": 929
+  }
  },
  {
   "id": "recipe_wgp2016_okayama_ocr14",
@@ -74981,7 +78509,13 @@
     "count": 0
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 10758,
+   "y1": 11542,
+   "nx0": 287,
+   "count_col": 927
+  }
  },
  {
   "id": "recipe_wgp2016_osaka_2",
@@ -75177,7 +78711,13 @@
     "count": 0
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 9500,
+   "y1": 10257,
+   "nx0": 287,
+   "count_col": 927
+  }
  },
  {
   "id": "recipe_wgp2016_osaka_10",
@@ -75345,7 +78885,13 @@
     "count": 2
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 2229,
+   "y1": 3043,
+   "nx0": 287,
+   "count_col": 928
+  }
  },
  {
   "id": "recipe_wgp2016_sapporo_1",
@@ -75453,7 +78999,13 @@
     "count": 0
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 1196,
+   "y1": 1980,
+   "nx0": 287,
+   "count_col": 928
+  }
  },
  {
   "id": "recipe_wgp2016_sapporo_3",
@@ -75553,7 +79105,13 @@
     "count": 1
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 3441,
+   "y1": 4201,
+   "nx0": 288,
+   "count_col": 925
+  }
  },
  {
   "id": "recipe_wgp2016_sapporo_11",
@@ -75673,7 +79231,13 @@
     "count": 1
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 10237,
+   "y1": 11133,
+   "nx0": 288,
+   "count_col": 925
+  }
  },
  {
   "id": "recipe_wgp2016_sapporo_ocr12",
@@ -75777,7 +79341,13 @@
     "count": 1
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 11404,
+   "y1": 12163,
+   "nx0": 287,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2016_sendai_4",
@@ -76097,7 +79667,13 @@
     "count": 3
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 3765,
+   "y1": 4471,
+   "nx0": 288,
+   "count_col": 925
+  }
  },
  {
   "id": "recipe_wgp2016_tokyo_6",
@@ -76249,7 +79825,13 @@
     "count": 1
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 6783,
+   "y1": 7867,
+   "nx0": 287,
+   "count_col": 926
+  }
  },
  {
   "id": "recipe_wgp2016_tokyo_10",
@@ -76345,7 +79927,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 10340,
+   "y1": 11125,
+   "nx0": 287,
+   "count_col": 928
+  }
  },
  {
   "id": "recipe_wgp2016_tokyo_15",
@@ -76469,7 +80057,13 @@
     "count": 0
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 15920,
+   "y1": 16840,
+   "nx0": 287,
+   "count_col": 928
+  }
  },
  {
   "id": "recipe_wgp2016_tokyo_19",
@@ -76617,7 +80211,13 @@
     "count": 2
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 2526,
+   "y1": 3419,
+   "nx0": 287,
+   "count_col": 928
+  }
  },
  {
   "id": "recipe_wpg2010_ha_2",
@@ -76717,7 +80317,13 @@
     "count": 4
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 2234,
+   "y1": 3169,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_wpg2010_ka_1",
@@ -76913,7 +80519,13 @@
     "count": 1
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 779,
+   "y1": 1680,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_wpg2010_na_4",
@@ -77025,7 +80637,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 4508,
+   "y1": 5552,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_wpg2010_na_5",
@@ -77129,7 +80747,13 @@
     "count": 3
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 5851,
+   "y1": 6691,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_wpg2010_ok_3",
@@ -77221,7 +80845,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 3296,
+   "y1": 4170,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_wpg2010_ok_4",
@@ -77317,7 +80947,13 @@
     "count": 3
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 4517,
+   "y1": 5418,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_wpg2010_oo_2",
@@ -77401,7 +81037,13 @@
     "count": 4
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 2216,
+   "y1": 3015,
+   "nx0": 297,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_wpg2010_oo_4",
@@ -77505,7 +81147,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 4521,
+   "y1": 5497,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_wpg2010_sa_3",
@@ -77589,7 +81237,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 3468,
+   "y1": 4267,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_wpg2010_se_2",
@@ -77685,7 +81339,13 @@
     "count": 4
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 2112,
+   "y1": 3013,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_wpg2010_se_4",
@@ -77781,7 +81441,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 4485,
+   "y1": 5393,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_wpg2010_se_5",
@@ -78009,7 +81675,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 2091,
+   "y1": 3169,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_wpg2010_yo_4",
@@ -78113,7 +81785,13 @@
     "count": 2
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 5875,
+   "y1": 6613,
+   "nx0": 298,
+   "count_col": 919
+  }
  },
  {
   "id": "recipe_wpg2010_zenkoku_3",
@@ -78209,7 +81887,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 3363,
+   "y1": 4264,
+   "nx0": 298,
+   "count_col": 920
+  }
  },
  {
   "id": "recipe_wpg2010_zenkoku_4",
@@ -78401,7 +82085,13 @@
     "count": 1
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 4380,
+   "y1": 5221,
+   "nx0": 288,
+   "count_col": 925
+  }
  },
  {
   "id": "wgp2017_hakata_3",
@@ -78481,7 +82171,13 @@
     "count": 3
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 3768,
+   "y1": 4368,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "wgp2017_hakata_4",
@@ -78673,7 +82369,13 @@
     "count": 4
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 12037,
+   "y1": 12878,
+   "nx0": 288,
+   "count_col": 925
+  }
  },
  {
   "id": "wgp2017_hakata_13",
@@ -78777,7 +82479,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 13151,
+   "y1": 13935,
+   "nx0": 287,
+   "count_col": 928
+  }
  },
  {
   "id": "wgp2017_hakata_14",
@@ -78973,7 +82681,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 4530,
+   "y1": 5452,
+   "nx0": 287,
+   "count_col": 925
+  }
  },
  {
   "id": "wgp2017_hamamatsu_6",
@@ -79097,7 +82811,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 6839,
+   "y1": 7759,
+   "nx0": 288,
+   "count_col": 925
+  }
  },
  {
   "id": "wgp2017_hamamatsu_7",
@@ -79289,7 +83009,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 3392,
+   "y1": 4233,
+   "nx0": 287,
+   "count_col": 925
+  }
  },
  {
   "id": "wgp2017_nagoya_4",
@@ -79521,7 +83247,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 6815,
+   "y1": 7683,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "wgp2017_nagoya_7",
@@ -79729,7 +83461,13 @@
     "count": 3
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 9185,
+   "y1": 9918,
+   "nx0": 287,
+   "count_col": 925
+  }
  },
  {
   "id": "wgp2017_nagoya_13",
@@ -79945,7 +83683,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 3234,
+   "y1": 4102,
+   "nx0": 287,
+   "count_col": 925
+  }
  },
  {
   "id": "wgp2017_okayama_4",
@@ -80033,7 +83777,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 4375,
+   "y1": 5049,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "wgp2017_osaka_1",
@@ -80145,7 +83895,13 @@
     "count": 1
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 1773,
+   "y1": 2609,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "wgp2017_osaka_3",
@@ -80233,7 +83989,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 2887,
+   "y1": 3566,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "wgp2017_osaka_7",
@@ -80341,7 +84103,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 6864,
+   "y1": 7651,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "wgp2017_osaka_9",
@@ -80437,7 +84205,13 @@
     "count": 4
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 9011,
+   "y1": 9690,
+   "nx0": 287,
+   "count_col": 925
+  }
  },
  {
   "id": "wgp2017_osaka_11",
@@ -80705,7 +84479,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 17629,
+   "y1": 18412,
+   "nx0": 287,
+   "count_col": 928
+  }
  },
  {
   "id": "wgp2017_osaka_23",
@@ -80809,7 +84589,13 @@
     "count": 2
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 22983,
+   "y1": 23786,
+   "nx0": 288,
+   "count_col": 925
+  }
  },
  {
   "id": "wgp2017_osaka_25",
@@ -80913,7 +84699,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 24058,
+   "y1": 24819,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "wgp2017_osaka_26",
@@ -81005,7 +84797,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 25092,
+   "y1": 25794,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "wgp2017_osaka_27",
@@ -81125,7 +84923,13 @@
     "count": 2
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 11273,
+   "y1": 11925,
+   "nx0": 288,
+   "count_col": 925
+  }
  },
  {
   "id": "wgp2017_sapporo_5",
@@ -81229,7 +85033,13 @@
     "count": 3
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 5400,
+   "y1": 6186,
+   "nx0": 286,
+   "count_col": 925
+  }
  },
  {
   "id": "wgp2017_sapporo_6",
@@ -81373,7 +85183,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 2969,
+   "y1": 3643,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "wgp2017_takamatsu_5",
@@ -81509,7 +85325,13 @@
     "count": 1
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 1858,
+   "y1": 2645,
+   "nx0": 288,
+   "count_col": 925
+  }
  },
  {
   "id": "wgp2017_tokyo_8",
@@ -81625,7 +85447,13 @@
     "count": 1
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 7294,
+   "y1": 8178,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "wgp2017_tokyo_12",
@@ -81729,7 +85557,13 @@
     "count": 1
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 11611,
+   "y1": 12398,
+   "nx0": 288,
+   "count_col": 925
+  }
  },
  {
   "id": "wgp2017_tokyo_19",
@@ -81837,7 +85671,13 @@
     "count": 1
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 17177,
+   "y1": 17991,
+   "nx0": 288,
+   "count_col": 925
+  }
  },
  {
   "id": "wgp2017_tokyo_26",
@@ -82085,7 +85925,13 @@
     "count": 2
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 25982,
+   "y1": 26770,
+   "nx0": 287,
+   "count_col": 927
+  }
  },
  {
   "id": "wgp2017_yamagata_3",
@@ -82169,7 +86015,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 3202,
+   "y1": 3850,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "wgp2018_hakata_5",
@@ -82373,7 +86225,13 @@
     "count": 1
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 6923,
+   "y1": 7785,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "wgp2018_hakata_13",
@@ -82485,7 +86343,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 13468,
+   "y1": 14361,
+   "nx0": 287,
+   "count_col": 928
+  }
  },
  {
   "id": "wgp2018_hakata_15",
@@ -82649,7 +86513,13 @@
     "count": 1
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 3605,
+   "y1": 4473,
+   "nx0": 288,
+   "count_col": 925
+  }
  },
  {
   "id": "wgp2018_kanazawa_6",
@@ -82741,7 +86611,13 @@
     "count": 1
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 6879,
+   "y1": 7633,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "wgp2018_kanazawa_13",
@@ -82825,7 +86701,13 @@
     "count": 0
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 13314,
+   "y1": 13963,
+   "nx0": 287,
+   "count_col": 927
+  }
  },
  {
   "id": "wgp2018_kanazawa_16",
@@ -82953,7 +86835,13 @@
     "count": 4
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 9519,
+   "y1": 10279,
+   "nx0": 288,
+   "count_col": 925
+  }
  },
  {
   "id": "wgp2018_nagoya_12",
@@ -83057,7 +86945,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 13866,
+   "y1": 14721,
+   "nx0": 287,
+   "count_col": 928
+  }
  },
  {
   "id": "wgp2018_nagoya_13",
@@ -83169,7 +87063,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 15024,
+   "y1": 15865,
+   "nx0": 288,
+   "count_col": 925
+  }
  },
  {
   "id": "wgp2018_nagoya_17",
@@ -83281,7 +87181,13 @@
     "count": 3
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 4789,
+   "y1": 5198,
+   "nx0": 287,
+   "count_col": 925
+  }
  },
  {
   "id": "wgp2018_okayama_6",
@@ -83377,7 +87283,13 @@
     "count": 1
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 7026,
+   "y1": 7759,
+   "nx0": 288,
+   "count_col": 925
+  }
  },
  {
   "id": "wgp2018_okayama_12",
@@ -83501,7 +87413,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 13561,
+   "y1": 14454,
+   "nx0": 287,
+   "count_col": 928
+  }
  },
  {
   "id": "wgp2018_okayama_14",
@@ -83629,7 +87547,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 5760,
+   "y1": 6547,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "wgp2018_osaka_11",
@@ -83925,7 +87849,13 @@
     "count": 2
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 13640,
+   "y1": 14397,
+   "nx0": 287,
+   "count_col": 928
+  }
  },
  {
   "id": "wgp2018_sapporo_4",
@@ -84129,7 +88059,13 @@
     "count": 0
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 13471,
+   "y1": 14229,
+   "nx0": 287,
+   "count_col": 927
+  }
  },
  {
   "id": "wgp2018_sendai_9",
@@ -84337,7 +88273,13 @@
     "count": 2
    }
   ],
-  "reason": "new_deck_invalid"
+  "reason": "new_deck_invalid",
+  "region": {
+   "y0": 10186,
+   "y1": 11023,
+   "nx0": 287,
+   "count_col": 926
+  }
  },
  {
   "id": "wgp2018_tokyo_12",
@@ -84429,7 +88371,13 @@
     "count": 0
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 13769,
+   "y1": 14418,
+   "nx0": 287,
+   "count_col": 927
+  }
  },
  {
   "id": "wgp2018_tokyo_13",
@@ -84521,7 +88469,13 @@
     "count": 3
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 14721,
+   "y1": 15423,
+   "nx0": 286,
+   "count_col": 925
+  }
  },
  {
   "id": "wgp2019_nagoya_2",
@@ -84637,7 +88591,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 2125,
+   "y1": 3044,
+   "nx0": 287,
+   "count_col": 928
+  }
  },
  {
   "id": "wgp2019_nagoya_6",
@@ -84793,7 +88753,13 @@
     "count": 1
    }
   ],
-  "reason": "no_ocr_match"
+  "reason": "no_ocr_match",
+  "region": {
+   "y0": 7653,
+   "y1": 8791,
+   "nx0": 288,
+   "count_col": 926
+  }
  },
  {
   "id": "wgp2019_osaka_1",
@@ -84909,7 +88875,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 977,
+   "y1": 1896,
+   "nx0": 287,
+   "count_col": 928
+  }
  },
  {
   "id": "wgp2019_osaka_7",
@@ -85029,7 +89001,13 @@
     "count": 2
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 7702,
+   "y1": 8613,
+   "nx0": 287,
+   "count_col": 926
+  }
  },
  {
   "id": "wgp2019_osaka_8",
@@ -85161,7 +89139,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 978,
+   "y1": 1819,
+   "nx0": 288,
+   "count_col": 925
+  }
  },
  {
   "id": "wgp2019_sapporo_3",
@@ -85257,7 +89241,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 7299,
+   "y1": 8083,
+   "nx0": 287,
+   "count_col": 928
+  }
  },
  {
   "id": "wgp2019_sapporo_5",
@@ -85353,7 +89343,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 5287,
+   "y1": 6071,
+   "nx0": 287,
+   "count_col": 928
+  }
  },
  {
   "id": "wgp2019_sapporo_7",
@@ -85449,7 +89445,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 3086,
+   "y1": 3870,
+   "nx0": 287,
+   "count_col": 928
+  }
  },
  {
   "id": "wgp2019_sapporo_8",
@@ -85565,7 +89567,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 5298,
+   "y1": 6082,
+   "nx0": 287,
+   "count_col": 928
+  }
  },
  {
   "id": "wgp2019_sendai_5",
@@ -85661,7 +89669,13 @@
     "count": 1
    }
   ],
-  "reason": "both_invalid"
+  "reason": "both_invalid",
+  "region": {
+   "y0": 977,
+   "y1": 1761,
+   "nx0": 287,
+   "count_col": 928
+  }
  },
  {
   "id": "wgp2019_sendai_8",
