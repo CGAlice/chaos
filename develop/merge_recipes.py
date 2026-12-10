@@ -26,6 +26,7 @@ OCR = os.path.join(ROOT, "develop", "out", "recipes_ocr_v2.json")
 OUT = os.path.join(ROOT, "develop", "out", "recipes_merged.json")
 REPORT = os.path.join(ROOT, "develop", "out", "merge_report.md")
 MANUAL = os.path.join(ROOT, "develop", "review", "manual.json")
+HTML_FIX = os.path.join(ROOT, "develop", "out", "html_shift_fixed.json")
 RAW = "https://raw.githubusercontent.com/CGAlice/chaos/master/shots/recipe/"
 
 
@@ -54,6 +55,7 @@ def main(apply: bool):
     with open(OCR, encoding="utf-8") as f:
         ocr = json.load(f)
 
+    html_fix = json.load(open(HTML_FIX, encoding="utf-8")) if os.path.exists(HTML_FIX) else {}
     by_page = collections.defaultdict(list)
     for r in recipes:
         by_page[stem(r["source_file"])].append(r)
@@ -64,6 +66,14 @@ def main(apply: bool):
     out = []
     for page in sorted(set(by_page) | set(ocr_by_page)):
         olds, decks = by_page.get(page, []), ocr_by_page.get(page, [])
+        fixed_olds = []
+        for o in olds:
+            if o["id"] in html_fix:  # 旧HTMLパーサーのずれを復元したもの
+                f = html_fix[o["id"]]
+                o = dict(o, cards=f["cards"], partner=f["partner"], total=sum(c["count"] for c in f["cards"]), method="html_shiftfix")
+                stats["html_shift_fixed"] += 1
+            fixed_olds.append(o)
+        olds = fixed_olds
         # 対応付け: 重なりの大きい順に貪欲に
         pairs = sorted(((overlap(o["cards"], d["cards"]), i, j) for i, o in enumerate(olds) for j, d in enumerate(decks)), reverse=True)
         used_o, used_d, match = set(), set(), {}
