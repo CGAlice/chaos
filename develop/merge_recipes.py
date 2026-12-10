@@ -86,6 +86,9 @@ def main(apply: bool):
             r = dict(old)
             r.pop("flags", None)
             old_issues = validate(r, card_map)
+            if r.get("method") == "html_shiftfix":
+                # 復元したHTMLは元の表どおり。重複行・card_map 未収録は誤りではない
+                old_issues = [x for x in old_issues if x not in ("dup_entry", "unknown_card")]
             r.setdefault("method", "html" if r.get("source_url") else "image_ocr")
             if i in match:
                 d = decks[match[i]]
@@ -98,8 +101,9 @@ def main(apply: bool):
                     r = new
                     stats["replaced_by_ocr"] += 1
                 elif not new_issues and not old_issues:
-                    r["needs_review"] = "html_and_ocr_differ"
-                    stats["conflict"] += 1
+                    # HTMLを採用（照合では食い違いの大半がOCR側の数字の読み違いだった）
+                    r["ocr_disagrees"] = True
+                    stats["conflict_html_kept"] += 1
                 else:
                     if len(new_issues) < len(old_issues):
                         r = new

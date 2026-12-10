@@ -34,6 +34,18 @@ def candidates(cards, cm):
     return out
 
 
+def loose_candidates(cards):
+    nums = [c["number"] for c in cards]
+    cnts = [c["count"] for c in cards]
+    out = []
+    for k in range(1, len(cards) - 7):
+        n = len(cards) - k
+        fixed = [{"number": nums[k + i], "count": cnts[i]} for i in range(n)]
+        if sum(c["count"] for c in fixed) == 60:
+            out.append((k, fixed))
+    return out
+
+
 def main():
     cm = load_card_map()
     recipes = json.load(open(os.path.join(ROOT, "chaos-sim", "recipes.json"), encoding="utf-8"))
@@ -43,6 +55,12 @@ def main():
             continue
         stats["html_invalid"] += 1
         c = candidates(r["cards"], cm)
+        if not c:
+            # 同じ番号が2行（GR版パートナーなど）や card_map 未収録の番号がある場合:
+            # 合計60枚になる k が1通りだけなら採用する
+            c = loose_candidates(r["cards"])
+            if len(c) == 1:
+                stats["fixed_loose"] += 1
         if len(c) == 1:
             k, cards = c[0]
             fixed[r["id"]] = {"cards": cards, "partner": cards[0]["number"], "shift": k}
