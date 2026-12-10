@@ -6,7 +6,16 @@ q = [x for x in json.load(open(os.path.join(HERE, os.environ.get("QUEUE", "queue
 i, n = int(sys.argv[1]), int(sys.argv[2]) if len(sys.argv) > 2 else 3
 ims = []
 for k, x in enumerate(q[i:i + n]):
-    im = Image.open(os.path.join(HERE, x["crop"]))
+    up = int(os.environ.get("UP", "0"))
+    if up and x.get("region"):
+        # 上の行が切れている場合: 元画像から上に広げて切り直す
+        sys.path.insert(0, os.path.dirname(HERE))
+        from make_crops import crop_deck
+        from ocr_recipes_v2 import RECIPE_DIR
+        reg = dict(x["region"], y0=max(0, x["region"]["y0"] - up))
+        im = crop_deck(Image.open(os.path.join(RECIPE_DIR, x["page"])).convert("RGB"), reg)
+    else:
+        im = Image.open(os.path.join(HERE, x["crop"]))
     canvas = Image.new("RGB", (im.width, im.height + 24), "white")
     canvas.paste(im, (0, 24))
     ImageDraw.Draw(canvas).text((4, 4), f"[{i + k}] {x['id']}", fill="red")
