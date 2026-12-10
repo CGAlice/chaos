@@ -12,7 +12,7 @@ for k, x in enumerate(q[i:i + n]):
         sys.path.insert(0, os.path.dirname(HERE))
         from make_crops import crop_deck
         from ocr_recipes_v2 import RECIPE_DIR
-        reg = dict(x["region"], y0=max(0, x["region"]["y0"] - up))
+        reg = dict(x["region"], y0=max(0, x["region"]["y0"] - up), y1=x["region"]["y1"] + int(os.environ.get("DOWN", "0")))
         im = crop_deck(Image.open(os.path.join(RECIPE_DIR, x["page"])).convert("RGB"), reg)
     else:
         im = Image.open(os.path.join(HERE, x["crop"]))
