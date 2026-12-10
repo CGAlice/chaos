@@ -1,0 +1,9389 @@
+{
+ "list_newcomer_1": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "bad_count",
+  "dup_entry"
+ ],
+ "list_newcomer_2": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "bad_count",
+  "dup_entry"
+ ],
+ "list_newcomer_3": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "bad_count",
+  "dup_entry"
+ ],
+ "list_newcomer_4": [
+  "total_not_60",
+  "no_partner",
+  "bad_count",
+  "dup_entry"
+ ],
+ "list_newcomer_5": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "bad_count",
+  "dup_entry"
+ ],
+ "list_newcomer_6": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_murap11_1": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "recipe_murap13_1": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "recipe_murap15_1": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_murap17_1": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_murap9_1": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_murap9_2": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_oreyome_chaosfes15_1": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_oreyome_chaosfes15_2": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "recipe_oreyome_chaosfes15_3": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_oreyome_chaosfes15_4": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_oreyome_chaosfes15_5": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_oreyome_chaosfes15_6": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_oreyome_chaosfes15_7": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_oreyome_chaosfes15_8": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_oreyome_character1_1": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_oreyome_character1_2": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "recipe_oreyome_character1_3": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_oreyome_character1_4": [
+  "total_not_60",
+  "no_partner",
+  "bad_count",
+  "dup_entry"
+ ],
+ "recipe_oreyome_character1_5": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_oreyome_character1_6": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_oreyome_character1_7": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_radio01_1": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_radio02_1": [
+  "total_not_60",
+  "no_partner",
+  "bad_count"
+ ],
+ "recipe_radio02_2": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_radio03_1": [
+  "total_not_60",
+  "no_partner",
+  "bad_count"
+ ],
+ "recipe_radio03_2": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_radio04_1": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_ss_trio_1": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "recipe_ss_trio_2": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_ss_trio_3": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_ss_trio_4": [
+  "total_not_60",
+  "no_partner",
+  "bad_count",
+  "dup_entry"
+ ],
+ "recipe_ss_trio_5": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_ss_trio_6": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_ss_trio_7": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_ss_trio_8": [
+  "total_not_60",
+  "no_partner",
+  "bad_count",
+  "dup_entry"
+ ],
+ "recipe_tag_1": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_tag_2": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "aho01_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "aho02_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "aho03_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "aho04_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "arp_01_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "arp_02_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "arp_03_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "arp_04_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "arp_05_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "arp_06_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "arp_07_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "arp_08_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "arp_09_1": [
+  "total_not_60",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "au01_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "au02_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "au03_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "au04_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "au05_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "bw01_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "bw02_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "bw03_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "bw04_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "dc301_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "dc302_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "dc303_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "dc304_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "ge_01_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "ge_02_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "ge_03_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "ge_04_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "ge_05_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "ge_06_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "ge_07_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "godo01_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "godo02_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "godo03_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "godo04_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "godo05_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "godo06_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "godo07_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "hm_01_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "hm_02_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "hm_03_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "hm_04_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "is_eb_01_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "is_eb_02_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "is_eb_03_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "is_eb_04_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "is_eb_05_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "kf01_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "kf02_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "kf03_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "kf04_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "ks05_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "ks06_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "ks07_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "ks08_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "los01_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "los02_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "los03_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "los04_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "los_eb_01_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "los_eb_02_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "los_eb_03_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "los_eb_04_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "los_eb_05_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "los_eb_06_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "los_eb_07_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "los_eb_08_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "mahoiku01_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "mahoiku02_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "mahoiku03_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "mahoiku04_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "nb_01_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "nb_02_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "nb_03_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "nb_04_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "nb_05_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "nb_06_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "nb_07_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "nb_08_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "nb_09_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "nb_10_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "ngl01_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "ngl02_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "ngl03_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "ngl04_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "nico_recipe16_1": [],
+ "nico_recipe19_1": [],
+ "nico_recipe29_1": [],
+ "nico_recipe32_1": [],
+ "nico_recipe49_1": [
+  "total_not_60"
+ ],
+ "nico_recipe60_1": [],
+ "nico_recipe61_1": [],
+ "ns_01_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "ns_02_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "ns_03_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "ns_04_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "ns_05_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "ol01_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "ol02_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "ol03_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "ol04_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "pla_memo_01_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "pla_memo_02_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "pla_memo_03_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "pla_memo_04_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "pla_memo_05_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "pla_memo_06_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "ra01_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "ra02_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "ra03_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "ra04_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "re01_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "re02_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "re04_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_5th_osaka_1": [],
+ "recipe_5th_osaka_2": [],
+ "recipe_5th_osaka_3": [],
+ "recipe_5th_osaka_4": [],
+ "recipe_5th_osaka_5": [],
+ "recipe_5th_osaka_6": [],
+ "recipe_5th_osaka_7": [],
+ "recipe_5th_osaka_8": [],
+ "recipe_5th_osaka_9": [],
+ "recipe_5th_osaka_10": [],
+ "recipe_5th_osaka_11": [],
+ "recipe_5th_osaka_12": [],
+ "recipe_5th_osaka_13": [],
+ "recipe_5th_osaka_14": [],
+ "recipe_5th_osaka_15": [],
+ "recipe_5th_osaka_16": [],
+ "recipe_5th_osaka_17": [],
+ "recipe_5th_osaka_18": [],
+ "recipe_5th_osaka_19": [],
+ "recipe_5th_osaka_20": [],
+ "recipe_5th_osaka_21": [],
+ "recipe_5th_tokyo_1": [],
+ "recipe_5th_tokyo_2": [],
+ "recipe_5th_tokyo_3": [],
+ "recipe_5th_tokyo_4": [],
+ "recipe_5th_tokyo_5": [],
+ "recipe_5th_tokyo_6": [],
+ "recipe_5th_tokyo_7": [],
+ "recipe_5th_tokyo_8": [],
+ "recipe_5th_tokyo_9": [],
+ "recipe_5th_tokyo_10": [],
+ "recipe_5th_tokyo_11": [],
+ "recipe_5th_tokyo_12": [],
+ "recipe_5th_tokyo_13": [],
+ "recipe_5th_tokyo_14": [],
+ "recipe_5th_tokyo_15": [],
+ "recipe_5th_tokyo_16": [],
+ "recipe_5th_tokyo_17": [],
+ "recipe_5th_tokyo_18": [],
+ "recipe_5th_tokyo_19": [],
+ "recipe_5th_tokyo_20": [],
+ "recipe_5th_tokyo_21": [],
+ "recipe_5th_tokyo_22": [],
+ "recipe_5th_tokyo_23": [],
+ "recipe_5th_tokyo_24": [],
+ "recipe_5th_tokyo_25": [],
+ "recipe_5th_tokyo_26": [],
+ "recipe_5th_tokyo_27": [],
+ "recipe_5th_tokyo_28": [],
+ "recipe_ab_01_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_ab_02_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_ab_03_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_ab_04_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_ab_05_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_ab_06_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_ab_07_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_and_01_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_and_02_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_and_03_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_and_04_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_and_05_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_and_06_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_and_07_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_and_08_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_aokana01_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_aokana02_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_aokana03_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_aokana04_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_aoki_01_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_aoki_02_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_aoki_03_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_aoki_04_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_aoki_05_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_aoki_07_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_aoki_08_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_aria01_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_aria02_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_aria03_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_aria04_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_aria05_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_aria06_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_aria07_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_aria_bpr02_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_au200_01_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_au200_02_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_au200_03_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_au200_04_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_au200_05_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_au200_06_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_au200_07_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_au300_01_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_au300_02_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_au300_03_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_au300_04_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_au300_05_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_au300_06_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_au300_07_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_au300_08_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_bts2_01_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_bts2_02_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_bts2_03_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_bts2_04_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_bts2_05_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_bts2_06_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_btta_01_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_btta_02_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_btta_03_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_btta_04_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_carnival_ha_1": [],
+ "recipe_carnival_ha_2": [],
+ "recipe_carnival_ha_3": [],
+ "recipe_carnival_ha_4": [],
+ "recipe_carnival_ha_5": [],
+ "recipe_carnival_na_1": [],
+ "recipe_carnival_na_2": [],
+ "recipe_carnival_na_3": [],
+ "recipe_carnival_na_4": [],
+ "recipe_carnival_na_5": [],
+ "recipe_carnival_oo_1": [],
+ "recipe_carnival_oo_2": [],
+ "recipe_carnival_oo_3": [],
+ "recipe_carnival_oo_4": [],
+ "recipe_carnival_oo_5": [],
+ "recipe_carnival_sa_1": [],
+ "recipe_carnival_sa_2": [],
+ "recipe_carnival_sa_3": [],
+ "recipe_carnival_sa_4": [],
+ "recipe_carnival_sa_5": [],
+ "recipe_carnival_se_1": [],
+ "recipe_carnival_se_2": [],
+ "recipe_carnival_se_3": [],
+ "recipe_carnival_se_4": [],
+ "recipe_carnival_se_5": [],
+ "recipe_carnival_to_1": [],
+ "recipe_carnival_to_2": [],
+ "recipe_carnival_to_3": [],
+ "recipe_carnival_to_4": [],
+ "recipe_carnival_to_5": [],
+ "recipe_cha1_oreyome_1": [],
+ "recipe_cha1_oreyome_2": [],
+ "recipe_cha1_oreyome_3": [],
+ "recipe_cha1_oreyome_4": [],
+ "recipe_cha1_oreyome_5": [],
+ "recipe_chaosmaturi_1": [],
+ "recipe_chaosmaturi_2": [],
+ "recipe_chaosmaturi_3": [],
+ "recipe_chaosmaturi_4": [],
+ "recipe_daito_01_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_daito_02_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_dangan_01_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_dangan_02_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_dangan_03_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_dangan_04_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_dangan_05_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_dangan_06_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_dangan_07_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_dangan_08_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_dangan_09_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_dangan_10_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_dc200_01_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_dc200_02_1": [
+  "total_not_60",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_dc200_03_1": [
+  "total_not_60",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_dc200_04_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_dc200_05_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_dc200_06_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_dc200_07_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_dc200_08_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_dc200_09_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_dc_01_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_dc_02_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_dc_03_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_dc_04_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_dc_05_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_dc_06_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_dc_07_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_dc_08_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_dc_09_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_dc_10_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_dc_11_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_dc_12_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_denkigai_1": [],
+ "recipe_denkigai_2": [],
+ "recipe_denkigai_3": [],
+ "recipe_denkigai_4": [],
+ "recipe_denkigai_5": [],
+ "recipe_duntra_01_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_duntra_02_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_duntra_04_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_eiyu_01_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_eiyu_02_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_eiyu_03_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_eiyu_04_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_eiyu_05_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_eiyu_06_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_eiyu_07_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_eiyu_08_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_etm_01_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_etm_02_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_etm_03_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_etm_04_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_etm_05_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_etm_06_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_etm_07_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_etm_08_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_etm_09_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_etm_10_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_etm_11_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_etm_12_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_etm_13_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_exchange_iwate_1": [],
+ "recipe_exchange_iwate_2": [],
+ "recipe_exchange_iwate_3": [],
+ "recipe_exchange_iwate_4": [],
+ "recipe_exchange_kagoshima_1": [],
+ "recipe_exchange_kagoshima_2": [],
+ "recipe_exchange_kagoshima_3": [],
+ "recipe_exchange_nagano_1": [],
+ "recipe_exchange_nagano_2": [],
+ "recipe_exchange_nagano_3": [],
+ "recipe_exchange_tottori_1": [],
+ "recipe_exchange_tottori_2": [],
+ "recipe_exchange_tottori_3": [],
+ "recipe_free_01_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_free_02_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_free_03_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_free_06_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_gochiusa_01_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_gochiusa_02_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_gochiusa_03_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_gochiusa_05_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_gochiusa_06_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_gochiusa_07_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_gochiusa_08_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_gochiusa_09_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_gochiusa_10_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_gochiusa_11_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_gr01_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_gr02_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_gr03_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_gr04_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_gr05_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_gr06_1": [],
+ "recipe_gr2_01_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_gr2_02_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_gr2_03_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_gr2_04_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_gr2_05_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_gr2_06_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_gr2_07_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_gr2_08_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_gr2_09_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_gr2_10_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_gr2_11_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_gr_eb_01_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_gr_eb_02_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_gr_eb_03_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_gr_eb_04_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_gr_eb_05_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_gr_eb_06_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_gr_eb_07_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_grcr_01_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_grcr_02_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_grcr_03_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_grcr_04_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_grcr_05_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_greb_01_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_greb_02_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_greb_03_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_greb_04_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_greb_05_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_greb_06_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_greb_07_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_greb_08_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_hai-furi01_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_hai-furi02_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_hai-furi03_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_hai-furi04_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_hajisai_oreyome_1": [],
+ "recipe_hajisai_oreyome_2": [],
+ "recipe_hajisai_oreyome_3": [],
+ "recipe_hajisai_oreyome_4": [],
+ "recipe_hello_01_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_hello_02_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_hello_03_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_hello_04_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_hello_05_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_imas_01_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_imas_02_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_imas_03_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_imas_05_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_imas_06_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_imas_07_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_imas_08_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_imas_09_1": [
+  "total_not_60",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_imas_10_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_imas_11_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_imas_12_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_is_02_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_is_03_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_is_04_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_is_05_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_is_06_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_is_07_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_is_08_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_is_09_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_island01_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_island02_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_island03_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_island04_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_jib_01_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_jib_02_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_jib_03_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_jib_04_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_jib_05_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_jib_06_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_kagaku01_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_kagaku02_1": [
+  "total_not_60",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_kagaku03_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_kagaku04_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_kiminozo_01_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_kiminozo_02_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_kiminozo_03_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_koisaku_01_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_koisaku_02_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_koisaku_03_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_koisaku_04_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_koisaku_05_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_koisaku_06_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_koisaku_07_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_koisaku_08_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_koisaku_09_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_koisaku_10_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_konosuba01_1": [
+  "total_not_60",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_konosuba02_1": [
+  "total_not_60",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_konosuba03_1": [
+  "total_not_60",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_konosuba04_1": [
+  "total_not_60",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_litbus_01_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_litbus_02_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_litbus_03_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_litbus_04_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_litbus_05_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_litbus_06_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_litbus_07_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_litbus_08_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_litbus_09_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_litbus_10_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_litbus_11_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_litbus_12_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_lovely-cation_01_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_lovely-cation_02_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_lovely-cation_03_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_lovely-cation_04_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_lump_01_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_lump_02_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_lump_03_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_lump_04_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_lump_05_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_lump_06_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_lump_07_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_lump_08_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_madan_01_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_madan_02_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_madan_03_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_madan_04_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_maji-a_01_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_maji-a_02_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_maji-a_03_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_maji-a_04_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_maji-a_05_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_maji-a_06_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_maji-a_07_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_maji-a_08_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_majikoia201_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_majikoia202_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_majikoia203_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_majikoia204_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_majikoia205_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_mc_01_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_mc_02_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_mc_03_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_mc_04_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_mkoi_01_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_mkoi_02_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_mkoi_03_1": [
+  "total_not_60",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_mkoi_04_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_mkoi_05_1": [
+  "total_not_60",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_mkoi_06_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_mkoi_07_1": [
+  "total_not_60",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_mkoi_08_1": [
+  "total_not_60",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_mkois_01_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_mkois_02_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_mkois_03_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_mkois_04_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_mkois_05_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_mkois_06_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_mkois_07_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_mkois_08_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_mlte-a_01_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_mlte-a_02_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_mlte-a_03_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_mlte-a_04_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_mlte-a_05_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_mlte-a_06_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_mlte_01_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_mlte_02_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_mlte_03_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_mlte_04_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_mlte_05_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_mlte_06_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_mlte_07_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_mlte_08_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_mlte_09_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_mlte_10_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_mlte_11_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_mlte_12_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_murap_1": [],
+ "recipe_murap_2": [],
+ "recipe_murap_3": [],
+ "recipe_murap_4": [],
+ "recipe_murap12_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_murap12_2": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_murap14_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_murap14_2": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_murap16_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_murap18_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_murap2_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_murap3_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_murap4_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_murap4_2": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_murap5_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_murap6_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_murap7_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_murap7_2": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_murap8_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_natsumachi_01_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_natsumachi_02_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_natsumachi_03_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_natsumachi_04_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_navel200_01_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_navel200_02_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_navel200_03_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_navel200_04_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_navel200_05_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_navel300_01_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_navel300_02_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_navel300_03_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_navel300_04_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_navel300_05_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_navel300_06_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_navel_eb_01_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_navel_eb_02_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_navel_eb_03_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_navel_eb_04_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_navel_eb_05_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_neko_01_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_neko_02_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_neko_03_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_neko_04_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_neko_05_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_wgp2009_ha_1": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2009_ha_2": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2009_ha_3": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2009_ha_4": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2009_ha_5": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "bad_count",
+  "dup_entry"
+ ],
+ "recipe_wgp2009_ha_6": [
+  "total_not_60",
+  "no_partner",
+  "bad_count"
+ ],
+ "recipe_wgp2009_na_1": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "recipe_wgp2009_na_2": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2009_na_3": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2009_na_4": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2009_na_5": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2009_na_6": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "bad_count"
+ ],
+ "recipe_wgp2009_ok_1": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2009_ok_2": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2009_ok_3": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2009_ok_4": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2009_ok_5": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2009_ok_6": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2009_oo_1": [
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2009_oo_2": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2009_oo_3": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wgp2009_oo_4": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2009_oo_5": [
+  "total_not_60",
+  "no_partner",
+  "bad_count"
+ ],
+ "recipe_wgp2009_oo_6": [
+  "total_not_60",
+  "no_partner",
+  "bad_count"
+ ],
+ "recipe_wgp2009_sa_1": [
+  "total_not_60",
+  "no_partner",
+  "bad_count",
+  "dup_entry"
+ ],
+ "recipe_wgp2009_sa_2": [
+  "total_not_60",
+  "no_partner",
+  "bad_count",
+  "dup_entry"
+ ],
+ "recipe_wgp2009_sa_3": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "bad_count",
+  "dup_entry"
+ ],
+ "recipe_wgp2009_sa_4": [
+  "total_not_60",
+  "no_partner",
+  "bad_count",
+  "dup_entry"
+ ],
+ "recipe_wgp2009_se_1": [
+  "total_not_60",
+  "no_partner",
+  "bad_count",
+  "dup_entry"
+ ],
+ "recipe_wgp2009_se_2": [
+  "total_not_60",
+  "no_partner",
+  "bad_count",
+  "dup_entry"
+ ],
+ "recipe_wgp2009_se_3": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2009_se_4": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2009_se_5": [
+  "total_not_60",
+  "no_partner",
+  "bad_count",
+  "dup_entry"
+ ],
+ "recipe_wgp2009_se_6": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "recipe_wgp2009_to_1": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2009_to_2": [
+  "total_not_60",
+  "no_partner",
+  "bad_count",
+  "dup_entry"
+ ],
+ "recipe_wgp2009_to_3": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2009_to_4": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2009_to_5": [
+  "total_not_60",
+  "no_partner",
+  "bad_count",
+  "dup_entry"
+ ],
+ "recipe_wgp2009_trio_1": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2009_trio_2": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2009_trio_3": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "bad_count",
+  "dup_entry"
+ ],
+ "recipe_wgp2009_yo_1": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2009_yo_2": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2009_yo_3": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "bad_count"
+ ],
+ "recipe_wgp2009_yo_4": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2009_yo_5": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2009_yo_6": [
+  "total_not_60",
+  "no_partner",
+  "bad_count"
+ ],
+ "recipe_wgp2009_zenkoku_1": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2009_zenkoku_2": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2009_zenkoku_3": [
+  "total_not_60",
+  "no_partner",
+  "bad_count",
+  "dup_entry"
+ ],
+ "recipe_bcf2009_ha_1": [],
+ "recipe_bcf2009_ha_2": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_bcf2009_ha_3": [],
+ "recipe_bcf2009_na_1": [],
+ "recipe_bcf2009_na_2": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_bcf2009_na_3": [],
+ "recipe_bcf2009_ok_1": [],
+ "recipe_bcf2009_ok_2": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_bcf2009_ok_3": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_bcf2009_oo_1": [],
+ "recipe_bcf2009_oo_2": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_bcf2009_oo_3": [],
+ "recipe_bcf2009_sa_1": [],
+ "recipe_bcf2009_sa_2": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_bcf2009_sa_3": [
+  "unknown_card"
+ ],
+ "recipe_bcf2009_se_1": [],
+ "recipe_bcf2009_se_2": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_bcf2009_se_3": [
+  "total_not_60"
+ ],
+ "recipe_bcf2009_to_1": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_bcf2009_to_2": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_bcf2009_to_3": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_bcf2009_yo_1": [],
+ "recipe_bcf2009_yo_2": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_bcf2009_yo_3": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_bcf2009_zenkoku_1": [],
+ "recipe_bcf2009_zenkoku_2": [],
+ "recipe_bcf2009_zenkoku_3": [
+  "total_not_60",
+  "dup_entry"
+ ],
+ "recipe_bcf2009_zenkoku_4": [
+  "total_not_60",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_bcf2010_zenkoku_1": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_bcf2010_zenkoku_2": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_bcf2010_zenkoku_3": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_bcf2010_zenkoku_4": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_scf2010_ha_1": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_scf2010_ha_2": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_scf2010_ha_3": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_scf2010_ha_4": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_scf2010_ha_5": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_scf2010_na_1": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_scf2010_na_2": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_scf2010_na_3": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_scf2010_na_4": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_scf2010_oo_1": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_scf2010_oo_2": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_scf2010_oo_3": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_scf2010_oo_4": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_scf2010_to_1": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_scf2010_to_2": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_scf2010_to_3": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_scf2010_to_4": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wpg2010_ha_1": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wpg2010_ha_2": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wpg2010_ha_3": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wpg2010_ha_4": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wpg2010_hs_1": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wpg2010_ka_1": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "recipe_wpg2010_na_1": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wpg2010_na_2": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wpg2010_na_3": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wpg2010_na_4": [
+  "total_not_60",
+  "no_partner",
+  "bad_count"
+ ],
+ "recipe_wpg2010_na_5": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wpg2010_ni_1": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wpg2010_ok_1": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wpg2010_ok_2": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wpg2010_ok_3": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wpg2010_ok_4": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wpg2010_ok_5": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wpg2010_oo_1": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "recipe_wpg2010_oo_2": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wpg2010_oo_3": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wpg2010_oo_4": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wpg2010_sa_1": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wpg2010_sa_2": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wpg2010_sa_3": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wpg2010_sa_4": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wpg2010_se_1": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wpg2010_se_2": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wpg2010_se_3": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wpg2010_se_4": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wpg2010_se_5": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wpg2010_se_6": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wpg2010_tk_1": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wpg2010_tokyo_1": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wpg2010_tokyo_2": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wpg2010_tokyo_3": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wpg2010_yo_1": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wpg2010_yo_2": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wpg2010_yo_3": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "recipe_wpg2010_yo_4": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wpg2010_zenkoku_1": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wpg2010_zenkoku_2": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wpg2010_zenkoku_3": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wpg2010_zenkoku_4": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_bcf2010_ha_1": [],
+ "recipe_bcf2010_ha_2": [],
+ "recipe_bcf2010_ha_3": [],
+ "recipe_bcf2010_ha_4": [],
+ "recipe_bcf2010_ha_5": [],
+ "recipe_bcf2010_ha_6": [
+  "total_not_60"
+ ],
+ "recipe_bcf2010_hi_1": [],
+ "recipe_bcf2010_hs_1": [],
+ "recipe_bcf2010_ka_1": [],
+ "recipe_bcf2010_ku_1": [],
+ "recipe_bcf2010_kyo_1": [],
+ "recipe_bcf2010_na_1": [],
+ "recipe_bcf2010_nag_1": [],
+ "recipe_bcf2010_nag_2": [
+  "total_not_60"
+ ],
+ "recipe_bcf2010_nag_3": [],
+ "recipe_bcf2010_nag_4": [],
+ "recipe_bcf2010_nag_5": [],
+ "recipe_bcf2010_nag_6": [],
+ "recipe_bcf2010_ok_1": [],
+ "recipe_bcf2010_ok_2": [],
+ "recipe_bcf2010_ok_3": [],
+ "recipe_bcf2010_ok_4": [
+  "total_not_60"
+ ],
+ "recipe_bcf2010_ok_5": [],
+ "recipe_bcf2010_ok_6": [],
+ "recipe_bcf2010_oo_1": [],
+ "recipe_bcf2010_oo_2": [
+  "total_not_60"
+ ],
+ "recipe_bcf2010_oo_3": [],
+ "recipe_bcf2010_oo_4": [],
+ "recipe_bcf2010_oo_5": [],
+ "recipe_bcf2010_oo_6": [
+  "total_not_60"
+ ],
+ "recipe_bcf2010_sa_1": [],
+ "recipe_bcf2010_sa_2": [],
+ "recipe_bcf2010_sa_3": [],
+ "recipe_bcf2010_sa_4": [
+  "total_not_60"
+ ],
+ "recipe_bcf2010_sa_5": [],
+ "recipe_bcf2010_sa_6": [
+  "total_not_60"
+ ],
+ "recipe_bcf2010_se_1": [
+  "total_not_60"
+ ],
+ "recipe_bcf2010_se_2": [],
+ "recipe_bcf2010_se_3": [
+  "total_not_60"
+ ],
+ "recipe_bcf2010_se_4": [
+  "total_not_60"
+ ],
+ "recipe_bcf2010_se_5": [],
+ "recipe_bcf2010_se_6": [
+  "total_not_60"
+ ],
+ "recipe_bcf2010_sz_1": [],
+ "recipe_bcf2010_tk_1": [],
+ "recipe_bcf2010_to_1": [],
+ "recipe_bcf2010_to_2": [],
+ "recipe_bcf2010_to_3": [],
+ "recipe_bcf2010_to_4": [],
+ "recipe_bcf2010_to_5": [],
+ "recipe_bcf2010_to_6": [],
+ "recipe_bcf2010_yo_1": [],
+ "recipe_bcf2010_yo_2": [],
+ "recipe_bcf2010_yo_3": [],
+ "recipe_bcf2010_yo_4": [
+  "unknown_card"
+ ],
+ "recipe_bcf2010_yo_5": [
+  "total_not_60"
+ ],
+ "recipe_bcf2010_yo_6": [],
+ "recipe_bcf2011_hac_1": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_scf2011_ha_1": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_scf2011_ha_2": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_scf2011_ha_3": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_scf2011_ha_4": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_scf2011_ha_5": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_scf2011_na_1": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_scf2011_na_2": [
+  "total_not_60",
+  "no_partner",
+  "bad_count",
+  "dup_entry"
+ ],
+ "recipe_scf2011_na_3": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_scf2011_na_4": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_scf2011_na_5": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_scf2011_oo_1": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_scf2011_oo_2": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_scf2011_oo_3": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_scf2011_oo_4": [
+  "total_not_60",
+  "no_partner",
+  "bad_count",
+  "dup_entry"
+ ],
+ "recipe_scf2011_oo_5": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_scf2011_to_1": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_scf2011_to_2": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "recipe_scf2011_to_3": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_scf2011_to_4": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_scf2011_to_5": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wcf2011_ha_1": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wcf2011_ha_2": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wcf2011_ha_3": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wcf2011_ha_4": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wcf2011_na_1": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wcf2011_na_2": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wcf2011_na_3": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wcf2011_oo_1": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wcf2011_oo_2": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wcf2011_oo_3": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wcf2011_oo_4": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wcf2011_oo_5": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wcf2011_to_1": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wcf2011_to_2": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wcf2011_to_3": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wcf2011_to_4": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2011_aki_1": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2011_ha_1": [
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2011_ha_2": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2011_ha_3": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2011_ha_4": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2011_ha_5": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2011_ha_6": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2011_ha_7": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2011_ha_8": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "bad_count"
+ ],
+ "recipe_wgp2011_hi_1": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2011_na_1": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2011_na_2": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2011_na_3": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2011_na_4": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2011_na_5": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2011_na_6": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2011_na_7": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2011_na_8": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2011_na_9": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2011_na_10": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2011_na_11": [
+  "total_not_60",
+  "no_partner",
+  "bad_count"
+ ],
+ "recipe_wgp2011_oka_1": [
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wgp2011_oka_2": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2011_oka_3": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wgp2011_oka_4": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2011_oka_5": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2011_oka_6": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "bad_count",
+  "dup_entry"
+ ],
+ "recipe_wgp2011_oo_1": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2011_oo_2": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2011_oo_3": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2011_oo_4": [
+  "total_not_60",
+  "no_partner",
+  "bad_count",
+  "dup_entry"
+ ],
+ "recipe_wgp2011_oo_5": [
+  "total_not_60",
+  "no_partner",
+  "bad_count",
+  "dup_entry"
+ ],
+ "recipe_wgp2011_oo_6": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2011_oo_7": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2011_oo_8": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2011_oo_9": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "recipe_wgp2011_ooi_1": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2011_sa_1": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2011_sa_2": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2011_sa_3": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2011_sa_4": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2011_sa_5": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2011_sa_6": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "bad_count",
+  "dup_entry"
+ ],
+ "recipe_wgp2011_se_1": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2011_se_2": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2011_se_3": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2011_se_4": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2011_se_5": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2011_se_6": [
+  "total_not_60",
+  "no_partner",
+  "bad_count",
+  "dup_entry"
+ ],
+ "recipe_wgp2011_to_1": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2011_to_2": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2011_to_3": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2011_to_4": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2011_to_5": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2011_to_6": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2011_to_7": [
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2011_to_8": [
+  "no_partner",
+  "bad_count",
+  "dup_entry"
+ ],
+ "recipe_wgp2011_to_9": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2011_to_10": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2011_to_11": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2011_to_12": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wgp2011_yo_1": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2011_yo_2": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2011_yo_3": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2011_yo_4": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2011_yo_5": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2011_yo_6": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2011_yo_7": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "bad_count"
+ ],
+ "recipe_wgp2011_yo_8": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2011_yo_9": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "bad_count"
+ ],
+ "recipe_wgp2011_zenkoku_1": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2011_zenkoku_2": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2011_zenkoku_3": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2011_zenkoku_4": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2011_zenkoku_5": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2011_zenkoku_6": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wgp2011_zenkoku_7": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_bcf2011_asa_1": [],
+ "recipe_bcf2011_hak_1": [],
+ "recipe_bcf2011_hak_2": [],
+ "recipe_bcf2011_hak_3": [],
+ "recipe_bcf2011_hak_4": [],
+ "recipe_bcf2011_hak_5": [],
+ "recipe_bcf2011_hak_6": [],
+ "recipe_bcf2011_hak_7": [],
+ "recipe_bcf2011_hiro_1": [],
+ "recipe_bcf2011_kan_1": [],
+ "recipe_bcf2011_kuma_1": [],
+ "recipe_bcf2011_ma_1": [],
+ "recipe_bcf2011_nag_1": [],
+ "recipe_bcf2011_nag_2": [],
+ "recipe_bcf2011_nag_3": [],
+ "recipe_bcf2011_nag_4": [],
+ "recipe_bcf2011_nag_5": [],
+ "recipe_bcf2011_nag_6": [],
+ "recipe_bcf2011_nag_7": [],
+ "recipe_bcf2011_nii_1": [],
+ "recipe_bcf2011_oka_1": [],
+ "recipe_bcf2011_oka_2": [],
+ "recipe_bcf2011_oka_3": [],
+ "recipe_bcf2011_oka_4": [],
+ "recipe_bcf2011_oka_5": [],
+ "recipe_bcf2011_oka_6": [],
+ "recipe_bcf2011_oka_7": [],
+ "recipe_bcf2011_oosa_1": [],
+ "recipe_bcf2011_oosa_2": [],
+ "recipe_bcf2011_oosa_3": [],
+ "recipe_bcf2011_oosa_4": [],
+ "recipe_bcf2011_oosa_5": [],
+ "recipe_bcf2011_oosa_6": [],
+ "recipe_bcf2011_oosa_7": [],
+ "recipe_bcf2011_oosa_8": [],
+ "recipe_bcf2011_sapp_1": [],
+ "recipe_bcf2011_sapp_2": [],
+ "recipe_bcf2011_sapp_3": [
+  "total_not_60"
+ ],
+ "recipe_bcf2011_sapp_4": [],
+ "recipe_bcf2011_sapp_5": [],
+ "recipe_bcf2011_sapp_6": [],
+ "recipe_bcf2011_sapp_7": [],
+ "recipe_bcf2011_sen_1": [],
+ "recipe_bcf2011_sen_2": [],
+ "recipe_bcf2011_sen_3": [],
+ "recipe_bcf2011_sen_4": [],
+ "recipe_bcf2011_sen_5": [],
+ "recipe_bcf2011_sen_6": [],
+ "recipe_bcf2011_sen_7": [],
+ "recipe_bcf2011_shi_1": [],
+ "recipe_bcf2011_to_1": [],
+ "recipe_bcf2011_to_2": [],
+ "recipe_bcf2011_to_3": [],
+ "recipe_bcf2011_to_4": [],
+ "recipe_bcf2011_to_5": [],
+ "recipe_bcf2011_to_6": [],
+ "recipe_bcf2011_to_7": [],
+ "recipe_bcf2011_yoko_1": [],
+ "recipe_bcf2011_yoko_2": [],
+ "recipe_bcf2011_yoko_3": [],
+ "recipe_bcf2011_yoko_4": [],
+ "recipe_bcf2011_yoko_5": [],
+ "recipe_bcf2011_yoko_6": [],
+ "recipe_bcf2011_yoko_7": [],
+ "recipe_bcf2011_zenkokun_1": [],
+ "recipe_bcf2011_zenkokun_2": [],
+ "recipe_bcf2011_zenkokun_3": [],
+ "recipe_bcf2011_zenkokun_4": [],
+ "recipe_bcf2011_zenkokun_5": [],
+ "recipe_bcf2011_zenkokun_6": [],
+ "recipe_bcf2011_zenkokun_7": [],
+ "recipe_bcf2011_zenkokun_8": [],
+ "recipe_bcf2011_zenkokun_9": [],
+ "recipe_bcf2011_zenkokun_10": [],
+ "recipe_bcf2011_zenkokun_11": [],
+ "recipe_bcf2011_zenkokun_12": [],
+ "recipe_bcf2011_zenkokun_13": [],
+ "recipe_bcf2011_zenkokun_14": [],
+ "recipe_bcf2011_zenkokun_15": [],
+ "recipe_bcf2011_zenkokun_16": [],
+ "recipe_bcf2011_zenkokus_1": [],
+ "recipe_bcf2011_zenkokus_2": [],
+ "recipe_bcf2011_zenkokus_3": [],
+ "recipe_bcf2011_zenkokus_4": [],
+ "recipe_bcf2011_zenkokus_5": [],
+ "recipe_bcf2011_zenkokus_6": [],
+ "recipe_bcf2011_zenkokus_7": [],
+ "recipe_bcf2011_zenkokus_8": [],
+ "recipe_wgp2012_haka_1": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_haka_2": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_haka_3": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_haka_4": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_haka_5": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "recipe_wgp2012_haka_6": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2012_haka_7": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2012_haka_8": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_haka_9": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_haka_10": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2012_haka_11": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_haka_12": [
+  "total_not_60",
+  "no_partner",
+  "bad_count",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_hiro_1": [
+  "no_partner"
+ ],
+ "recipe_wgp2012_hongkong_1": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2012_hongkong_2": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_hongkong_3": [
+  "total_not_60",
+  "no_partner",
+  "bad_count",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_hongkong_4": [
+  "total_not_60",
+  "no_partner",
+  "bad_count",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_hongkong_5": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_kago_1": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2012_kana_1": [
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_kana_2": [
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_kana_3": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "bad_count",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_kana_4": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_kana_5": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_kana_6": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2012_kana_7": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_kana_8": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_kana_9": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2012_kana_10": [
+  "total_not_60",
+  "no_partner",
+  "bad_count"
+ ],
+ "recipe_wgp2012_na_1": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "bad_count",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_na_2": [
+  "total_not_60",
+  "no_partner",
+  "bad_count",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_na_3": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_na_4": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2012_na_5": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2012_na_6": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_na_7": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2012_na_8": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2012_na_9": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_na_10": [
+  "total_not_60",
+  "no_partner",
+  "bad_count",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_oka_1": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2012_osa_1": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "bad_count",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_osa_2": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_osa_3": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_osa_4": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_osa_5": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2012_osa_6": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_osa_7": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_osa_8": [
+  "total_not_60",
+  "no_partner",
+  "bad_count",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_osa_9": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_osa_10": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "recipe_wgp2012_osa_11": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "bad_count",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_sapp_1": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_sapp_2": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_sapp_3": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_sapp_4": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_sapp_5": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2012_sapp_6": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_sapp_7": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_sapp_8": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2012_sapp_9": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_sapp_10": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2012_sapp_11": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_sapp_12": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "bad_count"
+ ],
+ "recipe_wgp2012_sen_1": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "bad_count",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_sen_2": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2012_sen_3": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2012_sen_4": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_sen_5": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2012_sen_6": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "bad_count"
+ ],
+ "recipe_wgp2012_sen_7": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_sen_8": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2012_sen_9": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_sen_10": [
+  "total_not_60",
+  "no_partner",
+  "bad_count",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_sen_11": [
+  "total_not_60",
+  "no_partner",
+  "bad_count",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_shiz_1": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2012_shiz_2": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "recipe_wgp2012_shiz_3": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "recipe_wgp2012_shiz_4": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_shiz_5": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2012_shiz_6": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_shiz_7": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_shiz_8": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2012_shiz_9": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2012_shiz_10": [
+  "total_not_60",
+  "no_partner",
+  "bad_count",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_singapore_1": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_singapore_2": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2012_singapore_3": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_taiwan_1": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2012_taiwan_2": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_taiwan_3": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_taiwan_4": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2012_tokyo_1": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "recipe_wgp2012_tokyo_2": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2012_tokyo_3": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_tokyo_4": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_tokyo_5": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_tokyo_6": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "recipe_wgp2012_tokyo_7": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_tokyo_8": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_tokyo_9": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2012_tokyo_10": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_tokyo_11": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_tokyo_12": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "recipe_wgp2012_tokyo_13": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_yoko_1": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_yoko_2": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_yoko_3": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_yoko_4": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_yoko_5": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_yoko_6": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_yoko_7": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2012_yoko_8": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2012_yoko_9": [
+  "total_not_60",
+  "no_partner",
+  "bad_count",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_zenkoku_1": [
+  "total_not_60",
+  "no_partner",
+  "bad_count"
+ ],
+ "recipe_wgp2012_zenkoku_2": [
+  "total_not_60",
+  "no_partner",
+  "bad_count"
+ ],
+ "recipe_wgp2012_zenkoku_3": [
+  "total_not_60",
+  "no_partner",
+  "bad_count",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_zenkoku_4": [
+  "total_not_60",
+  "no_partner",
+  "bad_count",
+  "dup_entry"
+ ],
+ "recipe_wgp2012_zenkoku_5": [
+  "total_not_60",
+  "no_partner",
+  "bad_count",
+  "dup_entry"
+ ],
+ "recipe_bcf2012_hak_1": [],
+ "recipe_bcf2012_hak_2": [],
+ "recipe_bcf2012_hak_3": [],
+ "recipe_bcf2012_hak_4": [],
+ "recipe_bcf2012_hak_5": [],
+ "recipe_bcf2012_hak_6": [],
+ "recipe_bcf2012_hak_7": [],
+ "recipe_bcf2012_hak_8": [],
+ "recipe_bcf2012_hak_9": [],
+ "recipe_bcf2012_hiro_1": [],
+ "recipe_bcf2012_hiro_2": [],
+ "recipe_bcf2012_hiro_3": [],
+ "recipe_bcf2012_hiro_4": [],
+ "recipe_bcf2012_hiro_5": [],
+ "recipe_bcf2012_hiro_6": [],
+ "recipe_bcf2012_hiro_7": [],
+ "recipe_bcf2012_hiro_8": [],
+ "recipe_bcf2012_hiro_9": [],
+ "recipe_bcf2012_kana_1": [],
+ "recipe_bcf2012_kuma_1": [],
+ "recipe_bcf2012_mori_1": [],
+ "recipe_bcf2012_nag_1": [],
+ "recipe_bcf2012_nag_2": [],
+ "recipe_bcf2012_nag_3": [],
+ "recipe_bcf2012_nag_4": [],
+ "recipe_bcf2012_nag_5": [],
+ "recipe_bcf2012_nag_6": [],
+ "recipe_bcf2012_nag_7": [],
+ "recipe_bcf2012_nag_8": [],
+ "recipe_bcf2012_nag_9": [],
+ "recipe_bcf2012_nag_10": [],
+ "recipe_bcf2012_oki_1": [],
+ "recipe_bcf2012_osa_1": [],
+ "recipe_bcf2012_osa_2": [],
+ "recipe_bcf2012_osa_3": [],
+ "recipe_bcf2012_osa_4": [],
+ "recipe_bcf2012_osa_5": [],
+ "recipe_bcf2012_osa_6": [],
+ "recipe_bcf2012_osa_7": [],
+ "recipe_bcf2012_osa_8": [],
+ "recipe_bcf2012_osa_9": [],
+ "recipe_bcf2012_osa_10": [],
+ "recipe_bcf2012_osa_11": [],
+ "recipe_bcf2012_sapp_1": [],
+ "recipe_bcf2012_sapp_2": [],
+ "recipe_bcf2012_sapp_3": [],
+ "recipe_bcf2012_sapp_4": [],
+ "recipe_bcf2012_sapp_5": [],
+ "recipe_bcf2012_sapp_6": [],
+ "recipe_bcf2012_sapp_7": [],
+ "recipe_bcf2012_sapp_8": [],
+ "recipe_bcf2012_sapp_9": [],
+ "recipe_bcf2012_sen_1": [],
+ "recipe_bcf2012_sen_2": [],
+ "recipe_bcf2012_sen_3": [],
+ "recipe_bcf2012_sen_4": [],
+ "recipe_bcf2012_sen_5": [],
+ "recipe_bcf2012_sen_6": [],
+ "recipe_bcf2012_sen_7": [],
+ "recipe_bcf2012_sen_8": [],
+ "recipe_bcf2012_sen_9": [],
+ "recipe_bcf2012_toku_1": [],
+ "recipe_bcf2012_tokyo_1": [],
+ "recipe_bcf2012_tokyo_2": [],
+ "recipe_bcf2012_tokyo_3": [],
+ "recipe_bcf2012_tokyo_4": [],
+ "recipe_bcf2012_tokyo_5": [],
+ "recipe_bcf2012_tokyo_6": [],
+ "recipe_bcf2012_tokyo_7": [],
+ "recipe_bcf2012_tokyo_8": [],
+ "recipe_bcf2012_tokyo_9": [],
+ "recipe_bcf2012_tokyo_10": [],
+ "recipe_bcf2012_tokyo_11": [],
+ "recipe_bcf2012_tokyo_12": [],
+ "recipe_bcf2012_tokyo_13": [],
+ "recipe_bcf2012_yoko_1": [],
+ "recipe_bcf2012_yoko_2": [],
+ "recipe_bcf2012_yoko_3": [],
+ "recipe_bcf2012_yoko_4": [],
+ "recipe_bcf2012_yoko_5": [],
+ "recipe_bcf2012_yoko_6": [],
+ "recipe_bcf2012_yoko_7": [],
+ "recipe_bcf2012_yoko_8": [],
+ "recipe_bcf2012_yoko_9": [],
+ "recipe_bcf2012_yoko_10": [],
+ "recipe_bcf2012_yoko_11": [],
+ "recipe_bcf2012_yona_1": [],
+ "recipe_bcf2012_zenkoku_1": [],
+ "recipe_bcf2012_zenkoku_2": [],
+ "recipe_bcf2012_zenkoku_3": [],
+ "recipe_bcf2012_zenkoku_4": [],
+ "recipe_bcf2012_zenkoku_5": [],
+ "recipe_bcf2012_zenkoku_6": [],
+ "recipe_doripa2012_1": [],
+ "recipe_doripa2012_2": [],
+ "recipe_doripa2012_3": [],
+ "recipe_doripa2012_4": [],
+ "recipe_doripa2012_5": [],
+ "recipe_doripa2012_6": [
+  "unknown_card"
+ ],
+ "recipe_doripa2012_7": [],
+ "recipe_doripa2012_8": [],
+ "recipe_cmv2013_nag_1": [
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_cmv2013_nag_2": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_cmv2013_nag_3": [
+  "total_not_60",
+  "no_partner",
+  "bad_count",
+  "dup_entry"
+ ],
+ "recipe_cmv2013_nag_4": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_cmv2013_nag_5": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_cmv2013_nag_6": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_cmv2013_nag_7": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_cmv2013_nag_8": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_cmv2013_nag_9": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_cmv2013_nag_10": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_cmv2013_nag_11": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_cmv2013_nag_12": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_cmv2013_nag_13": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_cmv2013_nag_14": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_cmv2013_nag_15": [
+  "total_not_60",
+  "no_partner",
+  "bad_count",
+  "dup_entry"
+ ],
+ "recipe_cmv2013_nag_16": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_cmv2013_nag_17": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_shirokuro2013_1": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "bad_count"
+ ],
+ "recipe_shirokuro2013_2": [
+  "total_not_60",
+  "no_partner",
+  "bad_count",
+  "dup_entry"
+ ],
+ "recipe_shirokuro2013_3": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_shirokuro2013_4": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_shirokuro2013_5": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_shirokuro2013_6": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_shirokuro2013_7": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2013_ha_1": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "recipe_wgp2013_ha_2": [
+  "no_partner"
+ ],
+ "recipe_wgp2013_ha_3": [
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_ha_4": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_ha_5": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2013_ha_6": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2013_ha_7": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_ha_8": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "recipe_wgp2013_ha_9": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2013_ha_10": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2013_ha_11": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_ha_12": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2013_ha_13": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2013_kana_1": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2013_kana_2": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2013_kana_3": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_kana_4": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_kana_5": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2013_kana_6": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_kana_7": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_kana_8": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_kana_9": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_kana_10": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2013_kana_11": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2013_kana_12": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_kana_13": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_kana_14": [
+  "total_not_60",
+  "no_partner",
+  "bad_count"
+ ],
+ "recipe_wgp2013_na_1": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "recipe_wgp2013_na_2": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_na_3": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_na_4": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2013_na_5": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_na_6": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2013_na_7": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_na_8": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_na_9": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_na_10": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_na_11": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_na_12": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_na_13": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_na_14": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2013_na_15": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2013_na_16": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_na_17": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "recipe_wgp2013_na_18": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_na_19": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2013_oka_1": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_oka_2": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2013_oka_3": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_oka_4": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_oka_5": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2013_oka_6": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2013_oka_7": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_oka_8": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_oka_9": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_oka_10": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "recipe_wgp2013_oka_11": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_oka_12": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2013_oka_13": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2013_oka_14": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "bad_count",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_oreyome_1": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_oreyome_2": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_oreyome_3": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_oreyome_4": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2013_oreyome_5": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_oreyome_6": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2013_oreyome_7": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2013_oreyome_8": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_oreyome_9": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2013_oreyome_10": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2013_oreyome_11": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2013_oreyome_12": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_oreyome_13": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2013_oreyome_14": [
+  "total_not_60",
+  "no_partner",
+  "bad_count"
+ ],
+ "recipe_wgp2013_oreyome_15": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_oreyome_16": [
+  "total_not_60",
+  "no_partner",
+  "bad_count",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_oreyome_17": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_oreyome_18": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2013_oreyome_19": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_oreyome_20": [
+  "total_not_60",
+  "no_partner",
+  "bad_count",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_oreyome_21": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_oreyome_22": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_oreyome_23": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_oreyome_24": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2013_oreyome_25": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2013_oreyome_26": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2013_oreyome_27": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_oreyome_28": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_oreyome_29": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "recipe_wgp2013_oreyome2_1": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "recipe_wgp2013_oreyome2_2": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_oreyome2_3": [
+  "no_partner"
+ ],
+ "recipe_wgp2013_oreyome2_4": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2013_oreyome2_5": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_oreyome2_6": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2013_oreyome2_7": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_oreyome2_8": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_oreyome2_9": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_oreyome2_10": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_oreyome2_11": [
+  "total_not_60",
+  "no_partner",
+  "bad_count"
+ ],
+ "recipe_wgp2013_oreyome2_12": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2013_oreyome2_13": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2013_oreyome2_14": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_oreyome2_15": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_oreyome2_16": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_oreyome2_17": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2013_oreyome2_18": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2013_oreyome2_19": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2013_oreyome2_20": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_oreyome2_21": [
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_oreyome2_22": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2013_osa_1": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2013_osa_2": [
+  "no_partner"
+ ],
+ "recipe_wgp2013_osa_3": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_osa_4": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2013_osa_5": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2013_osa_6": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "recipe_wgp2013_osa_7": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_osa_8": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2013_osa_9": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2013_osa_10": [
+  "total_not_60",
+  "no_partner",
+  "bad_count"
+ ],
+ "recipe_wgp2013_osa_11": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_osa_12": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2013_osa_13": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2013_osa_14": [
+  "no_partner"
+ ],
+ "recipe_wgp2013_osa_15": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_osa_16": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_osa_17": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_osa_18": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2013_osa_19": [
+  "total_not_60",
+  "no_partner",
+  "bad_count",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_osa_20": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2013_osa_21": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_osa_22": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2013_sapp_1": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_sapp_2": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2013_sapp_3": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_sapp_4": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_sapp_5": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2013_sapp_6": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_sapp_7": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2013_sapp_8": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_sapp_9": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_sapp_10": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_sapp_11": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2013_sapp_12": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_sapp_13": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2013_sapp_14": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "bad_count"
+ ],
+ "recipe_wgp2013_sen_1": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "recipe_wgp2013_sen_2": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2013_sen_3": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2013_sen_4": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_sen_5": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2013_sen_6": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2013_sen_7": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2013_sen_8": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_sen_9": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_sen_10": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_sen_11": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_sen_12": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_sen_13": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_sen_14": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "bad_count"
+ ],
+ "recipe_wgp2013_tokyo_1": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "recipe_wgp2013_tokyo_2": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "recipe_wgp2013_tokyo_3": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_tokyo_4": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2013_tokyo_5": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2013_tokyo_6": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2013_tokyo_7": [
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_tokyo_8": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2013_tokyo_9": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2013_tokyo_10": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2013_tokyo_11": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_tokyo_12": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2013_tokyo_13": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_tokyo_14": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_tokyo_15": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "bad_count",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_tokyo_16": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2013_tokyo_17": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2013_tokyo_18": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_tokyo_19": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_zenkoku_1": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_zenkoku_2": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2013_zenkoku_3": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_bcf2013_fu_1": [],
+ "recipe_bcf2013_fu_2": [],
+ "recipe_bcf2013_fu_3": [],
+ "recipe_bcf2013_fu_4": [],
+ "recipe_bcf2013_fu_5": [],
+ "recipe_bcf2013_fu_6": [],
+ "recipe_bcf2013_fu_7": [],
+ "recipe_bcf2013_fu_8": [],
+ "recipe_bcf2013_fu_9": [],
+ "recipe_bcf2013_fu_10": [],
+ "recipe_bcf2013_hi_1": [],
+ "recipe_bcf2013_hi_2": [],
+ "recipe_bcf2013_hi_3": [],
+ "recipe_bcf2013_hi_4": [],
+ "recipe_bcf2013_hi_5": [],
+ "recipe_bcf2013_hi_6": [],
+ "recipe_bcf2013_hi_7": [],
+ "recipe_bcf2013_hi_8": [],
+ "recipe_bcf2013_hi_9": [],
+ "recipe_bcf2013_hi_10": [],
+ "recipe_bcf2013_ka_1": [],
+ "recipe_bcf2013_ka_2": [],
+ "recipe_bcf2013_ka_3": [],
+ "recipe_bcf2013_ka_4": [],
+ "recipe_bcf2013_ka_5": [],
+ "recipe_bcf2013_ka_6": [],
+ "recipe_bcf2013_ka_7": [],
+ "recipe_bcf2013_ka_8": [],
+ "recipe_bcf2013_ka_9": [],
+ "recipe_bcf2013_ka_10": [],
+ "recipe_bcf2013_na_1": [],
+ "recipe_bcf2013_na_2": [],
+ "recipe_bcf2013_na_3": [],
+ "recipe_bcf2013_na_4": [],
+ "recipe_bcf2013_na_5": [],
+ "recipe_bcf2013_na_6": [],
+ "recipe_bcf2013_na_7": [],
+ "recipe_bcf2013_na_8": [],
+ "recipe_bcf2013_na_9": [],
+ "recipe_bcf2013_na_10": [],
+ "recipe_bcf2013_oo_1": [],
+ "recipe_bcf2013_oo_2": [],
+ "recipe_bcf2013_oo_3": [],
+ "recipe_bcf2013_oo_4": [],
+ "recipe_bcf2013_oo_5": [],
+ "recipe_bcf2013_oo_6": [],
+ "recipe_bcf2013_oo_7": [],
+ "recipe_bcf2013_oo_8": [],
+ "recipe_bcf2013_oo_9": [],
+ "recipe_bcf2013_oo_10": [],
+ "recipe_bcf2013_sapp_1": [],
+ "recipe_bcf2013_sapp_2": [],
+ "recipe_bcf2013_sapp_3": [],
+ "recipe_bcf2013_sapp_4": [],
+ "recipe_bcf2013_sapp_5": [],
+ "recipe_bcf2013_sapp_6": [],
+ "recipe_bcf2013_sapp_7": [],
+ "recipe_bcf2013_sapp_8": [],
+ "recipe_bcf2013_sapp_9": [],
+ "recipe_bcf2013_sapp_10": [],
+ "recipe_bcf2013_se_1": [],
+ "recipe_bcf2013_se_2": [],
+ "recipe_bcf2013_se_3": [],
+ "recipe_bcf2013_se_4": [],
+ "recipe_bcf2013_se_5": [],
+ "recipe_bcf2013_se_6": [],
+ "recipe_bcf2013_se_7": [],
+ "recipe_bcf2013_se_8": [],
+ "recipe_bcf2013_se_9": [],
+ "recipe_bcf2013_se_10": [],
+ "recipe_bcf2013_to_1": [],
+ "recipe_bcf2013_to_2": [],
+ "recipe_bcf2013_to_3": [],
+ "recipe_bcf2013_to_4": [],
+ "recipe_bcf2013_to_5": [],
+ "recipe_bcf2013_to_6": [],
+ "recipe_bcf2013_to_7": [],
+ "recipe_bcf2013_to_8": [],
+ "recipe_bcf2013_to_9": [],
+ "recipe_bcf2013_to_10": [],
+ "recipe_bcf2013_to_11": [],
+ "recipe_bcf2013_to_12": [],
+ "recipe_bcf2013_to_13": [],
+ "recipe_bcf2013_to_14": [],
+ "recipe_bcf2013_zenkoku_1": [],
+ "recipe_bcf2013_zenkoku_2": [],
+ "recipe_bcf2013_zenkoku_3": [],
+ "recipe_bcf2013_zenkoku_4": [],
+ "recipe_cmv2013_oo_1": [],
+ "recipe_cmv2013_oo_2": [],
+ "recipe_cmv2013_oo_3": [],
+ "recipe_cmv2013_oo_4": [],
+ "recipe_cmv2013_oo_5": [],
+ "recipe_cmv2013_oo_6": [],
+ "recipe_cmv2013_oo_7": [],
+ "recipe_cmv2013_oo_8": [],
+ "recipe_cmv2013_oo_9": [],
+ "recipe_cmv2013_oo_10": [],
+ "recipe_cmv2013_oo_11": [],
+ "recipe_cmv2013_oo_12": [],
+ "recipe_cmv2013_oo_13": [],
+ "recipe_cmv2013_oo_14": [],
+ "recipe_cmv2013_oo_15": [],
+ "recipe_cmv2013_oo_16": [],
+ "recipe_cmv2013_oo_17": [],
+ "recipe_cmv2013_to_1": [],
+ "recipe_cmv2013_to_2": [],
+ "recipe_cmv2013_to_3": [],
+ "recipe_cmv2013_to_4": [],
+ "recipe_cmv2013_to_5": [],
+ "recipe_cmv2013_to_6": [],
+ "recipe_cmv2013_to-trio_1": [],
+ "recipe_cmv2013_to-trio_2": [],
+ "recipe_cmv2013_to-trio_3": [],
+ "recipe_cmv2013_to-trio_4": [],
+ "recipe_cmv2013_to-trio_5": [],
+ "recipe_cmv2013_to-trio_6": [],
+ "recipe_cmv2013_to-trio_7": [],
+ "recipe_cmv2013_to-trio_8": [],
+ "recipe_cmv2013_to-trio_9": [],
+ "recipe_cmv2013_to-trio_10": [],
+ "recipe_cmv2013_to-trio_11": [],
+ "recipe_cmv2013_to-trio_12": [],
+ "recipe_cmv2013_to-trio_13": [],
+ "recipe_cmv2013_to-trio_14": [],
+ "recipe_cmv2013_to-trio_15": [],
+ "recipe_cmv2013_to-trio_16": [],
+ "recipe_cmv2013_to-trio_17": [],
+ "recipe_cmv2013_to-trio_18": [
+  "total_not_60"
+ ],
+ "recipe_cmv2013_to-trio_19": [],
+ "recipe_cmv2013_to-trio_20": [],
+ "recipe_cmv2013_to-trio_21": [],
+ "recipe_cmv2013_to-trio_22": [],
+ "recipe_cmv2013_to-trio_23": [],
+ "recipe_cmv2013_to-trio_24": [],
+ "recipe_cmv2013_to-trio_25": [],
+ "recipe_cmv2013_to-trio_26": [],
+ "recipe_cmv2013_to-trio_27": [],
+ "recipe_drepa2013_oreyome_1": [],
+ "recipe_drepa2013_oreyome_2": [],
+ "recipe_drepa2013_oreyome_3": [],
+ "recipe_drepa2013_oreyome_4": [],
+ "recipe_drepa2013_oreyome_5": [],
+ "recipe_drepa2013_oreyome_6": [],
+ "recipe_drepa2013_oreyome_7": [],
+ "recipe_drepa2013_oreyome_8": [],
+ "recipe_drepa2013_oreyome_9": [],
+ "recipe_drepa2013_oreyome_10": [],
+ "recipe_drepa2013_oreyome_11": [],
+ "recipe_drepa2013_oreyome_12": [],
+ "recipe_drepa2013_oreyome_13": [],
+ "recipe_drepa2013_oreyome_14": [],
+ "recipe_drepa2013_oreyome_15": [],
+ "recipe_drepa2013_oreyome_16": [],
+ "recipe_drepa2013_oreyome_17": [],
+ "recipe_drepa2013_oreyome_18": [],
+ "recipe_drepa2013_oreyome_19": [],
+ "recipe_drepa2013_oreyome_20": [],
+ "recipe_drepa2013_oreyome_21": [],
+ "recipe_drepa2013_oreyome_22": [],
+ "recipe_drepa2013_oreyome_23": [],
+ "recipe_drepa2013_oreyome_24": [],
+ "recipe_drepa2013_oreyome_25": [],
+ "recipe_drepa2013_oreyome_26": [],
+ "recipe_drepa2013_oreyome_27": [],
+ "recipe_drepa2013_oreyome_28": [],
+ "recipe_drepa2013_oreyome_29": [],
+ "recipe_drepa2013_oreyome_30": [],
+ "recipe_drepa2013_oreyome_31": [],
+ "recipe_drepa2013_oreyome_32": [],
+ "recipe_drepa2013_oreyome_33": [],
+ "recipe_drepa2013sp_1": [],
+ "recipe_drepa2013sp_2": [],
+ "recipe_drepa2013sp_3": [],
+ "recipe_drepa2013sp_4": [],
+ "recipe_drepa2013sp_5": [],
+ "recipe_drepa2013sp_6": [],
+ "recipe_drepa2013sp_7": [],
+ "recipe_drepa2013sp_8": [],
+ "recipe_drepa2013sp_9": [],
+ "recipe_shirokuro2014_1": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_shirokuro2014_2": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_shirokuro2014_3": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_shirokuro2014_4": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_shirokuro2014_5": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_shirokuro2014_6": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2014_hakata_1": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2014_hakata_2": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2014_hakata_3": [
+  "total_not_60",
+  "no_partner",
+  "bad_count"
+ ],
+ "recipe_wgp2014_hakata_4": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2014_hakata_5": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2014_hakata_6": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2014_hakata_7": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2014_hakata_8": [
+  "total_not_60",
+  "no_partner",
+  "bad_count",
+  "dup_entry"
+ ],
+ "recipe_wgp2014_hakata_9": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2014_hakata_10": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wgp2014_hakata_11": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "bad_count",
+  "dup_entry"
+ ],
+ "recipe_wgp2014_hakata_12": [
+  "total_not_60",
+  "no_partner",
+  "bad_count"
+ ],
+ "recipe_wgp2014_hakata_13": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2014_hakata_14": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "recipe_wgp2014_hakata_15": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2014_kanazawa_1": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "recipe_wgp2014_kanazawa_2": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2014_kanazawa_3": [
+  "total_not_60",
+  "no_partner",
+  "bad_count"
+ ],
+ "recipe_wgp2014_kanazawa_4": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2014_kanazawa_5": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2014_kanazawa_6": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2014_kanazawa_7": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wgp2014_kanazawa_8": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "recipe_wgp2014_kanazawa_9": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2014_kanazawa_10": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2014_kanazawa_11": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2014_kanazawa_12": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2014_kanazawa_13": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2014_kanazawa_14": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "recipe_wgp2014_kanazawa_15": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "recipe_wgp2014_nagoya_1": [
+  "total_not_60",
+  "no_partner",
+  "bad_count",
+  "dup_entry"
+ ],
+ "recipe_wgp2014_nagoya_2": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2014_nagoya_3": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2014_nagoya_4": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2014_nagoya_5": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2014_nagoya_6": [
+  "no_partner"
+ ],
+ "recipe_wgp2014_nagoya_7": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2014_nagoya_8": [
+  "total_not_60",
+  "no_partner",
+  "bad_count",
+  "dup_entry"
+ ],
+ "recipe_wgp2014_nagoya_9": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2014_nagoya_10": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2014_nagoya_11": [
+  "total_not_60",
+  "no_partner",
+  "bad_count",
+  "dup_entry"
+ ],
+ "recipe_wgp2014_nagoya_12": [
+  "no_partner"
+ ],
+ "recipe_wgp2014_nagoya_13": [
+  "total_not_60",
+  "no_partner",
+  "bad_count"
+ ],
+ "recipe_wgp2014_nagoya_14": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "recipe_wgp2014_nagoya_15": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2014_oka_1": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "recipe_wgp2014_oka_2": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2014_oka_3": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2014_oka_4": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2014_oka_5": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2014_oka_6": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2014_oka_7": [
+  "total_not_60",
+  "no_partner",
+  "bad_count",
+  "dup_entry"
+ ],
+ "recipe_wgp2014_oka_8": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2014_oka_9": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2014_oka_10": [
+  "total_not_60",
+  "no_partner",
+  "bad_count"
+ ],
+ "recipe_wgp2014_oka_11": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2014_oka_12": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wgp2014_oka_13": [
+  "no_partner"
+ ],
+ "recipe_wgp2014_oka_14": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2014_oka_15": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2014_osaka_1": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2014_osaka_2": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2014_osaka_3": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2014_osaka_4": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "recipe_wgp2014_osaka_5": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2014_osaka_6": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2014_osaka_7": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2014_osaka_8": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2014_osaka_9": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wgp2014_osaka_10": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2014_osaka_11": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2014_osaka_12": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2014_osaka_13": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2014_osaka_14": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2014_sapporo_1": [
+  "total_not_60",
+  "no_partner",
+  "bad_count"
+ ],
+ "recipe_wgp2014_sapporo_2": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2014_sapporo_3": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2014_sapporo_4": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2014_sapporo_5": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2014_sapporo_6": [
+  "no_partner"
+ ],
+ "recipe_wgp2014_sapporo_7": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2014_sapporo_8": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2014_sapporo_9": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2014_sapporo_10": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2014_sapporo_11": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2014_sapporo_12": [
+  "total_not_60",
+  "no_partner",
+  "bad_count",
+  "dup_entry"
+ ],
+ "recipe_wgp2014_sapporo_13": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2014_sapporo_14": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2014_sapporo_15": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2014_sen_1": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2014_sen_2": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wgp2014_sen_3": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2014_sen_4": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2014_sen_5": [
+  "total_not_60",
+  "no_partner",
+  "bad_count"
+ ],
+ "recipe_wgp2014_sen_6": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2014_sen_7": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2014_sen_8": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "recipe_wgp2014_sen_9": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "recipe_wgp2014_sen_10": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2014_sen_11": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2014_sen_12": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "recipe_wgp2014_sen_13": [
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wgp2014_tokyo_1": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2014_tokyo_2": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2014_tokyo_3": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2014_tokyo_4": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2014_tokyo_5": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2014_tokyo_6": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2014_tokyo_7": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2014_tokyo_8": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2014_tokyo_9": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2014_tokyo_10": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2014_tokyo_11": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2014_tokyo_12": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2014_tokyo_13": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2014_tokyo_14": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2014_tokyo_15": [
+  "total_not_60",
+  "no_partner",
+  "bad_count",
+  "dup_entry"
+ ],
+ "recipe_wgp2014_tokyo_16": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2014_tokyo_17": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2014_tokyo_18": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2014_tokyo_19": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wgp2014_tokyo_20": [
+  "total_not_60",
+  "no_partner",
+  "bad_count",
+  "dup_entry"
+ ],
+ "recipe_wgp2014_zenkoku_1": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2014_zenkoku_2": [
+  "total_not_60",
+  "no_partner",
+  "bad_count"
+ ],
+ "recipe_wgp2014_zenkoku_3": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2014_zenkoku_4": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2014_zenkoku_5": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_bcf2014_ha_1": [],
+ "recipe_bcf2014_ha_2": [],
+ "recipe_bcf2014_ha_3": [],
+ "recipe_bcf2014_ha_4": [],
+ "recipe_bcf2014_ha_5": [],
+ "recipe_bcf2014_ha_6": [],
+ "recipe_bcf2014_ha_7": [],
+ "recipe_bcf2014_ha_8": [],
+ "recipe_bcf2014_ha_9": [],
+ "recipe_bcf2014_ha_10": [],
+ "recipe_bcf2014_ha_11": [],
+ "recipe_bcf2014_ha_12": [],
+ "recipe_bcf2014_kana_1": [],
+ "recipe_bcf2014_kana_2": [],
+ "recipe_bcf2014_kana_3": [],
+ "recipe_bcf2014_kana_4": [],
+ "recipe_bcf2014_kana_5": [],
+ "recipe_bcf2014_kana_6": [],
+ "recipe_bcf2014_kana_7": [],
+ "recipe_bcf2014_kana_8": [],
+ "recipe_bcf2014_kana_9": [],
+ "recipe_bcf2014_kana_10": [],
+ "recipe_bcf2014_kana_11": [],
+ "recipe_bcf2014_kana_12": [],
+ "recipe_bcf2014_kana_13": [],
+ "recipe_bcf2014_na_1": [],
+ "recipe_bcf2014_na_2": [],
+ "recipe_bcf2014_na_3": [],
+ "recipe_bcf2014_na_4": [],
+ "recipe_bcf2014_na_5": [],
+ "recipe_bcf2014_na_6": [],
+ "recipe_bcf2014_na_7": [],
+ "recipe_bcf2014_na_8": [],
+ "recipe_bcf2014_na_9": [],
+ "recipe_bcf2014_na_10": [],
+ "recipe_bcf2014_na_11": [],
+ "recipe_bcf2014_na_12": [],
+ "recipe_bcf2014_na_13": [],
+ "recipe_bcf2014_oka_1": [],
+ "recipe_bcf2014_oka_2": [],
+ "recipe_bcf2014_oka_3": [],
+ "recipe_bcf2014_oka_4": [],
+ "recipe_bcf2014_oka_5": [],
+ "recipe_bcf2014_oka_6": [],
+ "recipe_bcf2014_oka_7": [],
+ "recipe_bcf2014_oka_8": [],
+ "recipe_bcf2014_oka_9": [],
+ "recipe_bcf2014_oka_10": [],
+ "recipe_bcf2014_oka_11": [],
+ "recipe_bcf2014_oka_12": [],
+ "recipe_bcf2014_oka_13": [],
+ "recipe_bcf2014_oo_1": [],
+ "recipe_bcf2014_oo_2": [],
+ "recipe_bcf2014_oo_3": [],
+ "recipe_bcf2014_oo_4": [],
+ "recipe_bcf2014_oo_5": [],
+ "recipe_bcf2014_oo_6": [],
+ "recipe_bcf2014_oo_7": [],
+ "recipe_bcf2014_oo_8": [],
+ "recipe_bcf2014_oo_9": [],
+ "recipe_bcf2014_oo_10": [],
+ "recipe_bcf2014_oo_11": [],
+ "recipe_bcf2014_oo_12": [],
+ "recipe_bcf2014_sapp_1": [],
+ "recipe_bcf2014_sapp_2": [],
+ "recipe_bcf2014_sapp_3": [],
+ "recipe_bcf2014_sapp_4": [],
+ "recipe_bcf2014_sapp_5": [],
+ "recipe_bcf2014_sapp_6": [],
+ "recipe_bcf2014_sapp_7": [],
+ "recipe_bcf2014_sapp_8": [],
+ "recipe_bcf2014_sapp_9": [],
+ "recipe_bcf2014_sapp_10": [],
+ "recipe_bcf2014_sapp_11": [],
+ "recipe_bcf2014_sapp_12": [
+  "total_not_60"
+ ],
+ "recipe_bcf2014_sen_1": [],
+ "recipe_bcf2014_sen_2": [],
+ "recipe_bcf2014_sen_3": [],
+ "recipe_bcf2014_sen_4": [],
+ "recipe_bcf2014_sen_5": [],
+ "recipe_bcf2014_sen_6": [],
+ "recipe_bcf2014_sen_7": [],
+ "recipe_bcf2014_sen_8": [],
+ "recipe_bcf2014_sen_9": [],
+ "recipe_bcf2014_sen_10": [],
+ "recipe_bcf2014_sen_11": [],
+ "recipe_bcf2014_tokyo_1": [],
+ "recipe_bcf2014_tokyo_2": [],
+ "recipe_bcf2014_tokyo_3": [],
+ "recipe_bcf2014_tokyo_4": [],
+ "recipe_bcf2014_tokyo_5": [],
+ "recipe_bcf2014_tokyo_6": [],
+ "recipe_bcf2014_tokyo_7": [],
+ "recipe_bcf2014_tokyo_8": [],
+ "recipe_bcf2014_tokyo_9": [],
+ "recipe_bcf2014_tokyo_10": [],
+ "recipe_bcf2014_tokyo_11": [],
+ "recipe_bcf2014_tokyo_12": [],
+ "recipe_bcf2014_tokyo_13": [],
+ "recipe_bcf2014_tokyo3bp_1": [],
+ "recipe_bcf2014_tokyo3bp_2": [],
+ "recipe_bcf2014_tokyo3bp_3": [],
+ "recipe_bcf2014_tokyo3bp_4": [],
+ "recipe_bcf2014_tokyo3bp_5": [],
+ "recipe_bcf2014_tokyo3bp_6": [],
+ "recipe_oreyome2015_1": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_oreyome2015_2": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_oreyome2015_3": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_oreyome2015_4": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_oreyome2015_5": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_oreyome2015_6": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_oreyome2015_7": [
+  "no_partner"
+ ],
+ "recipe_oreyome2015_8": [
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_oreyome2015_9": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_oreyome2015_10": [
+  "total_not_60",
+  "no_partner",
+  "bad_count"
+ ],
+ "recipe_wgp2015_hakata_1": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_hakata_2": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_hakata_3": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2015_hakata_4": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_hakata_5": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2015_hakata_6": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_hakata_7": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_hakata_8": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_hakata_9": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2015_hakata_10": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2015_hakata_11": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_hakata_12": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_hakata_13": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_kanazawa_1": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_kanazawa_2": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2015_kanazawa_3": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2015_kanazawa_4": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_kanazawa_5": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_kanazawa_6": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_kanazawa_7": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_kanazawa_8": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_kanazawa_9": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2015_kanazawa_10": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2015_kanazawa_11": [
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_kanazawa_12": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_kanazawa_13": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_nagoya_1": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "bad_count",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_nagoya_2": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2015_nagoya_3": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2015_nagoya_4": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_nagoya_5": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_nagoya_6": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_nagoya_7": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_nagoya_8": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_nagoya_9": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_nagoya_10": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_nagoya_11": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "recipe_wgp2015_nagoya_12": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_nagoya_13": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2015_nagoya_14": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2015_okayama_1": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "bad_count",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_okayama_2": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_okayama_3": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2015_okayama_4": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "recipe_wgp2015_okayama_5": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2015_okayama_6": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_okayama_7": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_okayama_8": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_okayama_9": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2015_okayama_10": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2015_okayama_11": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_okayama_12": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_okayama_13": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_okayama_14": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_okayama_15": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "recipe_wgp2015_osaka_1": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "bad_count",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_osaka_2": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_osaka_3": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_osaka_4": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_osaka_5": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2015_osaka_6": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_osaka_7": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_osaka_8": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2015_osaka_9": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_osaka_10": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2015_osaka_11": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_osaka_12": [
+  "total_not_60",
+  "no_partner",
+  "bad_count",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_osaka_13": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_osaka_14": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "recipe_wgp2015_sapporo_1": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_sapporo_2": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2015_sapporo_3": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_sapporo_4": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_sapporo_5": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2015_sapporo_6": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_sapporo_7": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_sapporo_8": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2015_sapporo_9": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2015_sapporo_10": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_sapporo_11": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_sapporo_12": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2015_sapporo_13": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "recipe_wgp2015_sendai_1": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_sendai_2": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_sendai_3": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2015_sendai_4": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_sendai_5": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_sendai_6": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2015_sendai_7": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_sendai_8": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2015_sendai_9": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2015_sendai_10": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_sendai_11": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_sendai_12": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_sendai_13": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2015_sendai_14": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2015_tokyo_1": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_tokyo_2": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2015_tokyo_3": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_tokyo_4": [
+  "total_not_60",
+  "no_partner",
+  "bad_count",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_tokyo_5": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2015_tokyo_6": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_tokyo_7": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_tokyo_8": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_tokyo_9": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2015_tokyo_10": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_tokyo_11": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2015_tokyo_12": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2015_tokyo_13": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "bad_count"
+ ],
+ "recipe_wgp2015_tokyo_14": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_tokyo_15": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2015_tokyo_16": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_tokyo_17": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_tokyo_18": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_tokyo_19": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "recipe_wgp2015_zenkoku_1": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_zenkoku_2": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2015_zenkoku_3": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2015_zenkoku_4": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2015_zenkoku_5": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "chara_expo_2015_1": [],
+ "chara_expo_2015_2": [],
+ "chara_expo_2015_3": [],
+ "recipe_bcf2015_hakata_1": [],
+ "recipe_bcf2015_hakata_2": [],
+ "recipe_bcf2015_hakata_3": [
+  "total_not_60"
+ ],
+ "recipe_bcf2015_hakata_4": [],
+ "recipe_bcf2015_hakata_5": [],
+ "recipe_bcf2015_hakata_6": [],
+ "recipe_bcf2015_hakata_7": [],
+ "recipe_bcf2015_hakata_8": [],
+ "recipe_bcf2015_hakata_9": [],
+ "recipe_bcf2015_hakata_10": [],
+ "recipe_bcf2015_hakata_11": [],
+ "recipe_bcf2015_nagoya_1": [],
+ "recipe_bcf2015_nagoya_2": [
+  "unknown_card"
+ ],
+ "recipe_bcf2015_nagoya_3": [],
+ "recipe_bcf2015_nagoya_4": [],
+ "recipe_bcf2015_nagoya_5": [],
+ "recipe_bcf2015_nagoya_6": [],
+ "recipe_bcf2015_nagoya_7": [],
+ "recipe_bcf2015_nagoya_8": [],
+ "recipe_bcf2015_nagoya_9": [],
+ "recipe_bcf2015_nagoya_10": [],
+ "recipe_bcf2015_nagoya_11": [],
+ "recipe_bcf2015_nagoya_12": [],
+ "recipe_bcf2015_osaka_1": [],
+ "recipe_bcf2015_osaka_2": [],
+ "recipe_bcf2015_osaka_3": [],
+ "recipe_bcf2015_osaka_4": [],
+ "recipe_bcf2015_osaka_5": [],
+ "recipe_bcf2015_osaka_6": [],
+ "recipe_bcf2015_osaka_7": [],
+ "recipe_bcf2015_osaka_8": [],
+ "recipe_bcf2015_osaka_9": [],
+ "recipe_bcf2015_osaka_10": [],
+ "recipe_bcf2015_osaka_11": [],
+ "recipe_bcf2015_osaka_12": [],
+ "recipe_bcf2015_sapp_1": [],
+ "recipe_bcf2015_sapp_2": [],
+ "recipe_bcf2015_sapp_3": [],
+ "recipe_bcf2015_sapp_4": [],
+ "recipe_bcf2015_sapp_5": [],
+ "recipe_bcf2015_sapp_6": [],
+ "recipe_bcf2015_sapp_7": [],
+ "recipe_bcf2015_sapp_8": [],
+ "recipe_bcf2015_sapp_9": [],
+ "recipe_bcf2015_sapp_10": [],
+ "recipe_bcf2015_sapp_11": [],
+ "recipe_bcf2015_sapp_12": [],
+ "recipe_bcf2015_sen_1": [],
+ "recipe_bcf2015_sen_2": [],
+ "recipe_bcf2015_sen_3": [],
+ "recipe_bcf2015_sen_4": [],
+ "recipe_bcf2015_sen_5": [],
+ "recipe_bcf2015_sen_6": [],
+ "recipe_bcf2015_sen_7": [],
+ "recipe_bcf2015_sen_8": [],
+ "recipe_bcf2015_sen_9": [],
+ "recipe_bcf2015_sen_10": [],
+ "recipe_bcf2015_yokohama_1": [],
+ "recipe_bcf2015_yokohama_2": [],
+ "recipe_bcf2015_yokohama_3": [
+  "total_not_60"
+ ],
+ "recipe_bcf2015_yokohama_4": [],
+ "recipe_bcf2015_yokohama_5": [],
+ "recipe_bcf2015_yokohama_6": [],
+ "recipe_bcf2015_yokohama_7": [],
+ "recipe_bcf2015_yokohama_8": [],
+ "recipe_bcf2015_yokohama_9": [],
+ "recipe_bcf2015_yokohama_10": [],
+ "recipe_bcf2015_yokohama_11": [],
+ "recipe_bcf2015_yokohama_12": [],
+ "recipe_bcf2015_yokohama_13": [],
+ "recipe_bcf2015_yokohama_14": [],
+ "recipe_bcf2015_yokohama_15": [],
+ "recipe_bcf2015_yokohama_16": [],
+ "recipe_bcf2015_yokohama_17": [],
+ "recipe_bcf2015_yokohama_18": [],
+ "recipe_bcf2015_yokohama_19": [],
+ "chaosfes2016_1": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "chaosfes2016_2": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "chaosfes2016_3": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "chaosfes2016_4": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "chaosfes2016_5": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "chaosfes2016_6": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "chaosfes2016_7": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "chaosfes2016_8": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "chaosfes2016_9": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "chaosfes2016_10": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "chaosfes2016_11": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "chaosfes2016_12": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "chaosfes2016_13": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "chaosfes2016_14": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "chaosfes2016_15": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "chaosfes2016_16": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "chaosfes2016_17": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "chaosfes2016_18": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "chaosfes2016_19": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "chaosfes2016_20": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "chaosfes2016_21": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_character1_2016_1": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_character1_2016_2": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_character1_2016_3": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2016_hakata_1": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wgp2016_hakata_2": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2016_hakata_3": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2016_hakata_4": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2016_hakata_5": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2016_hakata_6": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2016_hakata_7": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2016_hakata_8": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2016_hakata_9": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2016_hakata_10": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wgp2016_hakata_11": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wgp2016_hakata_12": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "recipe_wgp2016_kanazawa_1": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wgp2016_kanazawa_2": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2016_kanazawa_3": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2016_kanazawa_4": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2016_kanazawa_5": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2016_kanazawa_6": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2016_kanazawa_7": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2016_kanazawa_8": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2016_kanazawa_9": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2016_kanazawa_10": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2016_kanazawa_11": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wgp2016_nagoya_1": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "bad_count"
+ ],
+ "recipe_wgp2016_nagoya_2": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2016_nagoya_3": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2016_nagoya_4": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2016_nagoya_5": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2016_nagoya_6": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wgp2016_nagoya_7": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2016_nagoya_8": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2016_nagoya_9": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2016_nagoya_10": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wgp2016_nagoya_11": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "recipe_wgp2016_okayama_1": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wgp2016_okayama_2": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wgp2016_okayama_3": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2016_okayama_4": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2016_okayama_5": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "recipe_wgp2016_okayama_6": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2016_okayama_7": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wgp2016_okayama_8": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2016_okayama_9": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wgp2016_okayama_10": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2016_okayama_11": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wgp2016_osaka_1": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "bad_count",
+  "dup_entry"
+ ],
+ "recipe_wgp2016_osaka_2": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "recipe_wgp2016_osaka_3": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2016_osaka_4": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "recipe_wgp2016_osaka_5": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2016_osaka_6": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2016_osaka_7": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wgp2016_osaka_8": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "recipe_wgp2016_osaka_9": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2016_osaka_10": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wgp2016_sapporo_1": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wgp2016_sapporo_2": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2016_sapporo_3": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2016_sapporo_4": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2016_sapporo_5": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2016_sapporo_6": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2016_sapporo_7": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2016_sapporo_8": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2016_sapporo_9": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "recipe_wgp2016_sapporo_10": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2016_sapporo_11": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2016_sendai_1": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wgp2016_sendai_2": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2016_sendai_3": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2016_sendai_4": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2016_sendai_5": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2016_sendai_6": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2016_sendai_7": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wgp2016_sendai_8": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2016_sendai_9": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wgp2016_sendai_10": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2016_sendai_11": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "recipe_wgp2016_tokyo_1": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "bad_count",
+  "dup_entry"
+ ],
+ "recipe_wgp2016_tokyo_2": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2016_tokyo_3": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2016_tokyo_4": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2016_tokyo_5": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2016_tokyo_6": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2016_tokyo_7": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2016_tokyo_8": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2016_tokyo_9": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2016_tokyo_10": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2016_tokyo_11": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "recipe_wgp2016_tokyo_12": [
+  "total_not_60",
+  "no_partner",
+  "bad_count",
+  "dup_entry"
+ ],
+ "recipe_wgp2016_tokyo_13": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "bad_count",
+  "dup_entry"
+ ],
+ "recipe_wgp2016_tokyo_14": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2016_tokyo_15": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2016_tokyo_16": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2016_tokyo_17": [
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2016_tokyo_18": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_wgp2016_tokyo_19": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "shirokurofes2016_1": [
+  "total_not_60",
+  "no_partner",
+  "bad_count"
+ ],
+ "shirokurofes2016_2": [
+  "total_not_60",
+  "no_partner",
+  "bad_count"
+ ],
+ "shirokurofes2016_3": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "recipe_2016_1": [],
+ "recipe_2016_2": [],
+ "recipe_2016_3": [],
+ "recipe_bcf2016_hakata_1": [
+  "unknown_card"
+ ],
+ "recipe_bcf2016_hakata_2": [],
+ "recipe_bcf2016_hakata_3": [],
+ "recipe_bcf2016_hakata_4": [],
+ "recipe_bcf2016_hakata_5": [],
+ "recipe_bcf2016_hakata_6": [],
+ "recipe_bcf2016_hakata_7": [],
+ "recipe_bcf2016_hakata_8": [],
+ "recipe_bcf2016_hakata_9": [],
+ "recipe_bcf2016_hakata_10": [],
+ "recipe_bcf2016_hakata_11": [],
+ "recipe_bcf2016_nagoya_1": [
+  "unknown_card"
+ ],
+ "recipe_bcf2016_nagoya_2": [],
+ "recipe_bcf2016_nagoya_3": [],
+ "recipe_bcf2016_nagoya_4": [],
+ "recipe_bcf2016_nagoya_5": [],
+ "recipe_bcf2016_nagoya_6": [],
+ "recipe_bcf2016_nagoya_7": [],
+ "recipe_bcf2016_nagoya_8": [],
+ "recipe_bcf2016_nagoya_9": [],
+ "recipe_bcf2016_nagoya_10": [],
+ "recipe_bcf2016_nagoya_11": [],
+ "recipe_bcf2016_nagoya_12": [],
+ "recipe_bcf2016_osaka_1": [],
+ "recipe_bcf2016_osaka_2": [],
+ "recipe_bcf2016_osaka_3": [],
+ "recipe_bcf2016_osaka_4": [],
+ "recipe_bcf2016_osaka_5": [],
+ "recipe_bcf2016_osaka_6": [],
+ "recipe_bcf2016_osaka_7": [],
+ "recipe_bcf2016_osaka_8": [],
+ "recipe_bcf2016_osaka_9": [],
+ "recipe_bcf2016_osaka_10": [],
+ "recipe_bcf2016_osaka_11": [],
+ "recipe_bcf2016_osaka_12": [],
+ "recipe_bcf2016_sapporo_1": [],
+ "recipe_bcf2016_sapporo_2": [],
+ "recipe_bcf2016_sapporo_3": [],
+ "recipe_bcf2016_sapporo_4": [],
+ "recipe_bcf2016_sapporo_5": [],
+ "recipe_bcf2016_sapporo_6": [],
+ "recipe_bcf2016_sapporo_7": [],
+ "recipe_bcf2016_sapporo_8": [],
+ "recipe_bcf2016_sapporo_9": [],
+ "recipe_bcf2016_sapporo_10": [],
+ "recipe_bcf2016_sapporo_11": [],
+ "recipe_bcf2016_sendai_1": [],
+ "recipe_bcf2016_sendai_2": [],
+ "recipe_bcf2016_sendai_3": [],
+ "recipe_bcf2016_sendai_4": [],
+ "recipe_bcf2016_sendai_5": [],
+ "recipe_bcf2016_sendai_6": [],
+ "recipe_bcf2016_sendai_7": [],
+ "recipe_bcf2016_sendai_8": [],
+ "recipe_bcf2016_sendai_9": [],
+ "recipe_bcf2016_sendai_10": [],
+ "recipe_bcf2016_sendai_11": [],
+ "recipe_bcf2016_sendai_12": [],
+ "recipe_bcf2016_tokyo_1": [],
+ "recipe_bcf2016_tokyo_2": [],
+ "recipe_bcf2016_tokyo_3": [],
+ "recipe_bcf2016_tokyo_4": [],
+ "recipe_bcf2016_tokyo_5": [],
+ "recipe_bcf2016_tokyo_6": [],
+ "recipe_bcf2016_tokyo_7": [
+  "unknown_card"
+ ],
+ "recipe_bcf2016_tokyo_8": [],
+ "recipe_bcf2016_tokyo_9": [],
+ "recipe_bcf2016_tokyo_10": [],
+ "recipe_bcf2016_tokyo_11": [],
+ "recipe_bcf2016_tokyo_12": [],
+ "recipe_bcf2016_tokyo_13": [],
+ "recipe_bcf2016_tokyo_14": [],
+ "recipe_bcf2016_tokyo_15": [],
+ "wgp2017_akita_1": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2017_akita_2": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "wgp2017_akita_3": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2017_akita_4": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2017_akita_5": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "bad_count",
+  "dup_entry"
+ ],
+ "wgp2017_hakata_1": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "wgp2017_hakata_2": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2017_hakata_3": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "wgp2017_hakata_4": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "wgp2017_hakata_5": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2017_hakata_6": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "wgp2017_hakata_7": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2017_hakata_8": [
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2017_hakata_9": [
+  "total_not_60",
+  "no_partner",
+  "bad_count",
+  "dup_entry"
+ ],
+ "wgp2017_hakata_10": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "wgp2017_hakata_11": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "wgp2017_hakata_12": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "wgp2017_hakata_13": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2017_hakata_14": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "wgp2017_hamamatsu_1": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2017_hamamatsu_2": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "wgp2017_hamamatsu_3": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "wgp2017_hamamatsu_4": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2017_hamamatsu_5": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2017_hamamatsu_6": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2017_hamamatsu_7": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "wgp2017_nagoya_1": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "wgp2017_nagoya_2": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2017_nagoya_3": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "wgp2017_nagoya_4": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2017_nagoya_5": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "wgp2017_nagoya_6": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2017_nagoya_7": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2017_nagoya_8": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2017_nagoya_9": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2017_nagoya_10": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2017_nagoya_11": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2017_nagoya_12": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2017_nagoya_13": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "bad_count",
+  "dup_entry"
+ ],
+ "wgp2017_okayama_1": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "wgp2017_okayama_2": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "wgp2017_okayama_3": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2017_okayama_4": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2017_okayama_5": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "wgp2017_okayama_6": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2017_okayama_7": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "wgp2017_osaka_1": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "bad_count",
+  "dup_entry"
+ ],
+ "wgp2017_osaka_2": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2017_osaka_3": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2017_osaka_4": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2017_osaka_5": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2017_osaka_6": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2017_osaka_7": [
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2017_osaka_8": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2017_osaka_9": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2017_osaka_10": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "wgp2017_osaka_11": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "wgp2017_osaka_12": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "wgp2017_osaka_13": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "wgp2017_osaka_14": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2017_osaka_15": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2017_osaka_16": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "wgp2017_osaka_17": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "wgp2017_osaka_18": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "wgp2017_osaka_19": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2017_osaka_20": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "wgp2017_osaka_21": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2017_osaka_22": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2017_osaka_23": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "wgp2017_osaka_24": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "wgp2017_osaka_25": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2017_osaka_26": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "wgp2017_osaka_27": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "wgp2017_sapporo_1": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2017_sapporo_2": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2017_sapporo_3": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2017_sapporo_4": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2017_sapporo_5": [
+  "total_not_60",
+  "no_partner",
+  "bad_count",
+  "dup_entry"
+ ],
+ "wgp2017_sapporo_6": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "wgp2017_takamatsu_1": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "wgp2017_takamatsu_2": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "wgp2017_takamatsu_3": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2017_takamatsu_4": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2017_takamatsu_5": [
+  "total_not_60",
+  "no_partner",
+  "bad_count"
+ ],
+ "wgp2017_tokyo_1": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "wgp2017_tokyo_2": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "wgp2017_tokyo_3": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "wgp2017_tokyo_4": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2017_tokyo_5": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "wgp2017_tokyo_6": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2017_tokyo_7": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2017_tokyo_8": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "wgp2017_tokyo_9": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2017_tokyo_10": [
+  "total_not_60",
+  "no_partner",
+  "bad_count"
+ ],
+ "wgp2017_tokyo_11": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2017_tokyo_12": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2017_tokyo_13": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "wgp2017_tokyo_14": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "wgp2017_tokyo_15": [
+  "total_not_60",
+  "no_partner",
+  "bad_count",
+  "dup_entry"
+ ],
+ "wgp2017_tokyo_16": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "wgp2017_tokyo_17": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2017_tokyo_18": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "wgp2017_tokyo_19": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "wgp2017_tokyo_20": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "wgp2017_tokyo_21": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2017_tokyo_22": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2017_tokyo_23": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "wgp2017_tokyo_24": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "wgp2017_tokyo_25": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "wgp2017_tokyo_26": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2017_tokyo_27": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2017_tokyo_28": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "wgp2017_yamagata_1": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2017_yamagata_2": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2017_yamagata_3": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2017_yamagata_4": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "bad_count",
+  "dup_entry"
+ ],
+ "chara1-oct-2017_1": [],
+ "chara1-oct-2017_2": [
+  "total_not_60"
+ ],
+ "chara1-oct-2017_3": [],
+ "chara1-oct-2017_4": [],
+ "chara1-oct-2017_5": [],
+ "recipe_2017_1": [],
+ "recipe_2017_2": [
+  "total_not_60"
+ ],
+ "recipe_2017_3": [],
+ "recipe_2017_4": [],
+ "recipe_bcf2017_akita_1": [],
+ "recipe_bcf2017_akita_2": [
+  "total_not_60"
+ ],
+ "recipe_bcf2017_akita_3": [],
+ "recipe_bcf2017_akita_4": [],
+ "recipe_bcf2017_hachinohe_1": [],
+ "recipe_bcf2017_hachinohe_2": [
+  "total_not_60"
+ ],
+ "recipe_bcf2017_hachinohe_3": [],
+ "recipe_bcf2017_hakata_1": [],
+ "recipe_bcf2017_hakata_2": [],
+ "recipe_bcf2017_hakata_3": [],
+ "recipe_bcf2017_hakata_4": [],
+ "recipe_bcf2017_hakata_5": [],
+ "recipe_bcf2017_hakata_6": [],
+ "recipe_bcf2017_hakata_7": [],
+ "recipe_bcf2017_hakata_8": [],
+ "recipe_bcf2017_hakata_9": [],
+ "recipe_bcf2017_hakata_10": [],
+ "recipe_bcf2017_hakata_11": [],
+ "recipe_bcf2017_hakata_12": [
+  "total_not_60"
+ ],
+ "recipe_bcf2017_hamamatsu_1": [
+  "total_not_60"
+ ],
+ "recipe_bcf2017_hamamatsu_2": [],
+ "recipe_bcf2017_hamamatsu_3": [],
+ "recipe_bcf2017_hamamatsu_4": [],
+ "recipe_bcf2017_nagoya_1": [],
+ "recipe_bcf2017_nagoya_2": [
+  "total_not_60"
+ ],
+ "recipe_bcf2017_nagoya_3": [],
+ "recipe_bcf2017_nagoya_4": [],
+ "recipe_bcf2017_nagoya_5": [],
+ "recipe_bcf2017_nagoya_6": [],
+ "recipe_bcf2017_nagoya_7": [],
+ "recipe_bcf2017_nagoya_8": [],
+ "recipe_bcf2017_nagoya_9": [],
+ "recipe_bcf2017_nagoya_10": [],
+ "recipe_bcf2017_nagoya_11": [],
+ "recipe_bcf2017_osaka_1": [],
+ "recipe_bcf2017_osaka_2": [],
+ "recipe_bcf2017_osaka_3": [],
+ "recipe_bcf2017_osaka_4": [],
+ "recipe_bcf2017_osaka_5": [],
+ "recipe_bcf2017_osaka_6": [],
+ "recipe_bcf2017_osaka_7": [],
+ "recipe_bcf2017_osaka_8": [],
+ "recipe_bcf2017_osaka_9": [],
+ "recipe_bcf2017_osaka_10": [],
+ "recipe_bcf2017_osaka_11": [],
+ "recipe_bcf2017_osaka_12": [],
+ "recipe_bcf2017_sapporo_1": [],
+ "recipe_bcf2017_sapporo_2": [],
+ "recipe_bcf2017_sapporo_3": [
+  "total_not_60"
+ ],
+ "recipe_bcf2017_sendai_1": [],
+ "recipe_bcf2017_sendai_2": [],
+ "recipe_bcf2017_sendai_3": [],
+ "recipe_bcf2017_sendai_4": [],
+ "recipe_bcf2017_sendai_5": [],
+ "recipe_bcf2017_sendai_6": [],
+ "recipe_bcf2017_sendai_7": [],
+ "recipe_bcf2017_sendai_8": [],
+ "recipe_bcf2017_sendai_9": [],
+ "recipe_bcf2017_sendai_10": [],
+ "recipe_bcf2017_sendai_11": [],
+ "recipe_bcf2017_sendai_12": [
+  "total_not_60"
+ ],
+ "recipe_bcf2017_takaoka_1": [],
+ "recipe_bcf2017_takaoka_2": [],
+ "recipe_bcf2017_takaoka_3": [],
+ "recipe_bcf2017_tokyo_1": [
+  "total_not_60"
+ ],
+ "recipe_bcf2017_tokyo_2": [],
+ "recipe_bcf2017_tokyo_3": [],
+ "recipe_bcf2017_tokyo_4": [],
+ "recipe_bcf2017_tokyo_5": [],
+ "recipe_bcf2017_tokyo_6": [],
+ "recipe_bcf2017_tokyo_7": [],
+ "recipe_bcf2017_tokyo_8": [],
+ "recipe_bcf2017_tokyo_9": [],
+ "recipe_bcf2017_tokyo_10": [],
+ "recipe_bcf2017_tokyo_11": [],
+ "recipe_bcf2017_tokyo_12": [],
+ "recipe_bcf2017_tokyo_13": [],
+ "recipe_bcf2017_tokyo_14": [],
+ "recipe_bcf2017_tokyo_15": [],
+ "recipe_bcf2017_tokyo_16": [
+  "total_not_60"
+ ],
+ "recipe_bcf2017_tokyo_17": [],
+ "recipe_bcf2017_tokyo_18": [],
+ "recipe_bcf2017_tokyo_19": [],
+ "recipe_bcf2017_tokyo_20": [],
+ "recipe_bcf2017_tokyo_21": [],
+ "recipe_bcf2017_tokyo_22": [],
+ "recipe_bcf2017_tokyo_23": [],
+ "recipe_bcf2017_tokyo_24": [],
+ "recipe_bcf2017_tokyo_25": [],
+ "wgp2018_hakata_1": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2018_hakata_2": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "wgp2018_hakata_3": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2018_hakata_4": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2018_hakata_5": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2018_hakata_6": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2018_hakata_7": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2018_hakata_8": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "wgp2018_hakata_9": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "wgp2018_hakata_10": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2018_hakata_11": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2018_hakata_12": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2018_hakata_13": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "wgp2018_hakata_14": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "wgp2018_hakata_15": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "wgp2018_kanazawa_1": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "bad_count",
+  "dup_entry"
+ ],
+ "wgp2018_kanazawa_2": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "wgp2018_kanazawa_3": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "wgp2018_kanazawa_4": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "wgp2018_kanazawa_5": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "wgp2018_kanazawa_6": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "wgp2018_kanazawa_7": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2018_kanazawa_8": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "wgp2018_kanazawa_9": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2018_kanazawa_10": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "wgp2018_kanazawa_11": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2018_kanazawa_12": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2018_kanazawa_13": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "wgp2018_kanazawa_14": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2018_kanazawa_15": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2018_kanazawa_16": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "wgp2018_nagoya_1": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "wgp2018_nagoya_2": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2018_nagoya_3": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "wgp2018_nagoya_4": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2018_nagoya_5": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2018_nagoya_6": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "wgp2018_nagoya_7": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "wgp2018_nagoya_8": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "wgp2018_nagoya_9": [
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2018_nagoya_10": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2018_nagoya_11": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "wgp2018_nagoya_12": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2018_nagoya_13": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "wgp2018_nagoya_14": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "wgp2018_nagoya_15": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "wgp2018_nagoya_16": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "wgp2018_nagoya_17": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "wgp2018_okayama_1": [
+  "total_not_60",
+  "no_partner",
+  "bad_count",
+  "dup_entry"
+ ],
+ "wgp2018_okayama_2": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2018_okayama_3": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2018_okayama_4": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "wgp2018_okayama_5": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2018_okayama_6": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "wgp2018_okayama_7": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2018_okayama_8": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "wgp2018_okayama_9": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2018_okayama_10": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2018_okayama_11": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2018_okayama_12": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "wgp2018_okayama_13": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "wgp2018_okayama_14": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "wgp2018_osaka_1": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "wgp2018_osaka_2": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "wgp2018_osaka_3": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2018_osaka_4": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2018_osaka_5": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2018_osaka_6": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "wgp2018_osaka_7": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "wgp2018_osaka_8": [
+  "no_partner"
+ ],
+ "wgp2018_osaka_9": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2018_osaka_10": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2018_osaka_11": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2018_osaka_12": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2018_osaka_13": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2018_osaka_14": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2018_osaka_15": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2018_sapporo_1": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "wgp2018_sapporo_2": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "wgp2018_sapporo_3": [
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2018_sapporo_4": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "wgp2018_sapporo_5": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "wgp2018_sapporo_6": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2018_sapporo_7": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2018_sapporo_8": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "wgp2018_sapporo_9": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "wgp2018_sapporo_10": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2018_sapporo_11": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "wgp2018_sapporo_12": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2018_sapporo_13": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "wgp2018_sendai_1": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "wgp2018_sendai_2": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2018_sendai_3": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2018_sendai_4": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "wgp2018_sendai_5": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2018_sendai_6": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2018_sendai_7": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2018_sendai_8": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2018_sendai_9": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "wgp2018_tokyo_1": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "wgp2018_tokyo_2": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "wgp2018_tokyo_3": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2018_tokyo_4": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "wgp2018_tokyo_5": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "wgp2018_tokyo_6": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2018_tokyo_7": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "wgp2018_tokyo_8": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2018_tokyo_9": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2018_tokyo_10": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2018_tokyo_11": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2018_tokyo_12": [
+  "total_not_60",
+  "no_partner",
+  "bad_count",
+  "dup_entry"
+ ],
+ "wgp2018_tokyo_13": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2018_tokyo_14": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "wgp2018_tokyo_15": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2018_tokyo_16": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "2018_akita_1": [],
+ "2018_akita_2": [],
+ "2018_akita_3": [],
+ "2018_hamamatsu_1": [],
+ "2018_hamamatsu_2": [],
+ "2018_hamamatsu_3": [],
+ "2018_hamamatsu_4": [],
+ "2018_hamamatsu_5": [],
+ "2018_hamamatsu_6": [],
+ "2018_hamamatsu_7": [
+  "dup_entry"
+ ],
+ "2018_hamamatsu_8": [],
+ "2018_kagoshima_1": [],
+ "2018_kagoshima_2": [],
+ "2018_kagoshima_3": [],
+ "2018_kagoshima_4": [],
+ "2018_kyoto_1": [],
+ "2018_kyoto_2": [],
+ "2018_kyoto_3": [],
+ "2018_kyoto_4": [],
+ "2018_kyoto_5": [],
+ "2018_kyoto_6": [],
+ "2018_kyoto_7": [],
+ "2018_nagoya_1": [],
+ "2018_nagoya_2": [],
+ "2018_nagoya_3": [],
+ "2018_nagoya_4": [],
+ "2018_nagoya_5": [],
+ "2018_nagoya_b_1": [],
+ "2018_nagoya_b_2": [],
+ "2018_nagoya_b_3": [],
+ "2018_nagoya_b_4": [],
+ "2018_nagoya_b_5": [],
+ "2018_nagoya_b_6": [],
+ "2018_nagoya_b_7": [],
+ "2018_nagoya_b_8": [],
+ "2018_osaka_1": [],
+ "2018_osaka_2": [],
+ "2018_osaka_3": [],
+ "2018_osaka_4": [],
+ "2018_osaka_5": [],
+ "2018_osaka_6": [],
+ "2018_osaka_7": [],
+ "2018_osaka_8": [],
+ "2018_osaka_9": [],
+ "2018_osaka_10": [],
+ "2018_osaka_11": [],
+ "2018_osaka_b_1": [],
+ "2018_osaka_b_2": [],
+ "2018_osaka_b_3": [],
+ "2018_osaka_b_4": [],
+ "2018_osaka_b_5": [],
+ "2018_osaka_b_6": [],
+ "2018_osaka_b_7": [],
+ "2018_osaka_b_8": [],
+ "2018_osaka_b_9": [
+  "dup_entry"
+ ],
+ "2018_osaka_b_10": [],
+ "2018_osaka_b_11": [],
+ "2018_tokyo_a_1": [],
+ "2018_tokyo_a_2": [],
+ "2018_tokyo_a_3": [],
+ "2018_tokyo_a_4": [],
+ "2018_tokyo_a_5": [],
+ "2018_tokyo_a_6": [],
+ "2018_tokyo_a_7": [],
+ "2018_tokyo_a_8": [],
+ "2018_tokyo_b_1": [],
+ "2018_tokyo_b_2": [],
+ "2018_tokyo_b_3": [],
+ "2018_tokyo_b_4": [],
+ "2018_tokyo_b_5": [],
+ "2018_tokyo_b_6": [],
+ "2018_tokyo_b_7": [],
+ "2018_tokyo_b_8": [],
+ "2018_tokyo_b_9": [],
+ "2018_tokyo_b_10": [],
+ "2018_tokyo_b_11": [],
+ "2018_tokyo_b_12": [],
+ "2018_tokyo_b_13": [],
+ "2018_tokyo_c_1": [],
+ "2018_tokyo_c_2": [],
+ "2018_tokyo_c_3": [],
+ "2018_tokyo_c_4": [],
+ "2018_tokyo_c_5": [
+  "dup_entry"
+ ],
+ "2018_tokyo_c_6": [],
+ "2018_tokyo_c_7": [],
+ "2018_tokyo_c_8": [],
+ "2018_tokyo_c_9": [],
+ "bcf2018_hakata_1": [],
+ "bcf2018_hakata_2": [],
+ "bcf2018_hakata_3": [],
+ "bcf2018_hakata_4": [],
+ "bcf2018_hakata_5": [],
+ "bcf2018_hakata_6": [],
+ "bcf2018_hakata_7": [],
+ "bcf2018_hakata_8": [],
+ "bcf2018_hakata_9": [],
+ "bcf2018_hakata_10": [],
+ "bcf2018_hakata_11": [],
+ "bcf2018_nagoya_1": [
+  "total_not_60"
+ ],
+ "bcf2018_nagoya_2": [],
+ "bcf2018_nagoya_3": [],
+ "bcf2018_nagoya_4": [],
+ "bcf2018_nagoya_5": [
+  "total_not_60"
+ ],
+ "bcf2018_nagoya_6": [],
+ "bcf2018_nagoya_7": [],
+ "bcf2018_nagoya_8": [],
+ "bcf2018_nagoya_9": [],
+ "bcf2018_nagoya_10": [],
+ "bcf2018_nagoya_11": [],
+ "bcf2018_osaka_1": [],
+ "bcf2018_osaka_2": [],
+ "bcf2018_osaka_3": [
+  "total_not_60"
+ ],
+ "bcf2018_osaka_4": [],
+ "bcf2018_osaka_5": [],
+ "bcf2018_osaka_6": [],
+ "bcf2018_osaka_7": [],
+ "bcf2018_osaka_8": [],
+ "bcf2018_osaka_9": [],
+ "bcf2018_osaka_10": [],
+ "bcf2018_osaka_11": [],
+ "bcf2018_sapporo_1": [],
+ "bcf2018_sapporo_2": [],
+ "bcf2018_sapporo_3": [
+  "total_not_60"
+ ],
+ "bcf2018_sapporo_4": [],
+ "bcf2018_sapporo_5": [],
+ "bcf2018_sapporo_6": [],
+ "bcf2018_sapporo_7": [],
+ "bcf2018_sapporo_8": [],
+ "bcf2018_sapporo_9": [],
+ "bcf2018_sapporo_10": [],
+ "bcf2018_sapporo_11": [],
+ "bcf2018_sendai_1": [],
+ "bcf2018_sendai_2": [],
+ "bcf2018_sendai_3": [
+  "dup_entry"
+ ],
+ "bcf2018_sendai_4": [],
+ "bcf2018_sendai_5": [
+  "total_not_60"
+ ],
+ "bcf2018_sendai_6": [],
+ "bcf2018_sendai_7": [],
+ "bcf2018_sendai_8": [],
+ "bcf2018_sendai_9": [],
+ "bcf2018_sendai_10": [],
+ "bcf2018_sendai_11": [],
+ "bcf2018_tokyo_1": [],
+ "bcf2018_tokyo_2": [],
+ "bcf2018_tokyo_3": [],
+ "bcf2018_tokyo_4": [],
+ "bcf2018_tokyo_5": [],
+ "bcf2018_tokyo_6": [],
+ "bcf2018_tokyo_7": [],
+ "bcf2018_tokyo_8": [],
+ "bcf2018_tokyo_9": [],
+ "bcf2018_tokyo_10": [],
+ "bcf2018_tokyo_11": [],
+ "chara1-oct-2018_1": [],
+ "chara1-oct-2018_2": [],
+ "chara1-oct-2018_3": [],
+ "chara1-oct-2018_4": [],
+ "chara1-oct-2018_5": [],
+ "chara1-oct-2018_6": [],
+ "chara1-oct-2018_7": [],
+ "character1-2018_1": [],
+ "character1-2018_2": [],
+ "character1-2018_3": [],
+ "character1-2018_4": [],
+ "character1-2018_5": [],
+ "recipe_2018_1": [],
+ "recipe_2018_2": [],
+ "recipe_2018_3": [],
+ "2019_akita_1": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "2019_akita_2": [
+  "total_not_60",
+  "no_partner",
+  "bad_count",
+  "dup_entry"
+ ],
+ "2019_akita_3": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "2019_osaka_b_1": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "2019_osaka_b_2": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "2019_osaka_b_3": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "2019_osaka_b_4": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "2019_osaka_b_5": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "2019_osaka_b_6": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "2019_osaka_b_7": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "2019_osaka_b_8": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "2019_osaka_b_9": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "2019_osaka_b_10": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "bcf2019_senda_1": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "bcf2019_senda_2": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "bcf2019_senda_3": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "bcf2019_senda_4": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "bcf2019_senda_5": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "bcf2019_senda_6": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "bcf2019_senda_7": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "bcf2019_senda_8": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "bcf2019_senda_9": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "bcf2019_senda_10": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "bcf2019_tokyo_1": [
+  "total_not_60",
+  "no_partner",
+  "bad_count",
+  "dup_entry"
+ ],
+ "bcf2019_tokyo_2": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "bcf2019_tokyo_3": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "bcf2019_tokyo_4": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "bcf2019_tokyo_5": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "bcf2019_tokyo_6": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "bcf2019_tokyo_7": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "bcf2019_tokyo_8": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "bcf2019_tokyo_9": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "bcf2019_tokyo_10": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "wgp2019_nagoya_1": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "bad_count",
+  "dup_entry"
+ ],
+ "wgp2019_nagoya_2": [
+  "no_partner",
+  "unknown_card",
+  "bad_count",
+  "dup_entry"
+ ],
+ "wgp2019_nagoya_3": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2019_nagoya_4": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2019_nagoya_5": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2019_nagoya_6": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "wgp2019_nagoya_7": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "wgp2019_osaka_1": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "wgp2019_osaka_2": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2019_osaka_3": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "wgp2019_osaka_4": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2019_osaka_5": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "wgp2019_osaka_6": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "wgp2019_osaka_7": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2019_osaka_8": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "wgp2019_sapporo_1": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2019_sapporo_2": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "wgp2019_sapporo_3": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "wgp2019_sapporo_4": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "wgp2019_sapporo_5": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "wgp2019_sapporo_6": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "wgp2019_sapporo_7": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "wgp2019_sapporo_8": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "wgp2019_sendai_1": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card",
+  "dup_entry"
+ ],
+ "wgp2019_sendai_2": [
+  "total_not_60",
+  "no_partner",
+  "unknown_card"
+ ],
+ "wgp2019_sendai_3": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2019_sendai_4": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2019_sendai_5": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2019_sendai_6": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2019_sendai_7": [
+  "total_not_60",
+  "no_partner",
+  "dup_entry"
+ ],
+ "wgp2019_sendai_8": [
+  "total_not_60",
+  "no_partner"
+ ],
+ "2019_hamamatsu_1": [],
+ "2019_hamamatsu_2": [
+  "total_not_60"
+ ],
+ "2019_hamamatsu_3": [],
+ "2019_kagoshima_1": [
+  "dup_entry"
+ ],
+ "2019_kagoshima_2": [],
+ "2019_kagoshima_3": [
+  "total_not_60"
+ ],
+ "2019_kyoto_1": [],
+ "2019_kyoto_2": [],
+ "2019_kyoto_3": [
+  "dup_entry"
+ ],
+ "2019_makuhari_1": [],
+ "2019_makuhari_2": [
+  "dup_entry"
+ ],
+ "2019_makuhari_3": [],
+ "2019_makuhari_4": [],
+ "2019_makuhari_5": [],
+ "2019_makuhari_6": [],
+ "2019_nagoya_1": [],
+ "2019_nagoya_2": [],
+ "2019_nagoya_3": [],
+ "2019_nagoya_4": [],
+ "2019_nagoya_5": [],
+ "2019_nagoya_6": [],
+ "2019_nagoya_7": [],
+ "2019_nagoya_8": [],
+ "2019_nagoya_9": [],
+ "2019_nagoya_b_1": [],
+ "2019_nagoya_b_2": [],
+ "2019_nagoya_b_3": [],
+ "2019_nagoya_b_4": [],
+ "2019_nagoya_b_5": [],
+ "2019_nagoya_b_6": [],
+ "2019_osaka_1": [],
+ "2019_osaka_2": [],
+ "2019_osaka_3": [],
+ "2019_osaka_4": [],
+ "2019_osaka_5": [],
+ "2019_osaka_6": [],
+ "2019_osaka_7": [],
+ "2019_osaka_8": [],
+ "2019_tokyo_1": [
+  "dup_entry"
+ ],
+ "2019_tokyo_2": [
+  "dup_entry"
+ ],
+ "2019_tokyo_3": [],
+ "2019_tokyo_4": [],
+ "2019_tokyo_b_1": [],
+ "2019_tokyo_b_2": [],
+ "2019_tokyo_b_3": [],
+ "2019_tokyo_b_4": [],
+ "2019_tokyo_b_5": [],
+ "bcf2019_hakata_1": [],
+ "bcf2019_hakata_2": [],
+ "bcf2019_hakata_3": [],
+ "bcf2019_hakata_4": [],
+ "bcf2019_hakata_5": [],
+ "bcf2019_hakata_6": [],
+ "bcf2019_hakata_7": [],
+ "bcf2019_nagoya_1": [],
+ "bcf2019_nagoya_2": [],
+ "bcf2019_nagoya_3": [],
+ "bcf2019_nagoya_4": [],
+ "bcf2019_nagoya_5": [],
+ "bcf2019_nagoya_6": [],
+ "bcf2019_nagoya_7": [],
+ "bcf2019_nagoya_8": [],
+ "bcf2019_osaka_1": [],
+ "bcf2019_osaka_2": [],
+ "bcf2019_osaka_3": [],
+ "bcf2019_osaka_4": [],
+ "bcf2019_osaka_5": [],
+ "bcf2019_osaka_6": [],
+ "bcf2019_osaka_7": [],
+ "bcf2019_osaka_8": [],
+ "bcf2019_sapporo_1": [],
+ "bcf2019_sapporo_2": [],
+ "bcf2019_sapporo_3": [],
+ "bcf2019_sapporo_4": [],
+ "bcf2019_sapporo_5": [],
+ "bcf2019_sapporo_6": [],
+ "bcf2019_sapporo_7": [],
+ "bcf2019_sapporo_8": [],
+ "bcf2019_sendai_1": [],
+ "bcf2019_sendai_2": [],
+ "bcf2019_sendai_3": [],
+ "bcf2019_sendai_4": [],
+ "bcf2019_sendai_5": [],
+ "bcf2019_sendai_6": [],
+ "recipe_2019_1": []
+}
