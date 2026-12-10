@@ -31,6 +31,7 @@ RECIPE_DIR = os.path.join(ROOT, "shots", "recipe")
 OUT_JSON = os.path.join(ROOT, "develop", "out", "recipes_ocr_v2.json")
 
 SCALE = 2
+STRIP_SCALE = int(os.environ.get("OCR_STRIP_SCALE", "3"))
 DARK = 120            # これより暗い画素を文字とみなす
 HLINE = 120           # この長さ以上の横の連続は罫線として消す（元画像px）
 VLINE = 40            # この長さ以上の縦の連続は罫線として消す（元画像px）
@@ -280,7 +281,8 @@ def _strip_words(ink: np.ndarray, y0: int, y1: int, x0: int, x1: int, whitelist:
         c = crop.astype(float)
         lo, hi = np.percentile(c, 2), np.percentile(c, 80)
         img = Image.fromarray((np.clip((c - lo) / max(1.0, hi - lo), 0, 1) * 255).astype("uint8"))
-    img = img.resize((img.width * 3, img.height * 3), Image.LANCZOS)
+    k = STRIP_SCALE
+    img = img.resize((img.width * k, img.height * k), Image.BICUBIC)
     with tempfile.NamedTemporaryFile(suffix=".png") as tmp:
         img.save(tmp.name)
         tsv = subprocess.run(
@@ -293,12 +295,12 @@ def _strip_words(ink: np.ndarray, y0: int, y1: int, x0: int, x1: int, whitelist:
         p = line.split("\t")
         if len(p) < 12 or not p[11].strip():
             continue
-        out.append({"text": p[11].strip(), "x": int(p[6]) // 3 + max(0, x0),
-                    "y": int(p[7]) // 3 + y0, "h": int(p[9]) // 3})
+        out.append({"text": p[11].strip(), "x": int(p[6]) // k + max(0, x0),
+                    "y": int(p[7]) // k + y0, "h": int(p[9]) // k})
     return out
 
 
-CARDNO_CHARS = "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789-/()"
+CARDNO_CHARS = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-/()"
 
 
 def reread_deck(ink: np.ndarray, deck: list[dict], count_col: float | None,
@@ -310,7 +312,8 @@ def reread_deck(ink: np.ndarray, deck: list[dict], count_col: float | None,
     # 番号列の右端: 番号の文字幅のおおよその最大値
     nx1 = nx0 + 190
     nums = []
-    for w in _strip_words(ink, y0, y1, nx0, nx1, CARDNO_CHARS):
+    src = gray if (gray is not None and os.environ.get("OCR_NUM_SRC", "gray") == "gray") else ink
+    for w in _strip_words(src, y0, y1, nx0, nx1, CARDNO_CHARS):
         n = normalize_cardno(w["text"])
         if n:
             nums.append({"number": n, "yc": w["y"] + w["h"] / 2, "paren": "(" in w["text"],
@@ -406,7 +409,7 @@ def read_image(path: str) -> list[dict]:
     for deck in split_decks(rows):
         fix_counts(deck)
         first = _deck_record([dict(r, paren=r["partner_mark"]) for r in deck])
-        if not validate(first, CARD_MAP):
+        if not validate(first, CARD_MAP) and os.environ.get("OCR_ALWAYS_PASS2", "1") != "1":
             first["pass"] = 1
             out.append(first)
             continue
