@@ -6,6 +6,7 @@ let deck = { name: '', partner: '', cards: [] }; // cards: [{number, count}]
 
 Promise.all([loadJSON('card_map.json'), loadJSON('os_map.json')]).then(([cards, osMap]) => {
   cardMap = cards;
+  registerImageFallbacks(cardMap);
   osMapData = osMap;
   populateLoad();
   populateOsList();

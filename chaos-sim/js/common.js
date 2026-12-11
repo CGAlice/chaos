@@ -23,3 +23,27 @@ function isExtraCard(cardMap, number) {
   const n = (number || '').toUpperCase();
   return n.includes('EX') || n.endsWith('SP');
 }
+
+/* カード画像の予備
+   表示は遊々亭の画像 (image) を使い、読み込めなかったときだけ
+   リポジトリ内の画像 (image_local) に切り替える。 */
+const _imageFallbacks = new Map();
+const _imageKey = url => url.replace('/200_280/', '/100_140/');
+
+/** card_map を読み込んだあとに呼ぶ */
+function registerImageFallbacks(cardMap) {
+  for (const info of Object.values(cardMap)) {
+    if (info.image && info.image_local) _imageFallbacks.set(_imageKey(info.image), info.image_local);
+  }
+}
+
+// img の error はバブリングしないため、キャプチャで拾う
+document.addEventListener('error', e => {
+  const img = e.target;
+  if (!(img instanceof HTMLImageElement) || img.dataset.fallbackTried) return;
+  const local = _imageFallbacks.get(_imageKey(img.src));
+  if (local) {
+    img.dataset.fallbackTried = '1';
+    img.src = local;
+  }
+}, true);
