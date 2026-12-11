@@ -15,8 +15,9 @@ chaos-sim/            公開するWebアプリ（Cloudflare Workers の静的ア
   neo_standard.html   ネオスタンダード規定（公式ページの保存版）
   css/                base.css（共通）とページごとのスタイル
   js/                 common.js（共通処理）とページごとのスクリプト
+  images/             カード画像（約15,000枚）
   data/
-    card_map.json     カード番号 → 名前・画像・種別・作品ID
+    card_map.json     カード番号 → 名前・画像・種別・作品ID（image_yuyutei は遊々亭の画像URL）
     os_map.json       OS（作品グループ）と混合ルール
     recipes.json      大会デッキレシピ（2830件）
 data/
@@ -27,16 +28,15 @@ docs/
   dev/                開発時の調査・設計メモ
 tools/                データ作成用の Python スクリプト（アプリの動作には不要）
   common.py           パスの定義
-  cards/              カード情報の取得（遊々亭）
+  cards/              カード情報の取得（遊々亭）、card_map の画像をリポジトリ内の画像に向ける
   recipes/            デッキレシピの抽出・OCR・検証・統合
     corrections/      画像を目視で確認した手修正（manual.json）と記録用スクリプト
 shots/                公式サイトのスクリーンショット（recipe/ はレシピ画像の元データ）
-images/               カード画像
 wrangler.toml         デプロイ設定（assets = chaos-sim）
 ```
 
 `recipes.json` の `source_img` は GitHub 上の `shots/recipe/` を直接参照しているため、
-`shots/` と `images/` は移動しないでください。
+`shots/` は移動しないでください。
 
 ## アプリをローカルで動かす
 
@@ -52,6 +52,18 @@ http://localhost:8000/ を開きます。デッキと手修正はブラウザの
 
 ```bash
 npx wrangler deploy
+```
+
+## カード画像
+
+カード画像はリポジトリ内の `chaos-sim/images/` に保存し、サイトから直接配信しています。
+`card_map.json` の `image` は、手元に画像があるカード（約93%）は `images/...`、無いカード
+（東方系・SR/RE版など）は遊々亭の URL です。遊々亭の URL は全カード `image_yuyutei` に残しています。
+
+画像を追加したら、次で `card_map.json` を更新します（何度実行しても同じ結果になります）。
+
+```bash
+python3 tools/cards/link_local_images.py
 ```
 
 ## デッキレシピのデータ
