@@ -15,7 +15,7 @@ chaos-sim/            公開するWebアプリ（Cloudflare Workers の静的ア
   neo_standard.html   ネオスタンダード規定（公式ページの保存版）
   css/                base.css（共通）とページごとのスタイル
   js/                 common.js（共通処理）とページごとのスクリプト
-  images/             カード画像の保存版（遊々亭が読めないときの予備、約15,000枚）
+  images/             カード画像の保存版（遊々亭が読めないときの予備、約16,000枚）
   data/
     card_map.json     カード番号 → 名前・画像・種別・作品ID（image_local は予備のカード画像）
     os_map.json       OS（作品グループ）と混合ルール
@@ -58,12 +58,15 @@ npx wrangler deploy
 
 カード画像は遊々亭の画像を表示しています（`card_map.json` の `image`）。
 遊々亭の画像が読み込めなかったときの保険として、リポジトリ内の `chaos-sim/images/` に
-画像を保存しており、そのカードは自動でこちらに切り替わります（`image_local`、全体の約93%）。
+画像を保存しており、自動でこちらに切り替わります（`image_local`）。15,770枚中 15,768枚に予備があります
+（TP-032・TP-067 は遊々亭のSR/SC版画像が消えていたため、同じ番号の通常版（R/C）画像で代用。
+PR-100・妖々-074SR は画像が見つからず予備なし）。
 切り替えは `js/common.js` の `registerImageFallbacks` が行います。
 
-画像を追加したら、次で `image_local` を更新します（何度実行しても同じ結果になります）。
+予備の無いカードの画像を遊々亭から取得し、`image_local` を更新するには次を実行します（どちらも何度実行しても安全です）。
 
 ```bash
+python3 tools/cards/fetch_missing_images.py
 python3 tools/cards/link_local_images.py
 ```
 
