@@ -1,7 +1,7 @@
 'use strict';
 
 let cardMap = {};
-loadJSON('card_map.json').then(d => { cardMap = d; }).catch(() => {
+loadJSON('card_map.json').then(d => { cardMap = d; registerImageFallbacks(cardMap); }).catch(() => {
   const el = document.getElementById('log');
   if (el) el.innerHTML = '<div class="entry damage">⚠ card_map.json の読み込みに失敗しました</div>' + el.innerHTML;
 });

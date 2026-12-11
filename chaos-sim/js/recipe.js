@@ -12,6 +12,7 @@ async function init() {
     loadJSON('recipes.json'),
     loadJSON('card_map.json')
   ]);
+  registerImageFallbacks(cardMap);
   buildFilters();
   filtered = recipes;
   render();
