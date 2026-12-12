@@ -90,6 +90,14 @@ python3 tools/recipes/validate_recipes.py
 元のページ自体が60枚でないレシピ（56〜59枚、枚数制限のないカードなど）もそのまま収録しているため、
 すべてがOKになるわけではありません。
 
+HTML から取り込んだレシピは、行がずれても合計60枚のままになることがあり、上の検証では見つかりません。
+スクリーンショットの OCR 結果と突き合わせて、食い違うものを一覧にできます（食い違いの大半は OCR 側の読み違いなので、画像を見て判断します）。
+
+```bash
+python3 tools/recipes/ocr_recipes.py run       # 全画像を OCR（数十分かかります）
+python3 tools/recipes/crosscheck_html.py       # tools/out/crosscheck_html.json に食い違いを出力
+```
+
 ### 1件だけ直す
 
 画像を見て正しい内容を `manual.json` に記録します。
