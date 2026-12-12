@@ -54657,5 +54657,1623 @@
   ],
   "partner": "MJS-007",
   "note": "OCRがMJS-011をIS-011と誤読"
+ },
+ "pla_memo_01_1": {
+  "cards": [
+   {
+    "number": "PM-001",
+    "count": 4
+   },
+   {
+    "number": "PM-002",
+    "count": 4
+   },
+   {
+    "number": "PM-006",
+    "count": 2
+   },
+   {
+    "number": "PM-007",
+    "count": 4
+   },
+   {
+    "number": "PM-014",
+    "count": 4
+   },
+   {
+    "number": "PM-015",
+    "count": 4
+   },
+   {
+    "number": "PM-021",
+    "count": 4
+   },
+   {
+    "number": "PM-028",
+    "count": 4
+   },
+   {
+    "number": "PM-042",
+    "count": 2
+   },
+   {
+    "number": "PM-070",
+    "count": 4
+   },
+   {
+    "number": "PM-071",
+    "count": 2
+   },
+   {
+    "number": "PM-073",
+    "count": 2
+   },
+   {
+    "number": "PM-079",
+    "count": 2
+   },
+   {
+    "number": "PM-082",
+    "count": 1
+   },
+   {
+    "number": "PM-086",
+    "count": 3
+   },
+   {
+    "number": "PM-092",
+    "count": 4
+   },
+   {
+    "number": "PM-045",
+    "count": 2
+   },
+   {
+    "number": "PM-048",
+    "count": 3
+   },
+   {
+    "number": "PM-050",
+    "count": 1
+   },
+   {
+    "number": "PM-053",
+    "count": 2
+   },
+   {
+    "number": "PM-069",
+    "count": 2
+   }
+  ],
+  "partner": "PM-001",
+  "note": "HTML取り込み時の行ずれ。画像を目視してOCR結果で置き換え"
+ },
+ "pla_memo_03_1": {
+  "cards": [
+   {
+    "number": "PM-010",
+    "count": 4
+   },
+   {
+    "number": "PM-016",
+    "count": 4
+   },
+   {
+    "number": "PM-019",
+    "count": 4
+   },
+   {
+    "number": "PM-024",
+    "count": 4
+   },
+   {
+    "number": "PM-035",
+    "count": 4
+   },
+   {
+    "number": "PM-037",
+    "count": 4
+   },
+   {
+    "number": "PM-T02",
+    "count": 4
+   },
+   {
+    "number": "PM-071",
+    "count": 2
+   },
+   {
+    "number": "PM-076",
+    "count": 2
+   },
+   {
+    "number": "PM-079",
+    "count": 2
+   },
+   {
+    "number": "PM-080",
+    "count": 1
+   },
+   {
+    "number": "PM-082",
+    "count": 1
+   },
+   {
+    "number": "PM-089",
+    "count": 3
+   },
+   {
+    "number": "PM-090",
+    "count": 1
+   },
+   {
+    "number": "PM-T10",
+    "count": 2
+   },
+   {
+    "number": "PM-091",
+    "count": 4
+   },
+   {
+    "number": "PM-092",
+    "count": 4
+   },
+   {
+    "number": "PM-044",
+    "count": 2
+   },
+   {
+    "number": "PM-045",
+    "count": 3
+   },
+   {
+    "number": "PM-057",
+    "count": 2
+   },
+   {
+    "number": "PM-060",
+    "count": 1
+   },
+   {
+    "number": "PM-069",
+    "count": 2
+   }
+  ],
+  "partner": "PM-010",
+  "note": "HTML取り込み時の行ずれ。画像を目視してOCR結果で置き換え"
+ },
+ "recipe_bcf2009_ok_2": {
+  "cards": [
+   {
+    "number": "NP-037",
+    "count": 4
+   },
+   {
+    "number": "NP-038",
+    "count": 1
+   },
+   {
+    "number": "NP-040",
+    "count": 4
+   },
+   {
+    "number": "NP-041",
+    "count": 3
+   },
+   {
+    "number": "NP-042",
+    "count": 4
+   },
+   {
+    "number": "NP-043",
+    "count": 3
+   },
+   {
+    "number": "NP-044",
+    "count": 4
+   },
+   {
+    "number": "NP-046",
+    "count": 4
+   },
+   {
+    "number": "NP-048",
+    "count": 3
+   },
+   {
+    "number": "NP-049",
+    "count": 4
+   },
+   {
+    "number": "NP-068",
+    "count": 3
+   },
+   {
+    "number": "NP-028",
+    "count": 2
+   },
+   {
+    "number": "NP-029",
+    "count": 3
+   },
+   {
+    "number": "NP-059",
+    "count": 1
+   },
+   {
+    "number": "NP-060",
+    "count": 1
+   },
+   {
+    "number": "NP-033",
+    "count": 2
+   },
+   {
+    "number": "NP-062",
+    "count": 4
+   },
+   {
+    "number": "NP-053",
+    "count": 2
+   },
+   {
+    "number": "NP-054",
+    "count": 4
+   },
+   {
+    "number": "NP-055",
+    "count": 4
+   }
+  ],
+  "partner": "NP-037",
+  "note": "HTML取り込み時の行ずれ。画像を目視してOCR結果で置き換え"
+ },
+ "recipe_bcf2009_ok_3": {
+  "cards": [
+   {
+    "number": "AP-002",
+    "count": 4
+   },
+   {
+    "number": "AP-020",
+    "count": 2
+   },
+   {
+    "number": "AP-041",
+    "count": 3
+   },
+   {
+    "number": "AP-042",
+    "count": 2
+   },
+   {
+    "number": "AP-052",
+    "count": 2
+   },
+   {
+    "number": "AP-076",
+    "count": 2
+   },
+   {
+    "number": "AP-081",
+    "count": 3
+   },
+   {
+    "number": "AP-082",
+    "count": 3
+   },
+   {
+    "number": "AP-083",
+    "count": 3
+   },
+   {
+    "number": "AP-084",
+    "count": 3
+   },
+   {
+    "number": "AP-087",
+    "count": 4
+   },
+   {
+    "number": "AP-088",
+    "count": 4
+   },
+   {
+    "number": "AP-066",
+    "count": 3
+   },
+   {
+    "number": "AP-070",
+    "count": 4
+   },
+   {
+    "number": "AP-030",
+    "count": 3
+   },
+   {
+    "number": "AP-031",
+    "count": 2
+   },
+   {
+    "number": "AP-036",
+    "count": 3
+   },
+   {
+    "number": "AP-094",
+    "count": 3
+   },
+   {
+    "number": "AP-096",
+    "count": 3
+   },
+   {
+    "number": "AP-100",
+    "count": 4
+   }
+  ],
+  "partner": "AP-002",
+  "note": "HTML取り込み時の行ずれ。画像を目視してOCR結果で置き換え"
+ },
+ "recipe_bcf2009_sa_2": {
+  "cards": [
+   {
+    "number": "NP-037",
+    "count": 4
+   },
+   {
+    "number": "NP-038",
+    "count": 3
+   },
+   {
+    "number": "NP-040",
+    "count": 4
+   },
+   {
+    "number": "NP-041",
+    "count": 3
+   },
+   {
+    "number": "NP-042",
+    "count": 3
+   },
+   {
+    "number": "NP-043",
+    "count": 3
+   },
+   {
+    "number": "NP-044",
+    "count": 3
+   },
+   {
+    "number": "NP-046",
+    "count": 3
+   },
+   {
+    "number": "NP-048",
+    "count": 4
+   },
+   {
+    "number": "NP-049",
+    "count": 4
+   },
+   {
+    "number": "NP-029",
+    "count": 2
+   },
+   {
+    "number": "NP-058",
+    "count": 4
+   },
+   {
+    "number": "NP-060",
+    "count": 2
+   },
+   {
+    "number": "NP-033",
+    "count": 3
+   },
+   {
+    "number": "NP-061",
+    "count": 3
+   },
+   {
+    "number": "NP-062",
+    "count": 2
+   },
+   {
+    "number": "NP-053",
+    "count": 2
+   },
+   {
+    "number": "NP-054",
+    "count": 4
+   },
+   {
+    "number": "NP-055",
+    "count": 4
+   }
+  ],
+  "partner": "NP-037",
+  "note": "HTML取り込み時の行ずれ。画像を目視してOCR結果で置き換え"
+ },
+ "recipe_bcf2009_se_2": {
+  "cards": [
+   {
+    "number": "NP-012",
+    "count": 4
+   },
+   {
+    "number": "NP-036",
+    "count": 4
+   },
+   {
+    "number": "NP-038",
+    "count": 4
+   },
+   {
+    "number": "NP-040",
+    "count": 3
+   },
+   {
+    "number": "NP-041",
+    "count": 2
+   },
+   {
+    "number": "NP-042",
+    "count": 3
+   },
+   {
+    "number": "NP-043",
+    "count": 2
+   },
+   {
+    "number": "NP-044",
+    "count": 4
+   },
+   {
+    "number": "NP-046",
+    "count": 3
+   },
+   {
+    "number": "NP-048",
+    "count": 2
+   },
+   {
+    "number": "NP-049",
+    "count": 2
+   },
+   {
+    "number": "NP-068",
+    "count": 4
+   },
+   {
+    "number": "NP-028",
+    "count": 3
+   },
+   {
+    "number": "NP-029",
+    "count": 3
+   },
+   {
+    "number": "NP-060",
+    "count": 2
+   },
+   {
+    "number": "NP-061",
+    "count": 1
+   },
+   {
+    "number": "NP-062",
+    "count": 4
+   },
+   {
+    "number": "NP-052",
+    "count": 4
+   },
+   {
+    "number": "NP-054",
+    "count": 4
+   },
+   {
+    "number": "NP-055",
+    "count": 2
+   }
+  ],
+  "partner": "NP-012",
+  "note": "HTML取り込み時の行ずれ。画像を目視してOCR結果で置き換え"
+ },
+ "recipe_bcf2009_yo_2": {
+  "cards": [
+   {
+    "number": "NP-036",
+    "count": 4
+   },
+   {
+    "number": "NP-038",
+    "count": 4
+   },
+   {
+    "number": "NP-040",
+    "count": 4
+   },
+   {
+    "number": "NP-041",
+    "count": 2
+   },
+   {
+    "number": "NP-042",
+    "count": 3
+   },
+   {
+    "number": "NP-043",
+    "count": 2
+   },
+   {
+    "number": "NP-044",
+    "count": 2
+   },
+   {
+    "number": "NP-046",
+    "count": 3
+   },
+   {
+    "number": "NP-048",
+    "count": 4
+   },
+   {
+    "number": "NP-049",
+    "count": 3
+   },
+   {
+    "number": "NP-050",
+    "count": 3
+   },
+   {
+    "number": "NP-029",
+    "count": 2
+   },
+   {
+    "number": "NP-028",
+    "count": 3
+   },
+   {
+    "number": "NP-060",
+    "count": 1
+   },
+   {
+    "number": "NP-033",
+    "count": 3
+   },
+   {
+    "number": "NP-061",
+    "count": 2
+   },
+   {
+    "number": "NP-062",
+    "count": 2
+   },
+   {
+    "number": "NP-075",
+    "count": 3
+   },
+   {
+    "number": "NP-052",
+    "count": 3
+   },
+   {
+    "number": "NP-053",
+    "count": 2
+   },
+   {
+    "number": "NP-054",
+    "count": 2
+   },
+   {
+    "number": "NP-055",
+    "count": 3
+   }
+  ],
+  "partner": "NP-036",
+  "note": "HTML取り込み時の行ずれ。画像を目視してOCR結果で置き換え"
+ },
+ "recipe_bcf2009_yo_3": {
+  "cards": [
+   {
+    "number": "AP-002",
+    "count": 4
+   },
+   {
+    "number": "AP-020",
+    "count": 3
+   },
+   {
+    "number": "AP-041",
+    "count": 4
+   },
+   {
+    "number": "AP-042",
+    "count": 3
+   },
+   {
+    "number": "AP-077",
+    "count": 3
+   },
+   {
+    "number": "AP-083",
+    "count": 3
+   },
+   {
+    "number": "AP-084",
+    "count": 3
+   },
+   {
+    "number": "AP-086",
+    "count": 3
+   },
+   {
+    "number": "AP-087",
+    "count": 3
+   },
+   {
+    "number": "AP-088",
+    "count": 3
+   },
+   {
+    "number": "AP-027",
+    "count": 3
+   },
+   {
+    "number": "AP-066",
+    "count": 2
+   },
+   {
+    "number": "AP-070",
+    "count": 4
+   },
+   {
+    "number": "AP-072",
+    "count": 1
+   },
+   {
+    "number": "AP-030",
+    "count": 4
+   },
+   {
+    "number": "AP-036",
+    "count": 1
+   },
+   {
+    "number": "AP-037",
+    "count": 3
+   },
+   {
+    "number": "AP-092",
+    "count": 4
+   },
+   {
+    "number": "AP-096",
+    "count": 3
+   },
+   {
+    "number": "AP-100",
+    "count": 3
+   }
+  ],
+  "partner": "AP-002",
+  "note": "HTML取り込み時の行ずれ。画像を目視してOCR結果で置き換え"
+ },
+ "recipe_bcf2009_to_1": {
+  "cards": [
+   {
+    "number": "NP-012",
+    "count": 4
+   },
+   {
+    "number": "NP-014",
+    "count": 3
+   },
+   {
+    "number": "NP-040",
+    "count": 3
+   },
+   {
+    "number": "NP-046",
+    "count": 3
+   },
+   {
+    "number": "SK-042",
+    "count": 4
+   },
+   {
+    "number": "SK-044",
+    "count": 4
+   },
+   {
+    "number": "NP-029",
+    "count": 1
+   },
+   {
+    "number": "NP-030",
+    "count": 4
+   },
+   {
+    "number": "NP-060",
+    "count": 4
+   },
+   {
+    "number": "AP-021",
+    "count": 1
+   },
+   {
+    "number": "AP-068",
+    "count": 4
+   },
+   {
+    "number": "SW-088",
+    "count": 4
+   },
+   {
+    "number": "SK-086",
+    "count": 3
+   },
+   {
+    "number": "SK-091",
+    "count": 1
+   },
+   {
+    "number": "SK-T01",
+    "count": 1
+   },
+   {
+    "number": "NP-061",
+    "count": 4
+   },
+   {
+    "number": "AP-031",
+    "count": 2
+   },
+   {
+    "number": "NP-024",
+    "count": 1
+   },
+   {
+    "number": "SW-062",
+    "count": 1
+   },
+   {
+    "number": "SW-063",
+    "count": 1
+   },
+   {
+    "number": "SW-064",
+    "count": 1
+   },
+   {
+    "number": "SW-065",
+    "count": 1
+   },
+   {
+    "number": "SW-066",
+    "count": 1
+   },
+   {
+    "number": "SW-067",
+    "count": 1
+   },
+   {
+    "number": "SW-073",
+    "count": 3
+   }
+  ],
+  "partner": "NP-012",
+  "note": "HTML取り込み時の行ずれ。画像を目視してOCR結果で置き換え。元ページのSK-101はカード名「ドキドキ海水浴」からSK-T01の誤記"
+ },
+ "recipe_bcf2009_zenkoku_4": {
+  "cards": [
+   {
+    "number": "NP-040",
+    "count": 4
+   },
+   {
+    "number": "NP-088",
+    "count": 4
+   },
+   {
+    "number": "SW-029",
+    "count": 4
+   },
+   {
+    "number": "SW-040",
+    "count": 4
+   },
+   {
+    "number": "SW-042",
+    "count": 4
+   },
+   {
+    "number": "SK-061",
+    "count": 4
+   },
+   {
+    "number": "NP-028",
+    "count": 4
+   },
+   {
+    "number": "NP-030",
+    "count": 4
+   },
+   {
+    "number": "AP-065",
+    "count": 4
+   },
+   {
+    "number": "SW-076",
+    "count": 4
+   },
+   {
+    "number": "NP-075",
+    "count": 4
+   },
+   {
+    "number": "NP-076",
+    "count": 2
+   },
+   {
+    "number": "AP-036",
+    "count": 4
+   },
+   {
+    "number": "NP-052",
+    "count": 4
+   },
+   {
+    "number": "AP-061",
+    "count": 2
+   },
+   {
+    "number": "AP-089",
+    "count": 2
+   },
+   {
+    "number": "SW-067",
+    "count": 2
+   }
+  ],
+  "partner": "SW-042",
+  "note": "HTML取り込み時の行ずれ。画像を目視してOCR結果で置き換え。元ページの表記はSW-042T"
+ },
+ "recipe_is_07_1": {
+  "cards": [
+   {
+    "number": "IS-021",
+    "count": 4
+   },
+   {
+    "number": "IS-008",
+    "count": 4
+   },
+   {
+    "number": "IS-015",
+    "count": 4
+   },
+   {
+    "number": "IS-019",
+    "count": 4
+   },
+   {
+    "number": "IS-029",
+    "count": 4
+   },
+   {
+    "number": "IS-031",
+    "count": 4
+   },
+   {
+    "number": "IS-040",
+    "count": 2
+   },
+   {
+    "number": "IS-042",
+    "count": 2
+   },
+   {
+    "number": "IS-043",
+    "count": 2
+   },
+   {
+    "number": "IS-044",
+    "count": 4
+   },
+   {
+    "number": "IS-077",
+    "count": 4
+   },
+   {
+    "number": "IS-078",
+    "count": 3
+   },
+   {
+    "number": "IS-079",
+    "count": 2
+   },
+   {
+    "number": "IS-080",
+    "count": 3
+   },
+   {
+    "number": "IS-093",
+    "count": 4
+   },
+   {
+    "number": "IS-048",
+    "count": 1
+   },
+   {
+    "number": "IS-058",
+    "count": 1
+   },
+   {
+    "number": "IS-059",
+    "count": 1
+   },
+   {
+    "number": "IS-062",
+    "count": 2
+   },
+   {
+    "number": "IS-070",
+    "count": 1
+   },
+   {
+    "number": "IS-071",
+    "count": 4
+   }
+  ],
+  "partner": "IS-021",
+  "note": "HTML取り込み時にIS-031がIS-029になっていた。画像で確認"
+ },
+ "recipe_kagaku02_1": {
+  "cards": [
+   {
+    "number": "NP-BPR002 SA-BPR002",
+    "count": 4
+   },
+   {
+    "number": "NP-472 SA-002",
+    "count": 4
+   },
+   {
+    "number": "NP-475 SA-005",
+    "count": 4
+   },
+   {
+    "number": "NP-481 SA-011",
+    "count": 4
+   },
+   {
+    "number": "NP-493 SA-023",
+    "count": 4
+   },
+   {
+    "number": "SA-073",
+    "count": 4
+   },
+   {
+    "number": "SA-074",
+    "count": 4
+   },
+   {
+    "number": "NP-514 SA-044",
+    "count": 3
+   },
+   {
+    "number": "NP-515 SA-045",
+    "count": 3
+   },
+   {
+    "number": "SA-088",
+    "count": 2
+   },
+   {
+    "number": "SA-090",
+    "count": 2
+   },
+   {
+    "number": "SA-091",
+    "count": 3
+   },
+   {
+    "number": "SA-092",
+    "count": 2
+   },
+   {
+    "number": "NP-519 SA-049",
+    "count": 4
+   },
+   {
+    "number": "SA-100",
+    "count": 3
+   },
+   {
+    "number": "NP-496 SA-026",
+    "count": 1
+   },
+   {
+    "number": "NP-500 SA-030",
+    "count": 2
+   },
+   {
+    "number": "NP-501 SA-031",
+    "count": 2
+   },
+   {
+    "number": "SA-084",
+    "count": 2
+   },
+   {
+    "number": "SA-086",
+    "count": 3
+   }
+  ],
+  "partner": "NP-BPR002 SA-BPR002",
+  "note": "HTML取り込み時にNP-493 SA-023のNP側が欠けていた。画像で確認"
+ },
+ "recipe_konosuba01_1": {
+  "cards": [
+   {
+    "number": "KS-BPR-001",
+    "count": 4
+   },
+   {
+    "number": "KS-002",
+    "count": 2
+   },
+   {
+    "number": "KS-013",
+    "count": 4
+   },
+   {
+    "number": "KS-018",
+    "count": 2
+   },
+   {
+    "number": "KS-019",
+    "count": 4
+   },
+   {
+    "number": "KS-024",
+    "count": 2
+   },
+   {
+    "number": "KS-025",
+    "count": 2
+   },
+   {
+    "number": "KS-031",
+    "count": 2
+   },
+   {
+    "number": "KS-032",
+    "count": 4
+   },
+   {
+    "number": "KS-041",
+    "count": 3
+   },
+   {
+    "number": "KS-072",
+    "count": 1
+   },
+   {
+    "number": "KS-074",
+    "count": 2
+   },
+   {
+    "number": "KS-075",
+    "count": 2
+   },
+   {
+    "number": "KS-081",
+    "count": 1
+   },
+   {
+    "number": "KS-082",
+    "count": 2
+   },
+   {
+    "number": "KS-083",
+    "count": 2
+   },
+   {
+    "number": "KS-084",
+    "count": 2
+   },
+   {
+    "number": "KS-089",
+    "count": 2
+   },
+   {
+    "number": "KS-093",
+    "count": 2
+   },
+   {
+    "number": "KS-096",
+    "count": 1
+   },
+   {
+    "number": "KS-100",
+    "count": 4
+   },
+   {
+    "number": "KS-042",
+    "count": 1
+   },
+   {
+    "number": "KS-046",
+    "count": 1
+   },
+   {
+    "number": "KS-050",
+    "count": 2
+   },
+   {
+    "number": "KS-051",
+    "count": 2
+   },
+   {
+    "number": "KS-054",
+    "count": 1
+   },
+   {
+    "number": "KS-060",
+    "count": 2
+   },
+   {
+    "number": "KS-067",
+    "count": 1
+   }
+  ],
+  "partner": "KS-BPR-001",
+  "note": "card_map の表記（KS-BPR-00n）にそろえた"
+ },
+ "recipe_konosuba02_1": {
+  "cards": [
+   {
+    "number": "KS-BPR-002",
+    "count": 4
+   },
+   {
+    "number": "KS-005",
+    "count": 4
+   },
+   {
+    "number": "KS-008",
+    "count": 4
+   },
+   {
+    "number": "KS-019",
+    "count": 4
+   },
+   {
+    "number": "KS-024",
+    "count": 2
+   },
+   {
+    "number": "KS-025",
+    "count": 3
+   },
+   {
+    "number": "KS-026",
+    "count": 2
+   },
+   {
+    "number": "KS-033",
+    "count": 4
+   },
+   {
+    "number": "KS-039",
+    "count": 2
+   },
+   {
+    "number": "KS-069",
+    "count": 2
+   },
+   {
+    "number": "KS-074",
+    "count": 2
+   },
+   {
+    "number": "KS-076",
+    "count": 2
+   },
+   {
+    "number": "KS-079",
+    "count": 2
+   },
+   {
+    "number": "KS-080",
+    "count": 2
+   },
+   {
+    "number": "KS-082",
+    "count": 2
+   },
+   {
+    "number": "KS-084",
+    "count": 3
+   },
+   {
+    "number": "KS-093",
+    "count": 4
+   },
+   {
+    "number": "KS-097",
+    "count": 2
+   },
+   {
+    "number": "KS-042",
+    "count": 2
+   },
+   {
+    "number": "KS-045",
+    "count": 2
+   },
+   {
+    "number": "KS-046",
+    "count": 1
+   },
+   {
+    "number": "KS-056",
+    "count": 2
+   },
+   {
+    "number": "KS-059",
+    "count": 1
+   },
+   {
+    "number": "KS-066",
+    "count": 1
+   },
+   {
+    "number": "KS-067",
+    "count": 1
+   }
+  ],
+  "partner": "KS-BPR-002",
+  "note": "card_map の表記（KS-BPR-00n）にそろえた"
+ },
+ "recipe_konosuba03_1": {
+  "cards": [
+   {
+    "number": "KS-BPR-003",
+    "count": 4
+   },
+   {
+    "number": "KS-002",
+    "count": 2
+   },
+   {
+    "number": "KS-021",
+    "count": 2
+   },
+   {
+    "number": "KS-022",
+    "count": 2
+   },
+   {
+    "number": "KS-024",
+    "count": 2
+   },
+   {
+    "number": "KS-025",
+    "count": 4
+   },
+   {
+    "number": "KS-026",
+    "count": 2
+   },
+   {
+    "number": "KS-031",
+    "count": 2
+   },
+   {
+    "number": "KS-032",
+    "count": 4
+   },
+   {
+    "number": "KS-038",
+    "count": 4
+   },
+   {
+    "number": "KS-074",
+    "count": 2
+   },
+   {
+    "number": "KS-075",
+    "count": 2
+   },
+   {
+    "number": "KS-076",
+    "count": 2
+   },
+   {
+    "number": "KS-079",
+    "count": 2
+   },
+   {
+    "number": "KS-080",
+    "count": 2
+   },
+   {
+    "number": "KS-081",
+    "count": 1
+   },
+   {
+    "number": "KS-084",
+    "count": 2
+   },
+   {
+    "number": "KS-086",
+    "count": 1
+   },
+   {
+    "number": "KS-088",
+    "count": 2
+   },
+   {
+    "number": "KS-093",
+    "count": 2
+   },
+   {
+    "number": "KS-096",
+    "count": 1
+   },
+   {
+    "number": "KS-100",
+    "count": 3
+   },
+   {
+    "number": "KS-042",
+    "count": 1
+   },
+   {
+    "number": "KS-048",
+    "count": 2
+   },
+   {
+    "number": "KS-052",
+    "count": 1
+   },
+   {
+    "number": "KS-053",
+    "count": 1
+   },
+   {
+    "number": "KS-056",
+    "count": 1
+   },
+   {
+    "number": "KS-060",
+    "count": 2
+   },
+   {
+    "number": "KS-066",
+    "count": 1
+   },
+   {
+    "number": "KS-067",
+    "count": 1
+   }
+  ],
+  "partner": "KS-BPR-003",
+  "note": "card_map の表記（KS-BPR-00n）にそろえた"
+ },
+ "recipe_konosuba04_1": {
+  "cards": [
+   {
+    "number": "KS-BPR-004",
+    "count": 4
+   },
+   {
+    "number": "KS-002",
+    "count": 2
+   },
+   {
+    "number": "KS-016",
+    "count": 4
+   },
+   {
+    "number": "KS-021",
+    "count": 2
+   },
+   {
+    "number": "KS-031",
+    "count": 2
+   },
+   {
+    "number": "KS-032",
+    "count": 4
+   },
+   {
+    "number": "KS-036",
+    "count": 4
+   },
+   {
+    "number": "KS-037",
+    "count": 3
+   },
+   {
+    "number": "KS-038",
+    "count": 4
+   },
+   {
+    "number": "KS-075",
+    "count": 2
+   },
+   {
+    "number": "KS-077",
+    "count": 2
+   },
+   {
+    "number": "KS-079",
+    "count": 2
+   },
+   {
+    "number": "KS-081",
+    "count": 2
+   },
+   {
+    "number": "KS-083",
+    "count": 2
+   },
+   {
+    "number": "KS-092",
+    "count": 2
+   },
+   {
+    "number": "KS-093",
+    "count": 2
+   },
+   {
+    "number": "KS-094",
+    "count": 3
+   },
+   {
+    "number": "KS-096",
+    "count": 2
+   },
+   {
+    "number": "KS-099",
+    "count": 2
+   },
+   {
+    "number": "KS-042",
+    "count": 2
+   },
+   {
+    "number": "KS-048",
+    "count": 1
+   },
+   {
+    "number": "KS-052",
+    "count": 2
+   },
+   {
+    "number": "KS-057",
+    "count": 2
+   },
+   {
+    "number": "KS-060",
+    "count": 2
+   },
+   {
+    "number": "KS-067",
+    "count": 1
+   }
+  ],
+  "partner": "KS-BPR-004",
+  "note": "card_map の表記（KS-BPR-00n）にそろえた"
+ },
+ "pla_memo_06_1": {
+  "cards": [
+   {
+    "number": "PM-029",
+    "count": 4
+   },
+   {
+    "number": "PM-002",
+    "count": 4
+   },
+   {
+    "number": "PM-008",
+    "count": 4
+   },
+   {
+    "number": "PM-015",
+    "count": 4
+   },
+   {
+    "number": "PM-022",
+    "count": 3
+   },
+   {
+    "number": "PM-027",
+    "count": 4
+   },
+   {
+    "number": "PM-038",
+    "count": 4
+   },
+   {
+    "number": "PM-039",
+    "count": 3
+   },
+   {
+    "number": "PM-T04",
+    "count": 2
+   },
+   {
+    "number": "PM-071",
+    "count": 2
+   },
+   {
+    "number": "PM-073",
+    "count": 2
+   },
+   {
+    "number": "PM-079",
+    "count": 2
+   },
+   {
+    "number": "PM-082",
+    "count": 1
+   },
+   {
+    "number": "PM-083",
+    "count": 1
+   },
+   {
+    "number": "PM-T10",
+    "count": 3
+   },
+   {
+    "number": "PM-093",
+    "count": 3
+   },
+   {
+    "number": "PM-094",
+    "count": 4
+   },
+   {
+    "number": "PM-052",
+    "count": 2
+   },
+   {
+    "number": "PM-053",
+    "count": 3
+   },
+   {
+    "number": "PM-058",
+    "count": 1
+   },
+   {
+    "number": "PM-059",
+    "count": 1
+   },
+   {
+    "number": "PM-061",
+    "count": 1
+   },
+   {
+    "number": "PM-064",
+    "count": 2
+   }
+  ],
+  "partner": "PM-029",
+  "note": "推定: 画像なし（エラーページ）。pla_memo_01_1 と同じ行ずれとして復元（メイン50・エクストラ10・合計60に一致）。最後のカードの枚数は合計から算出"
+ },
+ "kf01_1": {
+  "verified": true,
+  "note": "元ページ自体がKF-130をメインとエクストラの両方に記載（画像で確認）"
  }
 }
