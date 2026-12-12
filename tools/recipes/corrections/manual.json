@@ -54551,5 +54551,111 @@
   ],
   "partner": "RIO-001",
   "note": "read from page tiles 04-05 (Rio title cup)"
+ },
+ "recipe_wgp2012_haka_1": {
+  "cards": [
+   {
+    "number": "MJS-007",
+    "count": 4
+   },
+   {
+    "number": "MJS-011",
+    "count": 2
+   },
+   {
+    "number": "MJS-015",
+    "count": 2
+   },
+   {
+    "number": "MJS-021",
+    "count": 3
+   },
+   {
+    "number": "MJS-031",
+    "count": 4
+   },
+   {
+    "number": "MJS-039",
+    "count": 1
+   },
+   {
+    "number": "MJS-041",
+    "count": 3
+   },
+   {
+    "number": "MJS-042",
+    "count": 4
+   },
+   {
+    "number": "MJS-043",
+    "count": 3
+   },
+   {
+    "number": "MJS-044",
+    "count": 4
+   },
+   {
+    "number": "MJS-051",
+    "count": 2
+   },
+   {
+    "number": "MJS-083",
+    "count": 1
+   },
+   {
+    "number": "MJS-086",
+    "count": 1
+   },
+   {
+    "number": "MJS-087",
+    "count": 2
+   },
+   {
+    "number": "MJS-088",
+    "count": 2
+   },
+   {
+    "number": "MJS-T12",
+    "count": 2
+   },
+   {
+    "number": "MJS-T13",
+    "count": 1
+   },
+   {
+    "number": "MJS-092",
+    "count": 2
+   },
+   {
+    "number": "MJS-093",
+    "count": 2
+   },
+   {
+    "number": "MJS-097",
+    "count": 2
+   },
+   {
+    "number": "MJS-098",
+    "count": 3
+   },
+   {
+    "number": "MJ-066",
+    "count": 2
+   },
+   {
+    "number": "MJS-069",
+    "count": 2
+   },
+   {
+    "number": "MJS-070",
+    "count": 3
+   },
+   {
+    "number": "MJS-079",
+    "count": 3
+   }
+  ],
+  "partner": "MJS-007",
+  "note": "OCRがMJS-011をIS-011と誤読"
  }
 }
